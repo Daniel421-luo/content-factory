@@ -1,0 +1,43 @@
+{
+  "title": "🤖 AI 日报 | 2026-11-29",
+  "headline": "OpenAI 反诉苹果指控其非法施压供应商，Sakana AI 强调本土模型超越国家安全意义",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Claude 产物可一键安装为 Windows/Mac 桌面应用",
+        "summary": "Anthropic 为 Claude 新增“安装为应用”功能，用户能把 Claude 生成的 artifact 直接变成桌面程序，不过目前仍有一些限制。",
+        "url": "https://www.zdnet.com/innovation/claude-artifacts-desktop-apps-mac-windows/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "OpenAI 反诉苹果：指控其“非法施压供应商”",
+        "summary": "在苹果今夏起诉 OpenAI 之后，OpenAI 提起反诉，称苹果非法向供应商施压。两家科技巨头的法律战进一步升级。",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Sakana AI CEO：本土模型不止关乎日本国家安全",
+        "summary": "Sakana AI 首席执行官表示，公司打造本土 AI 模型的目标是增强日本产业竞争力，意义远超国家安全层面。",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "印度警方在 Meta 办公室外对抗议者使用水炮",
+        "summary": "据路透社报道，印度哈里亚纳邦警方在 Meta 办公室外对国大党抗议者动用水炮，抗议者指责 Meta 向总理莫迪的压力低头。",
+        "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+        "source": "The Verge"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "调查：Z 世代对工作中使用 AI 最不感兴趣",
+        "summary": "一项最新调查显示，年轻员工普遍认为 AI 在工作中没什么用，Z 世代对职场 AI 的抵触情绪明显强于其他年龄段。",
+        "url": "https://www.zdnet.com/innovation/gen-z-employees-ai-survey/",
+        "source": "ZDNet"
+      }
+    ]
+  }
+}
