@@ -1,0 +1,240 @@
+{
+  "title": "🌙 晚报 | 2026-11-30",
+  "headline": "纳指期货延续上周反弹，但霍尔木兹海峡第三艘油轮触雷、西班牙右翼胜选与黄仁勋本周国会作证共同构成新的不确定性。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "纳指期货上涨，市场试图延续上周强势反弹",
+        "summary": "纳斯达克综合指数上周累计上涨6.7%，为4月以来最佳单周表现，纳指期货周一盘前继续走高，科技股暂别AI焦虑。",
+        "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋本周赴华盛顿国会作证，成AI交易关键变量",
+        "summary": "英伟达CEO黄仁勋本周将在国会闭门作证，两党对国家安全问题表达关切，市场关注其证词对AI芯片出口政策与AI交易情绪的影响。",
+        "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI股估值争议升温：便宜还是海市蜃楼",
+        "summary": "部分投资者认为AI股盈利预测显示估值便宜，但怀疑者质疑这些盈利预测的可信度，AI交易已渗透至黄金、债券等多个市场。",
+        "url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "网络星期一有望创单日线上消费纪录",
+        "summary": "感恩节假期线上消费已累计数十亿美元，网络星期一预计将创下单日线上消费新纪录，消费者在礼品之外也寻求其他涨价商品的折扣。",
+        "url": "https://abcnews.com/US/wireStory/cyber-monday-set-daily-online-spending-record-shoppers-138524673",
+        "source": "ABC News"
+      },
+      {
+        "title": "IEA警告欧洲寒冬或推高能源价格",
+        "summary": "国际能源署署长比罗尔表示，欧洲 harsh winter 可能推动能源价格进一步上涨，并称能源系统“不可能”回到战前状态。",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "食品杂货价格自2019年以来上涨约33%，消费者转向省钱新招",
+        "summary": "2019年1月至2026年6月美国食品杂货价格上涨约33%，消费者通过比价应用、二手店购物等方式应对生活成本压力。",
+        "url": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "World Liberty代币再度腰斩，USD1稳定币短暂脱锚",
+        "summary": "与特朗普家族关联的World Liberty加密代币单日暴跌50%，其USD1稳定币一度跌至94美分、跌破1美元锚定后回升。",
+        "url": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "雅培：Libre增长放缓已被定价，分拆才是关键变量",
+        "summary": "分析认为雅培Libre连续血糖监测业务的放缓已反映在股价中，但市场尚未充分定价其分拆计划的影响。",
+        "url": "https://seekingalpha.com/article/4972927-abbott-laboratories-stock-libres-slowdown-is-priced-in-but-not-the-spin-off?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Affirm：美联储加息是逆风而非致命打击",
+        "summary": "分析指出利率上行对先买后付平台Affirm构成估值压力，但不足以破坏其业务模式。",
+        "url": "https://seekingalpha.com/article/4972923-affirm-stock-fed-rate-hikes-headwind-not-dealbreaker?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "美国芯片管制或令中美AI模型差距在2027年前扩大",
+        "summary": "美国对华芯片出口限制及对模型蒸馏的打击，可能使中美领先AI模型之间的差距持续扩大至2027年。",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋国会作证面临三大问题",
+        "summary": "英伟达CEO黄仁勋本周在国会闭门作证，议员将就国家安全、对华芯片出口及公司治理等问题质询。",
+        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "两党对黄仁勋作证前的国家安全问题表达关切",
+        "summary": "在黄仁勋本周赴国会作证前，两党议员就国家安全问题表达关切，此前有报道称其与一名疑似中国间谍有染。",
+        "url": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-of-jensen-huangs-testimony/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "霍尔木兹海峡第三艘油轮触雷，航运量仍低于战前",
+        "summary": "伊朗革命卫队称第三艘油轮在霍尔木兹海峡触雷，该海峡航运流量持续低于战前水平，能源供应风险上升。",
+        "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "西班牙保守党赢得大选，需极右翼Vox支持组阁",
+        "summary": "西班牙人民党赢得大选，但需与极右翼Vox党达成联盟才能执政，Vox有望51年来首次进入国家权力核心，特朗普与梅洛尼对此表示欢迎。",
+        "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "金正恩应习近平邀请访华",
+        "summary": "朝鲜国家媒体称金正恩应习近平邀请对中国进行国事访问，这将是两人今年第二次会面，此前习近平于6月访问平壤。",
+        "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "巴基斯坦将向沙特派兵，应对胡塞武装袭击",
+        "summary": "巴基斯坦军方宣布将向沙特阿拉伯派遣部队加强防御，此前也门伊朗支持的胡塞武装持续发动袭击。",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+        "source": "NPR"
+      },
+      {
+        "title": "以色列组阁谈判无果而终",
+        "summary": "以色列总理内塔尼亚胡与反对党领袖艾森科特周日的两小时会谈未达成协议，联合政府谈判破裂。",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "SpaceX否认伊朗使用星链攻击美军，要求《华盛顿邮报》撤稿",
+        "summary": "SpaceX否认有关伊朗在对美部队攻击中使用星链的报道，并要求《华盛顿邮报》撤稿，其政府合同正受到更严格审视。",
+        "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "阿拉斯加阿留申群岛附近发生7.4级地震并触发海啸预警",
+        "summary": "美国海啸预警系统称阿拉斯加阿留申群岛附近周日发生7.4级地震，并发布海啸预警。",
+        "url": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
+        "source": "ABC News"
+      },
+      {
+        "title": "南加州地震后余震料将持续",
+        "summary": "当局警告南加州居民应预期该地区十多年来最强地震的余震将持续，但强度将减弱。",
+        "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+        "source": "NPR"
+      },
+      {
+        "title": "College Board称黑客或利用AI入侵学生账户",
+        "summary": "SAT管理机构表示黑客可能使用AI工具进入学生开设账户和申请助学金的系统，获取部分用户的姓名和邮箱。",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+        "source": "NPR"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "黄仁勋国会作证本周登场",
+        "summary": "英伟达CEO黄仁勋本周将在国会闭门作证，两党议员将就国家安全与对华芯片问题质询，市场关注其对AI芯片出口政策的影响。",
+        "url": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-of-jensen-huangs-testimony/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "网络星期一消费数据即将公布",
+        "summary": "网络星期一预计将创单日线上消费纪录，市场关注其对零售股和消费信心数据的指引。",
+        "url": "https://abcnews.com/US/wireStory/cyber-monday-set-daily-online-spending-record-shoppers-138524673",
+        "source": "ABC News"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "霍尔木兹海峡第三艘油轮触雷，航运量持续低于战前，能源供应风险上升",
+      "direction": "看多",
+      "asset_impact": "USO, XLE",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "美国对华芯片管制及模型蒸馏打击或令中美AI差距扩大至2027年",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "黄仁勋本周国会作证，两党就国家安全与对华芯片出口施压",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "纳指上周涨6.7%后期货续升，科技股暂别AI焦虑",
+      "direction": "看多",
+      "asset_impact": "QQQ, NVDA, MSFT",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "西班牙右翼胜选、Vox或首次进入国家权力，欧洲政治风险溢价上升",
+      "direction": "中性",
+      "asset_impact": "EURUSD, EWG",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "IEA警告欧洲寒冬或推高能源价格",
+      "direction": "看多",
+      "asset_impact": "USO, XLE",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "World Liberty代币腰斩、USD1稳定币短暂脱锚，加密风险偏好受挫",
+      "direction": "看空",
+      "asset_impact": "COIN, BTC-USD",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "金正恩应习近平邀请访华，中朝关系升温",
+      "direction": "中性",
+      "asset_impact": "FXI, KWEB",
+      "confidence": 2,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "网络星期一有望创单日线上消费纪录，利好电商与支付",
+      "direction": "看多",
+      "asset_impact": "AMZN, PYPL",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "AI股估值争议升温，怀疑者质疑盈利预测可信度",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX, QQQ",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
