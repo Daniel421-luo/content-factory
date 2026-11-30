@@ -1,0 +1,92 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-01",
+  "headline": "OpenAI 与 Anthropic 相继呼吁为超级智能设限，但监管路径仍不明朗；Google 在 AI 训练政策上让步，亚马逊推出 AI 办公助手。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "亚马逊推出 AI 办公助手 AWS Quick，正面挑战微软 Office",
+        "summary": "亚马逊发布 AWS Quick，AI 代理可像真人一样在文档、表格和演示文稿中编辑和评论，标志着亚马逊再次进军生产力软件市场。",
+        "url": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "OpenAI 与 Anthropic 相继呼吁为超级智能设限，但监管细节缺失",
+        "summary": "Anthropic CEO Dario Amodei 提出立法为 AI 发展定速后，OpenAI 的 Sam Altman 和 Greg Brockman 也呼吁限制超级智能，但未提及政府角色或执行机制。",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Google 在争议中撤回 AI 训练政策调整",
+        "summary": "在消费者权益组织批评和一家律所对 Google AI 训练实践展开调查后，Google 撤回了此前引发争议的政策变更。",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "英国福利部门遭“AI 赋能”网络攻击，首相称事件严重",
+        "summary": "英国首相 Andy Burnham 向议员表示，针对英国福利部门的黑客攻击是一起“严重事件”，并称攻击具有 AI 赋能特征。",
+        "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Valve 因 AI 生成内容泛滥取消明年 2 月 Steam Next Fest",
+        "summary": "Valve 表示平台审核流程无法跟上“近期游戏数量的大幅增长”，宣布取消下一届 Steam Next Fest，凸显 AI 辅助开发对游戏生态的冲击。",
+        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "中国新出口规则可能限制美国获取机器人硬件",
+        "summary": "中国出台的新出口管制措施可能影响美国公司获取机器人硬件，特斯拉等企业仍严重依赖中国机器人供应链。",
+        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "source": "Ars Technica"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "AI 助力破解数学头号难题，Gowers 爵士探讨下一步",
+        "summary": "剑桥大学菲尔兹奖得主 Timothy Gowers 在英国议会的一次会议上讨论了 AI 帮助破解数学头号问题后的影响与方向。",
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "Google 与 Molecule.one 用 AI 发现新化学反应，指向“外星科学”",
+        "summary": "Google 和 Molecule.one 利用 AI 发现了一个具有商业相关性的化学反应，展示了自动化实验室在药物发现和材料科学等领域的颠覆潜力。",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "OpenAI 最新模型破解历史谜团，专家称这是对未来的警告",
+        "summary": "OpenAI 的最新模型找出了 1808 年匿名素描本背后的法国贵族，TechCrunch 认为这既是能力展示，也提示了未来 AI 在溯源与隐私方面的风险。",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "source": "TechCrunch"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "AI 对加密技术的潜在威胁：你需要知道的事",
+        "summary": "MIT 科技评论解释称，有传言某前沿实验室掌握了一项数学突破，能使大数分解变得容易得多，这将对现有加密体系构成根本性挑战。",
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "AI 从我们身上学习，我们如何向 AI 学习？",
+        "summary": "MIT 科技评论摘录新书《预测革命：AI 与科学的未来》，探讨 AI 如何改变科学研究，以及人类如何从 AI 的预测中获取新知。",
+        "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "Google 搜索或于 2027 年成为全球首个主流 AI 代理",
+        "summary": "ZDNet 分析指出，Google 对搜索有激进的新愿景，未来搜索体验将彻底改变，可能成为首个主流 AI 代理。",
+        "url": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "Linus Torvalds 对 41,000 行 Linux 内核“修复”发火，最终仍合并",
+        "summary": "Torvalds 对一位资深维护者提交的 AI 辅助代码表示不满，并称“告诉你的 AI 伙伴把行为端正点”，但最终还是合并了该补丁。",
+        "url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
+        "source": "ZDNet"
+      }
+    ]
+  }
+}
