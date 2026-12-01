@@ -1,0 +1,206 @@
+{
+  "title": "🌙 晚报 | 2026-12-01",
+  "headline": "黄仁勋国会作证否认向中国间谍提供敏感信息，美股12月开局平稳，AI交易与美联储政策路径成市场焦点。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股12月开局平稳，纳指微涨，市场关注职位空缺与制造业订单数据",
+        "summary": "美股周二开盘小幅走高，纳指延续稳定态势，投资者等待当日发布的职位空缺和制造业订单数据，以评估经济前景。",
+        "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋国会作证前英伟达股价上涨，市场聚焦华盛顿听证会",
+        "summary": "英伟达CEO黄仁勋周二在国会闭门作证，英伟达股价开盘上涨，投资者密切关注听证会内容对AI芯片出口政策的影响。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "市场反弹持续性存疑：纳指进一步上涨或推高国债收益率并迫使美联储更激进",
+        "summary": "分析指出，若纳指从当前水平继续大幅反弹，可能推高国债收益率，进而迫使美联储采取更激进的货币政策行动，对股市构成潜在制约。",
+        "url": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+        "source": "CNBC"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "债券市场闪烁AI新警告：看似平静的信贷市场暗藏隐忧",
+        "summary": "WSJ报道称，表面平静的信贷市场正在掩盖与AI相关的潜在问题，债券市场发出新的警示信号。",
+        "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "美联储可能破坏股市出人意料的良好年份",
+        "summary": "WSJ分析指出，美联储的政策路径可能成为股市在经历意外强劲的一年后所面临的主要风险。",
+        "url": "https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "铜成为最热交易：交易商将大量铜从美国运往中国",
+        "summary": "交易商正将铜装入集装箱从美国运往中国，因中国买家愿意支付更高价格，跨市场价差驱动套利交易。",
+        "url": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "Robinhood计划明年1月推出股票和ETF周末交易",
+        "summary": "Robinhood计划于2027年1月推出股票和ETF的周末交易服务，这是交易所和券商竞相提供非交易时段股票交易服务的最新举措。",
+        "url": "https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "福特将结束德国整车生产，计提至多22亿美元费用",
+        "summary": "福特汽车宣布将停止在德国科隆Niehl工厂生产汽车，影响约2300个工作岗位，并计提至多22亿美元相关费用。该工厂生产两款福特电动车。",
+        "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "SpaceX与特斯拉进一步接近合并",
+        "summary": "WSJ报道称，SpaceX与特斯拉正在进一步接近合并，科技股上涨且股市走高。",
+        "url": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "Anthropic股价回升至IPO高点附近，交易员押注进一步上涨",
+        "summary": "Anthropic股价从IPO后低点反弹，期权市场出现多笔大额看涨期权买入，交易员押注股价将进一步上行。",
+        "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "周二华尔街主要分析师评级调整：SpaceX、特斯拉、Anthropic、Meta等",
+        "summary": "CNBC汇总了周二华尔街最重大的分析师评级调整，涉及SpaceX、特斯拉、Anthropic、Meta、Teva、Palantir、Block、Synchrony等公司。",
+        "url": "https://www.cnbc.com/2026/12/01/biggest-analyst-calls-tuesday-from-stocks-like-spacex.html",
+        "source": "CNBC"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "黄仁勋国会作证：否认向中国间谍提供敏感信息，称政府未警告潜在间谍风险",
+        "summary": "英伟达CEO黄仁勋周二在众议院外交事务委员会和中国问题特别委员会闭门作证，否认向Megaspeed高管Alice Huang提供机密信息，并表示政府未就潜在间谍风险警告他。",
+        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋向议员表示英伟达不认为其销售的芯片会流向中国",
+        "summary": "黄仁勋在闭门听证中向议员表示，英伟达并不认为其销售的芯片会最终流向中国，并称政府未就潜在间谍问题警告他。",
+        "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Anthropic称发现加密技术理论弱点，但无即时威胁",
+        "summary": "Anthropic的AI驱动研究发现了一种理论上的量子计算捷径，影响美国两项后量子加密标准背后的数学基础，但表示对当前安全系统没有实际后果。",
+        "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+        "source": "CNBC"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "联合国称以色列可能在黎巴嫩犯下反人类罪",
+        "summary": "联合国人权办公室表示，已发现合理理由认为以色列可能在黎巴嫩犯下反人类罪，相关调查结果已提交。",
+        "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+        "source": "NPR"
+      },
+      {
+        "title": "参议院民主党人将选出多数党领袖，最高法院审理枪支法案件",
+        "summary": "参议院民主党人周二举行秘密投票选举多数党领袖，舒默公开支持率领先范霍伦。最高法院同日审理关于各州对半自动武器决策权的案件。",
+        "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "资深投资者警告：纳指可能暴跌50%，AI盈利放缓是触发因素之一",
+        "summary": "曾准确预警1987年股灾和互联网泡沫破裂的资深投资者Felix Zulauf预计，股市将先经历一波大涨，随后出现更大规模崩盘，纳指可能暴跌50%，AI盈利放缓是部分原因。",
+        "url": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "德银：昂贵的AI股票本身不会刺破泡沫，历史揭示真正触发因素",
+        "summary": "德意志银行分析师指出，AI革命的发展速度可能略快于历史先例，但总体仍遵循其他新技术的开发周期，仅凭高估值AI股票不足以引发市场泡沫破裂。",
+        "url": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美国职位空缺与制造业订单数据",
+        "summary": "市场关注即将发布的美国职位空缺和制造业订单数据，以评估劳动力市场和经济活动状况。",
+        "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋国会作证后续影响",
+        "summary": "黄仁勋周二闭门作证后，市场将继续关注国会议员对英伟达芯片出口管制及AI国家安全问题的后续表态。",
+        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "黄仁勋国会作证否认向中国间谍提供敏感信息，但出口管制审查风险持续",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "债券市场发出AI相关信贷风险警告",
+      "direction": "看空",
+      "asset_impact": "TLT, US10Y, SOXX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "美联储政策路径可能制约股市进一步上涨",
+      "direction": "看空",
+      "asset_impact": "SPY, QQQ, TLT",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "铜跨市场套利交易活跃，美国铜运往中国",
+      "direction": "看多",
+      "asset_impact": "COPX, FCX",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "福特结束德国整车生产并计提22亿美元费用，欧洲业务重组加速",
+      "direction": "看空",
+      "asset_impact": "F",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "SpaceX与特斯拉接近合并，市场预期升温",
+      "direction": "看多",
+      "asset_impact": "TSLA",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "Anthropic股价回升至IPO高点附近，期权市场押注进一步上涨",
+      "direction": "看多",
+      "asset_impact": "ANTH",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "资深投资者警告纳指可能暴跌50%，AI盈利放缓是触发因素",
+      "direction": "看空",
+      "asset_impact": "QQQ, NVDA",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
