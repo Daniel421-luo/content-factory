@@ -1,0 +1,74 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-03",
+  "headline": "Google 发布 Gemini 4 Live 语音模型，响应速度提升三倍；英伟达 CEO 黄仁勋在国会听证中承认芯片流入中国。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Google 发布 Gemini 4 Live 语音模型，响应速度提升三倍",
+        "summary": "Google 推出 Gemini 4 Live 语音 AI 模型，声称响应速度比上一代快三倍，并面向开发者推出“主动视频”功能，可分析实时摄像头画面。",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "source": "The Verge"
+      },
+      {
+        "title": "Android 17 更新强化高级保护功能",
+        "summary": "Google 在 12 月 Android 17 更新中增强了高级保护功能，更好地防御诈骗和其他威胁。",
+        "url": "https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "Pixel Watch 获 Wear OS 7.1 更新，支持自动解锁和提示转小组件",
+        "summary": "Wear OS 7.1 更新为近期 Pixel Watch 型号带来两个新功能：自动解锁和将提示转化为小组件。",
+        "url": "https://www.zdnet.com/tech/pixel-watch-update-unlock-custom-widgets-wear-os-7-1/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "英伟达 CEO 黄仁勋在国会听证中承认芯片流入中国",
+        "summary": "黄仁勋在 12 小时闭门作证中承认英伟达芯片被转运至中国，并作证称 JD Vance 曾施压董事会恢复其职位。",
+        "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Flock 裁员 28%，因城市弃用其车牌识别系统",
+        "summary": "公共安全公司 Flock 在 10 月裁员后再次裁减 28% 员工，同时加倍投入无人机业务，此前多个城市放弃其车牌识别器。",
+        "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Perplexity 发现自主 AI 黑客试图窃取令牌",
+        "summary": "针对 Perplexity 的网络攻击使用开源工具 Cairn 实施，类似广泛使用的 Artex 黑客工具，攻击由自主 AI 发起。",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Uber 在拉斯维加斯推出 robotaxi 服务",
+        "summary": "用户现在可以通过 Uber 在拉斯维加斯呼叫 robotaxi，与 Zoox 和 Waymo 的车辆一同在街头运营。",
+        "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+        "source": "Ars Technica"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "新基准揭示 AI 仍太“懒”无法自我改进",
+        "summary": "一项新基准测试暴露了当前最先进模型在自我改进能力上的意外弱点，表明 AI 暂时还无法自主提升。",
+        "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+        "source": "Wired"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "AI 软件工厂仍离不开人类帮助，Sonar CEO 表示",
+        "summary": "Sonar CEO Tariq Shaukat 认为，在可预见的未来，人类在确保编码代理获得正确信息和上下文方面仍扮演重要角色。",
+        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "深度伪造“脱衣”应用在欧洲禁令下仍可获取",
+        "summary": "尽管欧盟新禁令已生效，使用 AI 去除人物衣物的应用仍可在欧盟境内轻松获取。",
+        "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+        "source": "Wired"
+      }
+    ]
+  }
+}
