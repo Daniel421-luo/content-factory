@@ -1,0 +1,188 @@
+{
+  "title": "🌙 晚报 | 2026-12-02",
+  "headline": "巴菲特逝世引发市场缅怀，英伟达CEO国会作证遭两党质疑，美股12月开局平稳但AI信贷隐忧浮现。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货小幅走低，12月开局平稳",
+        "summary": "标普500期货在周二上涨后小幅回落，三大指数周二收高，AI相关股票领涨。",
+        "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美债收益率与油价齐升，或释放经济积极信号",
+        "summary": "油价与美债收益率再次同步上升，市场人士认为此次可能反映经济前景改善而非滞胀风险。",
+        "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "企业内部人士11月抄底力度创三年新高",
+        "summary": "高管在11月以三年来最高速度买入自家公司股票，被视为股市的积极信号。",
+        "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "巴菲特逝世，享年96岁",
+        "summary": "伯克希尔哈撒韦前董事长、传奇投资者沃伦·巴菲特去世，享年96岁。他被誉为“奥马哈先知”，以价值投资和慈善捐赠闻名。",
+        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "巴菲特日本投资大获成功，浮盈近130%",
+        "summary": "伯克希尔对日本五大商社的投资累计纸面收益接近130%（不含股息），成为其最成功的海外投资之一。",
+        "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "债券市场闪烁AI新警告：信贷市场暗藏隐忧",
+        "summary": "看似平静的信贷市场掩盖了潜在问题，债券市场正发出与AI相关的风险信号。",
+        "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "纽约证券交易所与纳斯达克竞逐代币化股票",
+        "summary": "两大交易所均推出计划，向投资者提供代表传统股票的数字化代币，竞争进入新领域。",
+        "url": "https://www.wsj.com/finance/stocks/nyse-and-nasdaq-rivalry-shifts-to-a-new-battleground-tokenized-stocks-7a7911e7?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "再生元制药拥有三大增长引擎和170亿美元资金",
+        "summary": "Dupixent利润因Eylea HD和Libtayo增长而飙升，新药获批和管线数据可能成为潜在催化剂。",
+        "url": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "福特将结束德国整车生产，计提至多22亿美元费用",
+        "summary": "福特计划停止在科隆工厂生产汽车，因无法看到该工厂实现盈利的途径，此举将影响其欧洲业务。",
+        "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "英伟达CEO黄仁勋国会作证遭两党质疑",
+        "summary": "共和党议员称黄仁勋在听证会上回避问题，存在“故意视而不见”；民主党议员要求查明英伟达是否违反出口管制法律。",
+        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋承认个人生活犯有“严重错误”",
+        "summary": "英伟达CEO在众议院外交事务委员会和中国委员会作证时，为多起婚外情道歉，但否认与Megaspeed高管分享机密信息。",
+        "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "参议院银行委员会主席称准备强制卢特尼克就英伟达作证",
+        "summary": "卢特尼克因处理英伟达相关事务受到审查，在退出作证后，参议院银行委员会主席表示准备强制其出席。",
+        "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+        "source": "CNBC"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "参议院民主党人推动限制伊朗战争资金，石油绕过美国封锁",
+        "summary": "参议院民主党人采取行动限制美国对伊朗军事行动的资金，同时货物继续绕过海军封锁。",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "众议院通过BAAJA许可法案，能源与科技行业受益",
+        "summary": "该法案受到能源和科技行业高度期待，人工智能的兴起将这两个行业的命运联系在一起。",
+        "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "source": "CNBC"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "美联储常备回购操作使用量连续三日超230亿美元",
+        "summary": "美联储常备回购工具再次活跃，使用量连续三天超过230亿美元，可能反映货币市场流动性压力。",
+        "url": "https://seekingalpha.com/article/4973846-fed-standing-repo-operations-back-at-work-with-usage-above-usd-23-billion-for-3-days?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "科技故障造成的经济损失超过许多自然灾害",
+        "summary": "微软宕机等近期科技中断已给美国造成超过60亿美元的经济损失，专家称并非人们想象。",
+        "url": "https://www.cbsnews.com/news/tech-outages-november-2026/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "FAA局长就11月全国停飞事件在参议院作证",
+        "summary": "FAA局长已向众议院议员通报空中交通管制系统升级需求，交通部长将于今日在参议院委员会作证。",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+        "source": "NPR"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "巴菲特逝世，伯克希尔哈撒韦未来领导层与资本配置受关注",
+      "direction": "中性",
+      "asset_impact": "BRK.A, BRK.B",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "英伟达CEO国会作证遭两党质疑，出口管制与国家安全审查风险上升",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "债券市场发出AI信贷风险警告，可能抑制AI相关股票估值",
+      "direction": "看空",
+      "asset_impact": "NVDA, MSFT, GOOGL, TLT",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "参议院民主党人推动限制伊朗战争资金，地缘风险溢价可能下降",
+      "direction": "看空",
+      "asset_impact": "USO, XLE",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "众议院通过BAAJA许可法案，利好能源与科技行业",
+      "direction": "看多",
+      "asset_impact": "XLE, XLK",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "企业内部人士11月抄底力度创三年新高，市场情绪积极",
+      "direction": "看多",
+      "asset_impact": "SPY, QQQ",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "美联储常备回购操作使用量高企，货币市场流动性值得关注",
+      "direction": "中性",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "纽约证券交易所与纳斯达克竞逐代币化股票，可能影响传统交易所格局",
+      "direction": "中性",
+      "asset_impact": "ICE, NDAQ",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
