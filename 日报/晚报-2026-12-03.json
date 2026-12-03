@@ -1,0 +1,178 @@
+{
+  "title": "🌙 晚报 | 2026-12-03",
+  "headline": "比特币因量子安全担忧重挫，黄仁勋国会作证否认蓄意向中国输送芯片，美股期货在关键就业报告前走低。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货下跌，道指七连涨后动能减弱",
+        "summary": "美股期货在道指连续第七个交易日上涨后走低，市场等待周五公布的非农就业报告。",
+        "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "比特币重挫11%，量子安全担忧升温",
+        "summary": "比特币因市场担忧AI与量子计算可能破解加密技术而大幅下跌，科技巨头联合呼吁加强加密标准。",
+        "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+        "source": "CNBC"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "花旗预计标普500明年有望升至8300点，周期股领涨",
+        "summary": "花旗对标普500给出明年8300点的目标，认为周期股将接棒领涨，但道路颠簸。",
+        "url": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "英国11月汽油价格创纪录最大月度跌幅",
+        "summary": "英国11月汽油价格下跌16便士，创有记录以来最大月度跌幅，但仍高于美以与伊朗冲突前水平。",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "Snowflake营收指引超预期，股价大涨",
+        "summary": "Snowflake产品营收增长连续第四个季度加速，尽管盈利不及预期，但强劲的销售展望推动股价上涨。",
+        "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Salesforce财报后股价大跌，增长放缓引发担忧",
+        "summary": "Salesforce当前季度销售指引低于预期，投资者对增长放缓感到担忧，股价大幅下挫。",
+        "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "福特因一氧化碳风险召回70.4万辆汽车，涉及两起死亡",
+        "summary": "美国国家公路交通安全管理局表示，福特已知悉两起可能与缺陷相关的死亡事件，召回涉及Escape和Bronco Sport车型。",
+        "url": "https://www.cbsnews.com/news/ford-recall-carbon-monoxide-leak-escape-bronco-sport/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "黄仁勋国会作证：否认蓄意向中国输送芯片，承诺彻查",
+        "summary": "英伟达CEO黄仁勋在参议院银行委员会作证时表示，公司不知情地向任何将芯片转售至中国的公司出售了先进AI芯片，并承诺将“彻查”此事。",
+        "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "高盛上调美光评级至买入，看好DRAM供应紧张",
+        "summary": "高盛将美光评级从卖出上调至买入，理由是DRAM供应紧张、服务器需求韧性以及风险回报比改善。",
+        "url": "https://www.cnbc.com/2026/12/03/micron-goldman-sachs-upgrade-buy-dram.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英伟达芯片被用于训练伊朗卫星AI，随后用于攻击美军",
+        "summary": "据CNBC查阅的文件，英伟达芯片被用于训练一颗伊朗拥有的卫星的AI，该卫星随后瞄准了美国军事基地。",
+        "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+        "source": "CNBC"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "俄罗斯敦促外国外交官撤离基辅，空袭波及德国使馆",
+        "summary": "俄罗斯敦促外国政府撤离驻基辅外交使团，此前空袭损坏了德国大使馆和英国特使官邸，乌克兰呼吁盟友加快防空支援。",
+        "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+        "source": "CNBC"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "科技巨头联合警告AI威胁，呼吁加强加密标准",
+        "summary": "OpenAI、Anthropic、微软和谷歌等科技巨头联合呼吁组织立即加强加密标准，以应对AI带来的安全威胁。",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "美国租金预计2027年上涨，结束多年放缓趋势",
+        "summary": "一项新分析发现，美国许多地区的租户明年可能面临更高的住房成本。",
+        "url": "https://www.cbsnews.com/news/rent-housing-costs-2027-realtor/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "周五非农就业报告",
+        "summary": "市场高度关注的11月非农就业报告将于周五公布，可能影响美联储政策预期。",
+        "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "比特币因量子安全担忧重挫，加密市场情绪恶化",
+      "direction": "看空",
+      "asset_impact": "BTC, COIN",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "黄仁勋国会作证否认蓄意对华售芯，但承认未看清地缘风险",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "高盛上调美光至买入，看好DRAM供应紧张",
+      "direction": "看多",
+      "asset_impact": "MU",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "Snowflake营收指引超预期，股价大涨",
+      "direction": "看多",
+      "asset_impact": "SNOW",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "Salesforce销售指引疲软，增长放缓担忧加剧",
+      "direction": "看空",
+      "asset_impact": "CRM",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "俄罗斯空袭基辅波及德国使馆，地缘紧张升级",
+      "direction": "看空",
+      "asset_impact": "USO, XLE",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "科技巨头联合警告AI加密威胁，网络安全股跳涨",
+      "direction": "看多",
+      "asset_impact": "CIBR, HACK",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "花旗预计标普500明年升至8300点，周期股领涨",
+      "direction": "看多",
+      "asset_impact": "SPY, XLI",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "福特召回70.4万辆汽车，涉及两起死亡",
+      "direction": "看空",
+      "asset_impact": "F",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    }
+  ]
+}
