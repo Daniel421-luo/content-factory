@@ -1,0 +1,188 @@
+{
+  "title": "🌙 晚报 | 2026-12-04",
+  "headline": "黄仁勋国会作证承认AI芯片被走私至中国，比特币因量子加密担忧跌至两年低点，市场静待周五非农。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "标普500期货持平，交易员等待11月非农就业报告",
+        "summary": "美股期货在周五关键就业数据公布前走势平稳，市场关注非农就业报告对美联储政策路径的指引。",
+        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "比特币跌至两年低点，AI加密威胁引发抛售",
+        "summary": "在NSA发布后量子加密警告及科技巨头联合呼吁更新加密系统后，比特币大幅下挫至两年低位，加密货币市场情绪显著恶化。",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "印度央行意外加息50个基点，通胀压力持续",
+        "summary": "印度储备银行加息幅度超出预期，10月零售通胀达6.09%，多位经济学家预计通胀将维持高位至2027年中。",
+        "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普称美联储会议前接到沃什电话",
+        "summary": "特朗普表示与沃什讨论了经济和劳动力市场，此番通话发生在美联储议息会议之前，引发市场对货币政策政治化的关注。",
+        "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "瑞银：全球亿万富翁人数创历史新高，总财富近20万亿美元",
+        "summary": "瑞银报告显示全球亿万富翁人数达到纪录高位，合计财富接近20万亿美元，财富集中度进一步上升。",
+        "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "穆迪下调耐克评级，因转型漫长且现金流疲弱",
+        "summary": "穆迪将耐克高级无担保评级从A2下调至A3，展望维持负面，理由包括转型周期拉长及大中华区压力。",
+        "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Anthropic将按快速通道纳入纳斯达克100指数",
+        "summary": "纳斯达克宣布Anthropic将于12月按新上市公司加速纳入流程加入纳斯达克100指数，距其上市仅数周。",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "IBM因加密安全担忧上涨，或成后量子加密受益者",
+        "summary": "IBM的安全软件、企业客户关系及量子投资被视为在后量子加密 adoption 加速中的潜在优势，股价受此提振。",
+        "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特斯拉年度股东大会：马斯克谈机器人手与Cybercab，未提供SpaceX合并新细节",
+        "summary": "特斯拉年度股东大会涵盖机器人手、Cybercab等话题，但投资者最关心的SpaceX合并前景未获新信息。",
+        "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "黄仁勋参议院作证承认AI芯片被走私至中国，两党严厉质询",
+        "summary": "英伟达CEO黄仁勋在参议院银行委员会作证时首次承认先进AI芯片被走私至中国，否认公司蓄意销售，并承诺彻查；两党议员就其与中国相关人士的关系及国家安全问题展开激烈质询。",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "消息称英伟达芯片走私案在商务部内部搁置，调查转向FBI",
+        "summary": "有消息源称，英伟达芯片走私案件在商务部内部被搁置，调查人员转而求助FBI，引发对出口管制执行力的质疑。",
+        "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "英伟达回应：黄仁勋作证彰显国家安全承诺",
+        "summary": "英伟达表示黄仁勋的参议院作证强调了公司对国家安全及美国技术领导地位的承诺。",
+        "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI占标普500权重约四成，黄仁勋风波加剧AI波动",
+        "summary": "据一项估算，标普500中每10美元约有4美元直接与AI建设相关，黄仁勋受质询及AI波动上升令市场敞口风险受关注。",
+        "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "NSA敦促科技行业为后量子安全威胁做准备",
+        "summary": "美国国家安全局警告称对手已在收集加密数据以备量子计算破解，敦促行业更新加密系统，引发市场对量子安全及加密货币的广泛担忧。",
+        "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AI加密威胁冲击比特币，加密市场情绪恶化",
+        "summary": "AI对加密技术的潜在威胁成为比特币最新利空，比特币此前已在交易员中失去光泽，量子安全担忧进一步打压市场情绪。",
+        "url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "伯克希尔董事会面临激进投资者新威胁",
+        "summary": "巴菲特卸任后，伯克希尔CEO阿贝尔面临对该公司独特文化容忍度更低、更愿意在股价跑输时发声的投资者群体。",
+        "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "周五非农就业报告",
+        "summary": "市场聚焦周五公布的11月非农就业报告，该数据可能影响美联储12月议息会议决策。",
+        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "黄仁勋参议院作证承认芯片走私，两党施压升级",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "NSA后量子加密警告引发比特币跌至两年低点",
+      "direction": "看空",
+      "asset_impact": "BTC-USD, COIN",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "IBM被视为后量子加密 adoption 受益者",
+      "direction": "看多",
+      "asset_impact": "IBM",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "Anthropic快速纳入纳斯达克100指数",
+      "direction": "看多",
+      "asset_impact": "QQQ",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "穆迪下调耐克评级至A3，展望负面",
+      "direction": "看空",
+      "asset_impact": "NKE",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "印度央行意外加息50基点，通胀高企",
+      "direction": "看空",
+      "asset_impact": "INDA, EPI",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "AI占标普500权重约四成，集中度风险上升",
+      "direction": "中性",
+      "asset_impact": "SPY, QQQ",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "特斯拉股东大会未提供SpaceX合并新细节",
+      "direction": "中性",
+      "asset_impact": "TSLA",
+      "confidence": 2,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    }
+  ]
+}
