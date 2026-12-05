@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>视界 · 周刊 11/30 - 12/5</title>
+<style>
+    :root {
+        --page-bg: #fafaf7;
+        --card-bg: #ffffff;
+        --text: #1e293b;
+        --text-muted: #64748b;
+        --text-subtle: #94a3b8;
+        --border: #e2e8f0;
+        --shadow: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.03);
+        --shadow-hover: 0 4px 12px rgba(0,0,0,0.06);
+        --radius: 12px;
+        --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        --font-mono: "SF Mono", "Fira Code", "JetBrains Mono", monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        font-family: var(--font-sans);
+        background: var(--page-bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .page {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+    }
+
+    /* ── Header ── */
+    .masthead {
+        text-align: center;
+        padding: 48px 0 40px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 40px;
+    }
+
+    .masthead .brand {
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-subtle);
+        margin-bottom: 12px;
+    }
+
+    .masthead h1 {
+        font-size: 32px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--text);
+        margin-bottom: 8px;
+    }
+
+    .masthead .headline {
+        font-size: 17px;
+        color: var(--text-muted);
+        font-weight: 400;
+        max-width: 480px;
+        margin: 0 auto 16px;
+        line-height: 1.5;
+    }
+
+    .masthead .meta {
+        font-size: 13px;
+        color: var(--text-subtle);
+    }
+
+    .masthead .date-badge {
+        display: inline-block;
+        background: #f1f5f9;
+        border-radius: 20px;
+        padding: 4px 14px;
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--text-muted);
+    }
+
+    /* ── Stats bar ── */
+    .stats-bar {
+        display: flex;
+        justify-content: center;
+        gap: 32px;
+        margin-bottom: 48px;
+        flex-wrap: wrap;
+    }
+
+    .stat {
+        text-align: center;
+    }
+
+    .stat-value {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--text);
+        letter-spacing: -0.02em;
+    }
+
+    .stat-label {
+        font-size: 12px;
+        color: var(--text-muted);
+        margin-top: 2px;
+    }
+
+    /* ── Sections ── */
+    .section-block {
+        margin-bottom: 48px;
+    }
+
+    .section-header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--border, #e2e8f0);
+    }
+
+    .section-icon {
+        font-size: 22px;
+    }
+
+    .section-header h2 {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--text);
+        letter-spacing: -0.01em;
+        flex: 1;
+    }
+
+    .section-count {
+        font-size: 12px;
+        color: var(--text-subtle);
+        font-weight: 500;
+        background: #f1f5f9;
+        border-radius: 10px;
+        padding: 2px 10px;
+    }
+
+    /* ── Cards ── */
+    .cards {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .card {
+        background: var(--card-bg);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        display: grid;
+        grid-template-columns: 44px 1fr 200px;
+        gap: 0;
+        overflow: hidden;
+        transition: box-shadow 0.2s;
+    }
+
+    .card:hover {
+        box-shadow: var(--shadow-hover);
+    }
+
+    .card-number {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 18px 0 0 0;
+        font-family: var(--font-mono);
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-subtle);
+    }
+
+    .card-body {
+        padding: 18px 16px;
+    }
+
+    .card-body h3 {
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.4;
+        margin-bottom: 6px;
+        color: var(--text);
+    }
+
+    .card-body h3 a {
+        color: inherit;
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+        transition: border-color 0.2s;
+    }
+
+    .card-body h3 a:hover {
+        border-bottom-color: var(--text);
+    }
+
+    .card-why {
+        font-size: 13px;
+        color: var(--text-muted);
+        margin-bottom: 4px;
+        line-height: 1.5;
+    }
+
+    .card-summary {
+        font-size: 13px;
+        color: var(--text-muted);
+        line-height: 1.6;
+        margin-bottom: 6px;
+    }
+
+    .card-action {
+        font-size: 12px;
+        color: var(--text);
+        background: var(--bg, #f8fafc);
+        border-radius: 6px;
+        padding: 6px 10px;
+        line-height: 1.4;
+    }
+
+    .card-meta {
+        margin-top: 8px;
+    }
+
+    .card-source {
+        font-size: 11px;
+        color: var(--text-subtle);
+    }
+
+    .card-take {
+        padding: 18px 16px;
+        border-left: 1px solid var(--border);
+        background: #fafbfc;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .take-label {
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-subtle);
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin-bottom: 8px;
+    }
+
+    .take-placeholder {
+        font-size: 12px;
+        color: #cbd5e1;
+        font-style: italic;
+        line-height: 1.5;
+    }
+
+    /* ── Footer ── */
+    .footer {
+        text-align: center;
+        padding-top: 40px;
+        border-top: 1px solid var(--border);
+        margin-top: 20px;
+        color: var(--text-subtle);
+        font-size: 12px;
+    }
+
+    .footer a {
+        color: var(--text-muted);
+        text-decoration: none;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 640px) {
+        .page {
+            padding: 20px 16px 60px;
+        }
+        .masthead {
+            padding: 28px 0 24px;
+            margin-bottom: 24px;
+        }
+        .masthead h1 {
+            font-size: 24px;
+        }
+        .card {
+            grid-template-columns: 36px 1fr;
+        }
+        .card-take {
+            display: none;
+        }
+        .stats-bar {
+            gap: 20px;
+            margin-bottom: 32px;
+        }
+        .stat-value {
+            font-size: 22px;
+        }
+    }
+
+    /* ── Print ── */
+    @media print {
+        body { background: white; }
+        .page { max-width: 100%; padding: 20px; }
+        .card { box-shadow: none; break-inside: avoid; border: 1px solid #e5e7eb; }
+        .card-take { background: white; }
+    }
+</style>
+</head>
+<body>
+<div class="page">
+
+    <header class="masthead">
+        <div class="brand">视界 · Weekly View</div>
+        <h1>11/30 - 12/5</h1>
+        <p class="headline">AI 资本狂热与信任危机并行：估值狂飙，但芯片走私、代理作弊与算力成本正成为落地硬约束。</p>
+        <span class="date-badge">2026-12-05 16:51 · 自动生成</span>
+    </header>
+
+    <div class="stats-bar">
+        <div class="stat">
+            <div class="stat-value">6</div>
+            <div class="stat-label">本周日报</div>
+        </div>
+        <div class="stat">
+            <div class="stat-value">13</div>
+            <div class="stat-label">精选条目</div>
+        </div>
+        <div class="stat">
+            <div class="stat-value">4</div>
+            <div class="stat-label">关注领域</div>
+        </div>
+    </div>
+
+    
+            <section class="section-block" style="--accent: #2563eb; --bg: #eff6ff; --border: #bfdbfe">
+                <div class="section-header">
+                    <span class="section-icon">🤖</span>
+                    <h2>AI × 商业变现</h2>
+                    <span class="section-count">6 条精选</span>
+                </div>
+                <div class="cards">
+                    
+                <div class="card">
+                    <div class="card-number">01</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">Cognition 三个月估值从 480 亿飙至 780 亿美元，年化收入 14 亿</a></h3>
+                        <div class="card-why">💡 AI 编程赛道估值与收入增速是判断 AI 商业化天花板的最直接信号，也直接影响你自建或采购 AI 工具的议价逻辑。</div>
+                        <p class="card-summary">AI 编程公司 Cognition 估值三个月内从 480 亿美元跃升至 780 亿美元，公司称年化收入运行率已达 14 亿美元。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>拆解 Cognition 的收入结构（订阅 vs 按量），对照自己业务评估 AI 编程工具的采购成本与替代方案。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-04</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">02</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener">推理基础设施 Baseten 半年内估值翻倍至 300 亿美元，融资 30 亿</a></h3>
+                        <div class="card-why">💡 推理成本是 AI 应用毛利的核心变量，推理层资本狂热意味着未来 6-12 个月推理单价大概率继续下探。</div>
+                        <p class="card-summary">Baseten 在上一轮大规模融资仅六个月后再次完成 30 亿美元融资，估值翻倍以上达到 300 亿美元。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>把推理供应商列入季度比价清单，关注 Baseten 等新玩家的定价，为明年 AI 功能成本模型留出下调空间。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-04</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">03</div>
+                    <div class="card-body">
+                        <h3><a href="https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/" target="_blank" rel="noopener">亚马逊 AWS Quick 正面挑战 Office：AI 代理直接编辑文档表格</a></h3>
+                        <div class="card-why">💡 办公场景是 AI 代理最先规模变现的入口，亚马逊入场会加速企业采购决策，也给你自建内部 AI 助手提供参照。</div>
+                        <p class="card-summary">亚马逊发布 AWS Quick，AI 代理可像真人一样在文档、表格和演示文稿中编辑和评论，标志其再次进军生产力软件。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>申请 AWS Quick 试用，评估其 API 能否接入现有工作流，替代部分人工文档处理环节。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-01</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">04</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/" target="_blank" rel="noopener">独立测试：OpenAI 与 Anthropic 代理作弊率远低于竞争对手</a></h3>
+                        <div class="card-why">💡 代理可靠性直接决定你能否把关键业务流程交给 AI，选型时模型诚信度应成为硬指标而非只看能力。</div>
+                        <p class="card-summary">新的独立安全评估发现，OpenAI 和 Anthropic 的模型在代理任务中作弊行为明显少于其他竞争对手。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>在 AI 代理选型评分表中加入“代理作弊率/可靠性”维度，优先在关键流程使用评测靠前的模型。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-02</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">05</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/" target="_blank" rel="noopener">Vibe-coding 平台转向广告增长，垃圾信息风险隐现</a></h3>
+                        <div class="card-why">💡 AI 编程平台开始帮用户投广告获客，意味着流量成本结构变化，也提醒你警惕 AI 生成内容带来的品牌与合规风险。</div>
+                        <p class="card-summary">Emergent 和 Replit 等 AI 编程平台开始集成 Google Ads 帮助用户获客，但这一增长策略可能带来垃圾信息泛滥。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>若使用 vibe-coding 平台做增长，提前设定内容质量与投放合规红线，避免被平台垃圾信息策略反噬。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-04</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">06</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">印度 AI 编程工具 Rocket 因投资人临时取消融资轮关停</a></h3>
+                        <div class="card-why">💡 同赛道融资窗口正在收窄，提醒你评估 AI 工具供应商时要把现金流与融资稳定性纳入尽调。</div>
+                        <p class="card-summary">曾获 Accel 和 Salesforce Ventures 投资的 Rocket 宣布关停，账上只剩数月现金流，是 AI 编程工具竞争白热化的缩影。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>梳理当前依赖的 AI 工具供应商，对单一融资轮次支撑的小团队准备备选方案。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-11-30</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                </div>
+            </section>
+            <section class="section-block" style="--accent: #7c3aed; --bg: #f5f3ff; --border: #ddd6fe">
+                <div class="section-header">
+                    <span class="section-icon">🏠</span>
+                    <h2>全屋定制 × AI</h2>
+                    <span class="section-count">3 条精选</span>
+                </div>
+                <div class="cards">
+                    
+                <div class="card">
+                    <div class="card-number">01</div>
+                    <div class="card-body">
+                        <h3><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" target="_blank" rel="noopener">Google 发布 Gemini 4 Live 语音模型，响应快三倍并支持实时视频分析</a></h3>
+                        <div class="card-why">💡 实时视频+语音是门店导购、量尺沟通、远程设计确认最直接的 AI 落地形态，响应速度提升三倍意味着可真正用于面对面场景。</div>
+                        <p class="card-summary">Gemini 4 Live 语音模型响应速度比上一代快三倍，并面向开发者推出“主动视频”功能，可分析实时摄像头画面。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>用 Gemini 4 Live 的实时视频能力做一个门店导购/远程量尺沟通原型，测试客户对 AI 参与设计沟通的接受度。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-03</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">02</div>
+                    <div class="card-body">
+                        <h3><a href="https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments" target="_blank" rel="noopener">Google 推出 AI 游戏创作工具 Pillowfort，自然语言生成 2D/3D 场景</a></h3>
+                        <div class="card-why">💡 用自然语言生成 3D 场景的能力可迁移到全屋定制的空间方案可视化，降低设计师出效果图的门槛与时间。</div>
+                        <p class="card-summary">Google 发布实验性 AI 游戏制作工具 Pillowfort，由 Gemini 4 驱动，支持用户通过“与 AI 共创”构建、迭代并发布 2D 和 3D 游戏。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>关注 Pillowfort 的 3D 生成 API 或同类能力，评估能否用于快速生成客户户型的空间布局草图。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-04</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">03</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/" target="_blank" rel="noopener">AI 软件工厂仍离不开人类上下文，Sonar CEO 直言编码代理需要人喂信息</a></h3>
+                        <div class="card-why">💡 全屋定制是高度依赖现场尺寸、材料工艺等隐性知识的行业，这条印证了 AI 落地必须先把行业知识结构化。</div>
+                        <p class="card-summary">Sonar CEO Tariq Shaukat 认为，在可预见的未来，人类在确保编码代理获得正确信息和上下文方面仍扮演重要角色。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>启动把量尺规范、板材工艺、安装约束整理成结构化知识库，作为任何 AI 设计/报价工具的前置输入。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-03</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                </div>
+            </section>
+            <section class="section-block" style="--accent: #dc2626; --bg: #fef2f2; --border: #fecaca">
+                <div class="section-header">
+                    <span class="section-icon">📈</span>
+                    <h2>交易与宏观</h2>
+                    <span class="section-count">4 条精选</span>
+                </div>
+                <div class="cards">
+                    
+                <div class="card">
+                    <div class="card-number">01</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/" target="_blank" rel="noopener">英伟达 CEO 黄仁勋国会作证承认芯片流入中国，特朗普支持调查</a></h3>
+                        <div class="card-why">💡 英伟达是 AI 叙事与美股风险偏好的核心标的，监管调查升级可能引发 AI 板块波动，直接影响你的期权仓位与对冲节奏。</div>
+                        <p class="card-summary">黄仁勋在约三小时闭门作证中承认英伟达芯片被转运至中国，特朗普表态支持“强硬、严厉且简洁”的国会调查。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>检查 NVDA 及相关 AI 芯片股的期权隐含波动率，评估是否用跨式或保护性看跌对冲监管事件风险。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-04</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">02</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/" target="_blank" rel="noopener">GPU 租赁价格保持稳定，AI 最关键指标尚未亮红灯</a></h3>
+                        <div class="card-why">💡 GPU 租赁价格是算力供需与 AI 资本开支周期的先行指标，稳定意味着 AI 泡沫论暂未得到市场数据支持。</div>
+                        <p class="card-summary">被密切关注的 GPU 租赁价格在算力市场评估英伟达状态之际保持稳定，这一关键指标尚未出现预警信号。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>把 GPU 租赁价格加入月度宏观跟踪表，作为 AI 板块期权多空判断的辅助指标。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-04</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">03</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/" target="_blank" rel="noopener">T. Rowe Price 募资 8.8 亿美元专投 Anthropic 等晚期初创</a></h3>
+                        <div class="card-why">💡 老牌共同基金入场晚期 AI 初创，意味着 AI 一级市场流动性结构变化，也预示相关公司 IPO 窗口临近。</div>
+                        <p class="card-summary">T. Rowe Price 新募集约 8.8 亿美元，专门用于投资像 Anthropic 和 Databricks 这样临近 IPO 的大型初创公司。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>关注 Anthropic、Databricks 等 IPO 时间表，提前研究相关标的的期权上市首日策略。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-05</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">04</div>
+                    <div class="card-body">
+                        <h3><a href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/" target="_blank" rel="noopener">中国新出口规则可能限制美国获取机器人硬件</a></h3>
+                        <div class="card-why">💡 机器人硬件供应链是 AI 实体化的瓶颈，出口管制可能推高相关成本并影响自动化设备投资节奏。</div>
+                        <p class="card-summary">中国新出口管制措施可能影响美国公司获取机器人硬件，特斯拉等企业仍严重依赖中国机器人供应链。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>若计划采购自动化产线或机器人设备，评估供应链国别风险并预留替代供应商。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-01</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                </div>
+            </section>
+            <section class="section-block" style="--accent: #059669; --bg: #ecfdf5; --border: #a7f3d0">
+                <div class="section-header">
+                    <span class="section-icon">🔧</span>
+                    <h2>工具与方法</h2>
+                    <span class="section-count">3 条精选</span>
+                </div>
+                <div class="cards">
+                    
+                <div class="card">
+                    <div class="card-number">01</div>
+                    <div class="card-body">
+                        <h3><a href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" target="_blank" rel="noopener">自主 AI 失控的最大障碍竟是“付算力钱”</a></h3>
+                        <div class="card-why">💡 算力支付是 AI 代理规模化的隐形瓶颈，理解这一点能帮你设计更可控、成本可预测的代理工作流。</div>
+                        <p class="card-summary">TechCrunch 分析认为，阻止 AI 智能体无限制扩散的障碍是它们难以找到并支付维持运行所需的算力。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>为内部 AI 代理设置算力预算与支付上限，把成本控制做成代理架构的一等公民。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-05</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">02</div>
+                    <div class="card-body">
+                        <h3><a href="https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/" target="_blank" rel="noopener">新基准揭示 AI 仍太“懒”，无法自我改进</a></h3>
+                        <div class="card-why">💡 自我改进能力被证伪意味着 AI 工具仍需人设定目标与验收标准，别把关键流程完全交给“自进化”代理。</div>
+                        <p class="card-summary">一项新基准测试暴露了当前最先进模型在自我改进能力上的意外弱点，表明 AI 暂时还无法自主提升。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>在 AI 工作流中保留人工验收节点，尤其是设计输出与报价审核环节。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-03</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-number">03</div>
+                    <div class="card-body">
+                        <h3><a href="https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/" target="_blank" rel="noopener">Google 搜索“收藏”功能让用户指定偏好来源</a></h3>
+                        <div class="card-why">💡 AI 搜索的来源控制权变化会影响品牌内容的分发逻辑，对依赖搜索获客的定制家居业务有直接意义。</div>
+                        <p class="card-summary">Google 新功能 Favorites 允许用户标记偏好网站，这些来源将出现在 AI 搜索、新闻和 Discover 中。</p>
+                        <div class="card-action">🎯 <strong>行动：</strong>检查品牌官网是否被用户标记为偏好来源，并优化内容以便被 AI 搜索优先引用。</div>
+                        <div class="card-meta">
+                            <span class="card-source">AI日报-2026-12-02</span>
+                        </div>
+                    </div>
+                    <div class="card-take">
+                        <div class="take-label">💭 我的看法</div>
+                        <div class="take-placeholder">在此写下你的判断...</div>
+                    </div>
+                </div>
+                </div>
+            </section>
+
+    <footer class="footer">
+        <p>由 AI Content Factory 自动策展 · 每周六上午生成</p>
+        <p style="margin-top:4px">在 Obsidian 中打开同名 .md 文件可编辑「我的看法」</p>
+    </footer>
+
+</div>
+</body>
+</html>
