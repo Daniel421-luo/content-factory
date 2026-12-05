@@ -1,0 +1,73 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-06",
+  "headline": "OpenAI 年化收入约 500 亿美元但季度停滞，英伟达因黄仁勋调查延迟财报并自曝高层问题，TSMC 亚利桑那再投千亿建厂。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Pebble 推出 75 美元智能戒指 Index 01，主打 AI 笔记与提醒",
+        "summary": "Pebble 的新戒指 Index 01 售价 75 美元，能记录笔记和提醒，即使不依赖 AI 功能也有实用价值，把 AI 代理的入口戴在手上。",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "加州新规：2027 年起用户可要求转接人工客服",
+        "summary": "加州通过法律，要求大型企业从 2027 年起必须应客户要求提供真人客服，15 分钟内响应或安排回电，直接回应聊天机器人泛滥带来的不满。",
+        "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "source": "Ars Technica"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "OpenAI 年化收入约 500 亿美元，但季度增长停滞",
+        "summary": "据报道 OpenAI 年化收入徘徊在 500 亿美元，本季度增长停滞，部分原因是两款新前沿模型出现计费问题，广告收入可能有所改善。",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "英伟达 SEC 文件自曝高层“基调”问题，黄仁勋调查持续",
+        "summary": "英伟达在延迟提交季报的 SEC 文件中将问题归咎于“高层基调”，正值国会调查 CEO 黄仁勋之际，公司治理压力升级。",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "TSMC 亚利桑那第五座晶圆厂动工，追加 1000 亿美元投资",
+        "summary": "台积电在亚利桑那州破土动工第五座芯片厂，并宣布追加 1000 亿美元投资，特朗普与多位科技 CEO 出席，凸显 AI 芯片需求旺盛。",
+        "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "source": "The Verge"
+      },
+      {
+        "title": "机器人士兵初创公司 Foundation 陷入内爆，联合创始人被解雇后起诉",
+        "summary": "机器人士兵初创公司 Foundation 在解雇联合创始人后陷入混乱，出现拖欠工资，联合创始人诉讼指控 CEO 是“惯犯骗子”。",
+        "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "source": "Ars Technica"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "黄仁勋国会作证被批“令人尴尬”，138 次“不记得”",
+        "summary": "英伟达 CEO 黄仁勋在闭门国会作证中说了 138 次“我不记得”和 122 次“我不知道”，Wired 评论称其表现傲慢、幼稚，呼吁他下台。",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "GPTZero 称 42% 的 LinkedIn 帖子由 AI 生成",
+        "summary": "AI 检测工具 GPTZero 扫描发现 LinkedIn 上 42% 的帖子为 AI 生成，并已扩展至 Facebook、X、Reddit 和 YouTube，引发对平台内容真实性的关注。",
+        "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "Chamberlain 更新服务条款，永久授权用户数据并可能用于训练 AI",
+        "summary": "拥有美国多数车库门 opener 品牌的 Chamberlain 将于 2027 年 1 月 6 日更新条款，授予自己永久使用用户数据的权利，并可能用于训练 AI，引发隐私担忧。",
+        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+        "source": "The Verge"
+      },
+      {
+        "title": "Odyssey CEO 谈世界模型如何训练机器人",
+        "summary": "Odyssey CEO Oliver Cameron 在 Decoder 播客中讨论世界模型如何控制机器人和现实设备，分享从自动驾驶到通用机器人的技术路径。",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "source": "The Verge"
+      }
+    ]
+  }
+}
