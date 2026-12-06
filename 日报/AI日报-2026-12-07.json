@@ -1,0 +1,49 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-07",
+  "headline": "OpenAI 与 Anthropic 联合披露互联网加密底层存在数学缺陷，YouTube 与 Tidal 同步收紧 AI 音乐变现。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "YouTube 将“完全由 AI 生成”的音乐剔出订阅分成池",
+        "summary": "YouTube 宣布不再把完全由 AI 生成的曲目纳入订阅收入分成，但并未下架或彻底取消其变现资格；同时上线新的肖像检测工具，用于标记 AI 模仿者。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "source": "The Verge"
+      },
+      {
+        "title": "Tidal 将清除 2900 万首 AI 生成歌曲并禁止后续上传",
+        "summary": "Tidal 计划从平台移除 2900 万首 AI 生成歌曲，并禁止未来上传此类内容，以安抚艺术家和听众，成为又一家对 AI 音乐“零容忍”的流媒体平台。",
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "source": "Wired"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "OpenAI 与 Anthropic 联合披露互联网加密底层存在数学缺陷",
+        "summary": "两家公司分别发现当前互联网安全所依赖的密码学在数学层面存在弱点，并已立即向相关方披露；双方强调这些漏洞“并非迫在眉睫的威胁”，但事件已引发联邦安全机构警觉。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "source": "The Verge"
+      },
+      {
+        "title": "AI 相关裁员今年已致美国损失约 100 亿美元年薪",
+        "summary": "ZDNet 汇总数据显示，今年美国有 139,585 个岗位被归因于 AI 的裁员削减，估算对应约 100 亿美元年度工资损失，并给出了各州受影响程度的追踪。",
+        "url": "https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/",
+        "source": "ZDNet"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "Pangram CEO：不应把 AI 检测器当成“绝对可靠”",
+        "summary": "Pangram 首席执行官 Max Spero 公开表示，把该公司的 AI 检测工具视为“不会出错”是错误期待，为当前 AI 内容检测的可靠性争论再添一把火。",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "含糊其辞的“AI 加密恐慌”：一场由模糊发言引发的误会",
+        "summary": "Wired 复盘过去一周科技圈围绕“加密已被攻破”的传言，指出大量含糊表态、误导性猜测与关键人物沉默共同放大了恐慌，而事实并非如此。",
+        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+        "source": "Wired"
+      }
+    ]
+  }
+}
