@@ -1,0 +1,194 @@
+{
+  "title": "🌙 晚报 | 2026-12-06",
+  "headline": "英伟达因内控重大缺陷推迟季报、比特币跌破4.1万美元，AI信任危机叠加就业疲软令市场承压，美联储议息与通胀数据成下周关键。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "比特币跌破4.1万美元，一个月内腰斩",
+        "summary": "受AI破解加密担忧与NSA警告持续发酵影响，比特币周末跌破4.1万美元，较一个月前水平下跌约一半；50日均线下穿200日均线，技术面指向进一步下行压力。",
+        "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英伟达推迟季报，承认内控存在重大缺陷",
+        "summary": "英伟达向SEC提交文件称，因高管关系披露存在重大内控缺陷、过往审计报告不可依赖，将推迟10-Q申报，并仍在调查黄仁勋与Alice Huang的关系是否违反法律或公司政策。",
+        "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+        "source": "WSJ"
+      },
+      {
+        "title": "华尔街启动23/5全天候交易",
+        "summary": "包括纳斯达克在内的五家美国交易所将于本周日启动全天候股票交易，延长交易时段或改变流动性与波动结构。",
+        "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "11月非农意外减少6000人，远逊预期",
+        "summary": "美国11月非农就业意外减少6000人，经济学家此前预期增加9万人，失业数据凸显高利率与通胀下雇主招聘踩刹车，强化市场对美联储下周降息的押注。",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC"
+      },
+      {
+        "title": "OECD上调英国增长展望，但警告通胀风险仍存",
+        "summary": "OECD上调英国经济增长预测，但指出能源成本上升与天气波动可能拖累明年增长，通胀风险仍未消除。",
+        "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC"
+      },
+      {
+        "title": "特朗普签署能源项目审批加速法案",
+        "summary": "特朗普签署新法加快联邦许可审批流程，数据中心与能源基础设施相关群体预计受益。",
+        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "source": "CNBC"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "美国银行投资者私下讨论CEO莫伊尼汉去留",
+        "summary": "部分美国银行投资者私下质疑CEO布莱恩·莫伊尼汉的谨慎策略是否正在拖累银行表现，讨论是否应更换掌门人。",
+        "url": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
+        "source": "WSJ"
+      },
+      {
+        "title": "GameStop游戏藏品拍卖竞价达1亿美元",
+        "summary": "GameStop拍卖价值约1.4万美元估值的游戏藏品库，竞价已升至1亿美元，包含复古游戏、主机与等身雕像等。",
+        "url": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "黄仁勋国会作证后离职概率再度上升",
+        "summary": "黄仁勋因与前Megaspeed高管Alice Huang的关系遭两党严厉质询，博彩市场显示其离开英伟达的概率再度上升；分析师称此行是英伟达的重大挫折。",
+        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋风波令开源AI开发者不安",
+        "summary": "长期支持开源AI的黄仁勋深陷丑闻，开源社区担忧其对开放权重模型的支持立场及技术前景受影响。",
+        "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "基金经理解读AI“卡脖子”标的",
+        "summary": "一位基金经理建议以台积电及两家日本机器人公司等“卡脖子”环节替代高波动AI股，以布局实体AI建设。",
+        "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "特朗普为黄仁勋辩护，称芯片是“世界上最强大的武器”",
+        "summary": "在黄仁勋遭国会严厉质询次日，特朗普公开为其辩护，称芯片是“世界上最强大的武器”，黄仁勋必须受到保护。",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC"
+      },
+      {
+        "title": "特朗普任命联合国大使沃尔兹为白宫新闻秘书",
+        "summary": "特朗普任命现任美国驻联合国大使迈克尔·沃尔兹出任白宫新闻秘书，填补自夏季以来基本空缺的职位。",
+        "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+        "source": "CNBC"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AI加密威胁冲击比特币与加密市场情绪",
+        "summary": "NSA敦促企业升级数字防御，警告AI驱动的进步可能威胁现有加密标准，加密价格随之大跌，市场情绪持续恶化。",
+        "url": "https://www.cbsnews.com/video/cryptocurrency-prices-tumble-after-nsa-warns-of-ai-cryptography-threat/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "重磅IPO潮或令市场股票供应泛滥",
+        "summary": "多起大型IPO可能向市场注入大量新股，历史上股票供应激增往往对市场形成拖累。",
+        "url": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+        "source": "WSJ"
+      },
+      {
+        "title": "英伟达内控缺陷或引发监管与法律连锁反应",
+        "summary": "英伟达承认过往审计报告不可依赖，市场担忧内控缺陷可能招致监管审查与法律诉讼的连锁反应。",
+        "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美联储议息会议临近",
+        "summary": "在11月非农意外萎缩后，市场聚焦下周美联储利率决议，降息预期升温。",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC"
+      },
+      {
+        "title": "12月10日黄仁勋众议院情报委员会闭门听证",
+        "summary": "黄仁勋将于12月10日出席众议院情报委员会闭门听证，市场关注其对英伟达股价与AI板块的进一步影响。",
+        "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+        "source": "CBS MoneyWatch"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "英伟达因内控重大缺陷推迟10-Q申报，过往审计报告不可依赖",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 5,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "黄仁勋国会作证后离职概率上升，领导层不确定性升温",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "11月非农意外减少6000人，强化美联储下周降息预期",
+      "direction": "看多",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "AI加密威胁与NSA警告持续发酵，比特币跌破4.1万美元且技术面转弱",
+      "direction": "看空",
+      "asset_impact": "BTC, COIN",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "特朗普签署能源审批加速法案，利好数据中心与能源基础设施",
+      "direction": "看多",
+      "asset_impact": "XLE, LNG",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "美国银行投资者私下质疑CEO莫伊尼汉去留",
+      "direction": "中性",
+      "asset_impact": "BAC",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "重磅IPO潮或令股票供应泛滥，历史上拖累市场",
+      "direction": "看空",
+      "asset_impact": "SPY, QQQ",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "华尔街启动23/5全天候交易，或改变流动性与波动结构",
+      "direction": "中性",
+      "asset_impact": "QQQ, SPY",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
