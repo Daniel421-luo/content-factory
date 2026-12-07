@@ -1,0 +1,92 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-08",
+  "headline": "OpenAI 首席科学家呼吁为 AI 发展设立“停止点”，同时英伟达、微软、OpenAI 联手推动 AI 智能体互联标准。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Instinct 与 DoorDash 合作推出 AI 智能体点餐配送",
+        "summary": "AI 点餐时代来了？Instinct 和 DoorDash 联手，让 AI 智能体帮你下单外卖，进一步提升配送自动化水平。",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Suno 推出新标签，重新定义“AI 生成音乐”",
+        "summary": "Suno 发布新标签，不再简单标注“完全由 AI 生成”，而是试图更精细地界定 AI 在音乐创作中的参与程度。",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Wing 与 DoorDash 扩大无人机配送，2027 年覆盖 50 个社区",
+        "summary": "Alphabet 旗下 Wing 和 DoorDash 宣布，将于 2027 年在美国 10 个主要都市区的 50 个社区推出无人机配送服务，标志着无人机送货走向主流。",
+        "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+        "source": "TechCrunch"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "英伟达、微软、OpenAI 等联手推动 AI 智能体互联标准",
+        "summary": "OpenAI、英伟达、微软和 Notion 共同发起新倡议，承诺采用“可互操作上下文”标准，让不同平台的 AI 智能体能够共享技能和数据。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "source": "The Verge"
+      },
+      {
+        "title": "蓝色起源完成 100 亿美元外部融资，英伟达、OpenAI 参投",
+        "summary": "贝索斯的蓝色起源从硅谷和华尔街获得 100 亿美元投资，投资方包括英伟达、OpenAI 等，这是该公司首次外部融资。",
+        "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "英伟达与北京监管机构秘密协议助中国 AI 实验室追赶",
+        "summary": "DeepSeek 透露，其 2024 年训练前沿大模型时使用了英伟达与中国政府秘密协议所涉及的技术，揭示了中美 AI 竞争中的隐秘合作。",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Paradox 承认在《十字军之王 3》中使用 AI 辅助写作",
+        "summary": "在玩家质疑后，Paradox 承认未披露的 AI 使用导致写作质量下降，凸显 Steam 的 AI 披露规则存在不足。",
+        "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+        "source": "Ars Technica"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "量子钻石显微镜有望以空前速度探测大脑电信号",
+        "summary": "Lucid Matter 正在开发量子钻石显微镜，能够以空前速度检测大脑内部的电信号，为神经科学研究提供新工具。",
+        "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+        "source": "TechCrunch"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "OpenAI 首席科学家：我们必须设立“停止点”",
+        "summary": "Jakub Pachocki 警告 AI 军备竞赛风险，认为无节制的发展可能导致系统失控，呼吁建立明确的停止机制。",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "AI 加密恐慌暴露的沟通问题不会消失",
+        "summary": "MIT 科技评论指出，近期围绕 AI 破解加密的恐慌源于沟通不畅，而这类误解可能随着 AI 能力提升而加剧。",
+        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "针对黄仁勋的潜在诉讼案件不止一桩",
+        "summary": "Wired 深度分析指出，英伟达 CEO 黄仁勋在国会作证时的言论加上 SEC 文件，可能使其面临大量法律风险。",
+        "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+        "source": "Wired"
+      },
+      {
+        "title": "58% 的 Z 世代一线员工因 AI 问题考虑离职",
+        "summary": "调查显示，AI 实施不当可能导致“Z 世代大离职”，企业需解决实际问题以留住年轻员工。",
+        "url": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "AI 远程工作能力提升，但人类仍有优势",
+        "summary": "CAIS 研究员认为，尽管 AI 模型能胜任更多工作，但人类在某些方面仍具优势，无需过度恐慌。",
+        "url": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+        "source": "ZDNet"
+      }
+    ]
+  }
+}
