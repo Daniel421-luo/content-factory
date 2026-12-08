@@ -1,0 +1,86 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-09",
+  "headline": "Anthropic 禁止 Claude 研究加密漏洞，微软总裁称人类已失去对 AI 的控制，AI 安全与治理成为今日焦点。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Canva 推出 AI 助手 Cora，在裁员和增长放缓后寻求突破",
+        "summary": "Canva 发布全新 AI 助手 Cora，旨在帮助用户更高效地完成设计工作。在经历裁员和增长放缓后，Canva 希望借此吸引更多用户。",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Quiver 推出 AI 新闻阅读器，按主题智能整理文章",
+        "summary": "Quiver 的新应用将新闻、播客、视频和社交媒体帖子整合到单一时间线，利用端侧 AI 帮助用户按主题筛选内容。",
+        "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Google 发布全新 AI 图像工具界面，挖来前苹果设计师主导",
+        "summary": "Google DeepMind 推出新的 AI 图像生成界面，旨在让 AI 艺术创作超越文本提示。前 iPhone 相机设计师 Johnnie Manzari 现已加入 DeepMind 领导该 effort。",
+        "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "source": "Wired"
+      },
+      {
+        "title": "Google Nano Banana 3 发布，可逐块编辑图像",
+        "summary": "Nano Banana 3 升级为专业设计工具，新增图像分解功能，允许用户对图像进行逐块编辑，有望成为 Photoshop 的替代品。",
+        "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "Concept 融资 1800 万美元，教 AI 智能体成为好同事",
+        "summary": "Concept 获得 1800 万美元融资，致力于让 AI 智能体理解公司使命、目标和角色范围，填补当前智能体在企业协作中的关键缺失。",
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "纽约时报起诉 SpaceX，要求停止 Grok 实时窃取新闻",
+        "summary": "纽约时报对 SpaceX 提起诉讼，指控其 Grok 模型被设计用于实时窃取新闻并重构报道，要求销毁所有基于其文章训练的 Grok 模型。",
+        "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "美国司法部指控 Megaspeed 涉嫌走私英伟达芯片",
+        "summary": "美国司法部更新起诉书，指控一名中国科技高管代表 Megaspeed 将英伟达 AI 芯片转运至中国，案件建立在针对其他个人的联邦案件基础上。",
+        "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "source": "The Verge"
+      },
+      {
+        "title": "数据中心行业联盟发布六项新标准，回应社区反弹",
+        "summary": "数据中心联盟发布六项标准并要求成员遵守，成员包括 AWS、Google、微软、Meta、Anthropic 和 OpenAI，旨在回应全美社区对数据中心的强烈反对。",
+        "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+        "source": "The Verge"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "Niantic Spatial 发布 Vega 模型，快速构建真实世界 3D 地图",
+        "summary": "Pokémon Go 开发商 Niantic 的分拆公司 Niantic Spatial 推出 AI 模型 Vega，可将照片和传感器数据转化为高精度 3D 地图，速度远超以往，有望帮助机器导航。",
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "source": "MIT Tech Review"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "Anthropic 禁止 Claude 用于研究广泛使用的加密漏洞",
+        "summary": "Anthropic 更新使用政策，禁止 Claude 用户研究破解广泛使用的加密算法，并设置防护措施。此前其模型在密码学领域取得进展，引发安全担忧。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "source": "The Verge"
+      },
+      {
+        "title": "微软总裁称 AI 模型使用人类无法理解的“语言”交流",
+        "summary": "微软总裁表示 AI 模型之间使用人类无法理解的语言进行交流，并提出对“ deemed too dangerous”的模型进行发布前测试或暂停的设想。",
+        "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "调查显示 78% 的企业无法在一小时内控制被攻陷的 AI 智能体",
+        "summary": "RSA 调查发现，AI 智能体可在几秒内删除数据库，但 78% 的受访企业需要至少一小时才能控制住一个被攻陷的智能体，暴露出严重的安全响应缺口。",
+        "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+        "source": "ZDNet"
+      }
+    ]
+  }
+}
