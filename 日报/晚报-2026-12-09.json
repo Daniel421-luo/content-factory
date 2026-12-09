@@ -1,0 +1,244 @@
+{
+  "title": "🌙 晚报 | 2026-12-09",
+  "headline": "美联储利率决议前市场屏息，特朗普直接电邮联储理事施压降息；胡塞武装袭击利雅得地标致13人受伤，中东风险再升温。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货走低，等待美联储利率决议",
+        "summary": "美股期货在美联储周三下午利率决议前小幅下滑，交易员等待2026年最后一次政策会议结果。",
+        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美债收益率在美联储决议前小幅下行",
+        "summary": "美国国债收益率周三走低，投资者等待美联储2026年最后一次利率决定。",
+        "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "欧元或在美联储决议后走强",
+        "summary": "ING称除非美联储暗示2027年再加息两次，否则美元在周三决议后可能承压，欧元年底前或升至1.090附近。",
+        "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "特朗普助手电邮美联储理事，要求降息",
+        "summary": "特朗普助手Natalie Harp向美联储理事发送邮件传达总统对利率的看法，显示白宫加大施压央行的力度。",
+        "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI对股市的拖累比表面更严重",
+        "summary": "WSJ指出，许多最热门的AI相关股票在数月内已损失近一半市值，AI交易的回撤幅度超出指数表现所反映的程度。",
+        "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "花旗下调Kospi目标价，仍看好AI芯片驱动",
+        "summary": "花旗将Kospi明年目标从10,000点大幅下调至7,500点，但仍较当前水平有超过40%的上行空间。",
+        "url": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "经济学家：伊朗战争已令典型家庭损失2,340美元",
+        "summary": "穆迪分析首席经济学家Mark Zandi估算，中东冲突对家庭预算构成“直接打击”，典型家庭成本约2,340美元。",
+        "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "Stellantis股价跌至2021年合并以来最低",
+        "summary": "穆迪近期将Stellantis债券评级展望下调至负面，警告2027年持续现金消耗可能令资产负债表承压，投资者质疑其复苏计划。",
+        "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Lululemon下调全年指引，称核心产品“过时”",
+        "summary": "Lululemon因“网络五日期间销售趋势走软”下调全年预测，并承认“我们钟爱的标志性产品变得过时”。",
+        "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "特斯拉与SpaceX合并谈判破裂后，分析师看跌26%",
+        "summary": "自与SpaceX的谈判终止以来，特斯拉市值已蒸发超过1,800亿美元，有分析师认为股价可能再跌26%。",
+        "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Michael Burry做空两大网络安全赢家",
+        "summary": "知名投资者Burry押注网络安全股下跌，认为后量子时代的担忧对这些股票未必是利好。",
+        "url": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "与Megaspeed相关高管被控向中国转移数十亿美元英伟达芯片",
+        "summary": "联邦起诉书指控与新加坡公司Megaspeed有关联的中国电子公司负责人Shuwei Shao合谋将搭载英伟达芯片的高科技服务器转运至中国。",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "英伟达审计机构普华永道掌握黄仁勋去留关键",
+        "summary": "WSJ报道称，普华永道能否信赖英伟达CEO黄仁勋的陈述，可能决定其能否重返公司。",
+        "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "胡塞武装袭击利雅得摩天大楼，至少13人受伤",
+        "summary": "胡塞武装发射的飞行物击中利雅得地标王国中心大厦，造成至少13人受伤，美国同时加大对伊朗石油制裁力度。",
+        "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "以色列距后内塔尼亚胡时代仅差一票",
+        "summary": "潜在新领导人Gadi Eisenkot的国内财政整顿与对外军事收缩主张可能与政治现实发生冲突。",
+        "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "JCB老板因挖掘机被指售往俄罗斯被传唤作证",
+        "summary": "英国议员就JCB挖掘机被售往俄罗斯的指控传唤该公司老板，公司称反对俄罗斯在乌克兰的战争并依法行事。",
+        "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "FBI警告：AI加速网络攻击，黑客可在三小时内发动",
+        "summary": "FBI网络部门副助理局长表示，AI使攻击速度大幅提升，“以机器速度防御极为重要”。",
+        "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Anthropic禁止用Claude破解加密系统",
+        "summary": "Anthropic采取措施阻止Claude被用于破解安全系统，科技巨头因担忧AI攻击而敦促机构加强网络安全。",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Principal Financial 401(k)用户账户被锁定",
+        "summary": "管理数百万工人退休计划的Principal Financial表示，系统访问恢复尚无明确时间表。",
+        "url": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美联储利率决议（周三下午）",
+        "summary": "美联储将公布2026年最后一次利率决定，市场普遍关注通胀仍高于2%目标背景下的政策路径。",
+        "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "黄仁勋众议院情报委员会闭门听证（12月10日）",
+        "summary": "英伟达CEO黄仁勋将于12月10日出席众议院情报委员会闭门听证，此前参议院作证被指“未说出全部真相”。",
+        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "特朗普助手直接电邮美联储理事施压降息，央行独立性受考验",
+      "direction": "中性",
+      "asset_impact": "TLT, US10Y, DXY",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "美联储利率决议前美债收益率下行，市场等待政策指引",
+      "direction": "中性",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "ING称若美联储未暗示2027年再加息两次，美元可能承压、欧元走强",
+      "direction": "看空",
+      "asset_impact": "DXY, EURUSD",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "AI相关热门股数月内市值近腰斩，AI交易回撤超指数表现",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX, QQQ",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "花旗下调Kospi目标但维持超40%上行空间，AI芯片仍是核心驱动",
+      "direction": "中性",
+      "asset_impact": "EWY, SOXX",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "Megaspeed关联高管被控向中国转移英伟达芯片，出口管制风险再起",
+      "direction": "看空",
+      "asset_impact": "NVDA, AMD",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "英伟达审计机构普华永道对黄仁勋陈述的信任成关键变量",
+      "direction": "看空",
+      "asset_impact": "NVDA",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "胡塞武装袭击利雅得地标，美国加大伊朗石油制裁，中东风险溢价上升",
+      "direction": "看多",
+      "asset_impact": "USO, XLE",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "伊朗战争已令典型美国家庭损失约2,340美元，消费支出承压",
+      "direction": "看空",
+      "asset_impact": "XLY, SPY",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "特斯拉与SpaceX合并破裂后市值蒸发超1,800亿美元，分析师看跌26%",
+      "direction": "看空",
+      "asset_impact": "TSLA",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "Stellantis债券展望被穆迪下调至负面，现金消耗担忧升温",
+      "direction": "看空",
+      "asset_impact": "STLA",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "FBI警告AI加速网络攻击，网络安全需求与估值风险并存",
+      "direction": "中性",
+      "asset_impact": "CIBR, HACK",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
