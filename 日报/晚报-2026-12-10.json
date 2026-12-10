@@ -1,0 +1,240 @@
+{
+  "title": "🌙 晚报 | 2026-12-10",
+  "headline": "美联储鹰派加息后市场聚焦CPI，英伟达补交财报缓解退市风险但黄仁勋国会作证在即，博通AI芯片收入暴增245%",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "CPI报告今日发布，市场预期整体通胀环比下降0.1%",
+        "summary": "美国11月CPI报告将于周四发布，市场预期整体CPI环比下降0.1%，但年率仍高达3.7%。这是美联储鹰派加息后的首个关键通胀数据，将检验市场对进一步加息的定价。",
+        "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美股期货下跌，数据中心项目暂停引发AI交易担忧",
+        "summary": "美股期货在CPI报告前走低，此前英伟达支持的Nscale宣布暂停西弗吉尼亚州数据中心建设，该项目涉及与Anthropic的446亿美元AI协议。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "美元指数小幅走低至99.33",
+        "summary": "WSJ美元指数下跌0.10%至99.33，过去三个交易日中有两日下跌。美联储鹰派信号后美元走势震荡，市场等待CPI数据提供新方向。",
+        "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "美联储加息25基点并暗示2027年再加息两次，经济学家分歧加大",
+        "summary": "美联储周三加息25个基点，主席沃什暗示2027年可能再加息两次。华尔街经济学家对后续加息路径分歧明显，部分认为还有一次，部分认为两到三次。特朗普此前称高利率“非常不公平”。",
+        "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "11月零售销售环比仅增0.2%，创18个月新低",
+        "summary": "CNBC/NRF零售监测显示，美国11月零售销售环比增长0.2%，同比增长3.4%，增速创18个月新低，但假日消费仍在进行中。",
+        "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI导致入门级岗位流失，或使美国经济每年损失110亿美元",
+        "summary": "Implan报告估计，AI暴露领域入门级招聘减少可能使美国GDP每年减少约110亿美元。该报告凸显AI对劳动力市场的结构性冲击。",
+        "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "新规允许401(k)计划投资更高风险资产",
+        "summary": "一项新的联邦规则为401(k)计划提供更多空间来提供风险更高的投资选项，对员工利弊并存。",
+        "url": "https://www.cbsnews.com/news/401k-rule-change-retirement-savings-alternative-investment/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "博通AI芯片收入暴增245%，预计整体营收翻倍",
+        "summary": "博通发布乐观业绩指引，此前最新季度AI芯片收入增长245%，公司预计营收将翻倍。分析师对神秘客户身份展开讨论，股价盘前上涨。",
+        "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Adobe 2027年营收展望疲弱，股价下跌",
+        "summary": "Adobe发布的2027年营收预测和增长率被投资者视为红旗信号，软件板块整体低迷情绪加剧，股价走低。",
+        "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "高盛将Target下调至卖出，目标价138美元",
+        "summary": "高盛将Target评级下调至卖出，目标价138美元，理由包括竞争加剧、成本上升以及服装和家居趋势疲弱。Target今年股价表现强劲。",
+        "url": "https://www.cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "亚马逊纽约配送法案下周投票，公司威胁加收5美元附加费或撤离",
+        "summary": "Mamdani支持的亚马逊配送保护法案将于下周投票。亚马逊表示若法案通过，纽约客户可能面临5美元附加费，或公司将把业务迁出该市。",
+        "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+        "source": "CNBC"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "英伟达补交季度财报消除“最坏情形”，但黄仁勋麻烦未了",
+        "summary": "英伟达延迟提交季度财务报告后股价上涨，消除了退市等最坏情形风险。但CEO黄仁勋将重返国会山作证，公司还面临多项调查。",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英伟达将黄仁勋薪酬降至1美元，并警告潜在罚款",
+        "summary": "英伟达将CEO黄仁勋的薪酬削减至1美元，并就涉嫌中国间谍丑闻相关的调查警告可能面临罚款。黄仁勋的行为已引发多项针对公司运营的调查。",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "英伟达支持的Nscale暂停西弗吉尼亚数据中心建设，446亿美元Anthropic协议面临风险",
+        "summary": "英伟达支持的Nscale宣布推迟西弗吉尼亚州大型数据中心建设，该项目涉及与Anthropic的446亿美元AI协议，引发市场对AI基础设施投资节奏的担忧。",
+        "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "ASML最大威胁来自华盛顿而非中国",
+        "summary": "Seeking Alpha分析指出，ASML面临的最大风险并非中国竞争，而是美国政府的出口管制政策。",
+        "url": "https://seekingalpha.com/article/4976690-asml-buy-but-its-biggest-threat-is-not-china-its-washington?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "以色列议会预计批准由Gadi Eisenkot领导的新政府",
+        "summary": "以色列议会周四预计投票批准由反对派领袖Gadi Eisenkot领导的新政府，标志着后内塔尼亚胡时代正式开启。",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+        "source": "NPR"
+      },
+      {
+        "title": "美国国会周五面临政府停摆截止期限，共和党内部策略分歧",
+        "summary": "随着周五政府拨款截止期限临近，参众两院共和党人在如何为政府提供资金方面存在巨大分歧，政府停摆风险上升。",
+        "url": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "英国监管机构警告微软软件漏洞，企业需紧急修补",
+        "summary": "英国国家网络安全中心（NCSC）警告微软软件存在漏洞，可能允许恶意行为者远程执行代码，敦促企业尽快修补系统。",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Hargreaves Lansdown客户在 cyber-attack 后难以访问信用监控服务",
+        "summary": "Hargreaves Lansdown客户向BBC反映，在网络攻击后难以访问公司指定的信用和身份监控服务。",
+        "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Principal Financial 401(k)账户持续被锁定，恢复时间未定",
+        "summary": "管理数百万工人退休计划的Principal Financial表示，其系统访问恢复尚无明确时间表，用户账户仍被锁定。",
+        "url": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美国11月CPI数据（周四）",
+        "summary": "市场预期整体CPI环比下降0.1%，年率3.7%。该数据是美联储鹰派加息后的首个关键通胀指标，将影响后续加息路径定价。",
+        "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋众议院情报委员会闭门听证（12月10日）",
+        "summary": "英伟达CEO黄仁勋将就公司运营及相关调查在众议院情报委员会作闭门听证，市场关注其对英伟达股价的潜在影响。",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "以色列新政府宣誓就职（周四）",
+        "summary": "以色列议会预计批准Eisenkot领导的新政府，中东地缘政治格局可能迎来重要变化。",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+        "source": "NPR"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "美联储鹰派加息并暗示2027年再加息两次",
+      "direction": "看空",
+      "asset_impact": "TLT, US10Y, SPY",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "博通AI芯片收入暴增245%且预计营收翻倍",
+      "direction": "看多",
+      "asset_impact": "AVGO, SOXX",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "英伟达补交财报消除退市风险，但黄仁勋国会作证带来不确定性",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "Nscale暂停数据中心建设，446亿美元Anthropic协议面临风险",
+      "direction": "看空",
+      "asset_impact": "NVDA, AMD, SMCI",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "Adobe 2027年营收展望疲弱，软件板块情绪低迷",
+      "direction": "看空",
+      "asset_impact": "ADBE, IGV",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "高盛下调Target至卖出，目标价138美元",
+      "direction": "看空",
+      "asset_impact": "TGT",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "美国11月CPI预期环比下降0.1%，年率仍高企3.7%",
+      "direction": "中性",
+      "asset_impact": "SPY, TLT, DXY",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "以色列新政府上台，中东地缘格局变化",
+      "direction": "中性",
+      "asset_impact": "USO, XLE",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "美国国会周五政府停摆截止期限临近",
+      "direction": "看空",
+      "asset_impact": "SPY, TLT",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "ASML面临美国出口管制政策风险",
+      "direction": "看空",
+      "asset_impact": "ASML, SOXX",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    }
+  ]
+}
