@@ -1,0 +1,67 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-12",
+  "headline": "OpenAI 发布原生理解音视频的 GPT-6.3 Astra；Anthropic 联合创始人向美国新生儿赠送股份；英伟达 CEO 黄仁勋再遭国会质询。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "OpenAI 发布 GPT-6.3 Astra，原生支持音视频理解",
+        "summary": "OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，首次实现原生音视频感知，无需先将音视频转为文本或图像，处理效率更高。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "source": "The Verge"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "Anthropic 联合创始人 Tom Brown 向美国新生儿赠送股份",
+        "summary": "Anthropic 联合创始人 Tom Brown 宣布，将向 2022 至 2026 年出生的每位美国儿童赠送一份公司股份，让下一代分享 AI 繁荣红利。",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "受 SpaceX 启发的热泵初创公司 Karman 融资 3.2 亿美元，为数据中心降温",
+        "summary": "Karman 声称其热泵单元可搬运 10 兆瓦热量，替代五台传统冷水机组，功耗降低 10%，已获 3.2 亿美元融资。",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "特种部队老兵创立的 Prime Minute 融资 2450 万美元，用军事战术应对野火",
+        "summary": "Prime Minute 利用高空投放自导向水或泡沫罐，在野火初起时快速扑灭，将军事战术应用于灾害响应。",
+        "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+        "source": "TechCrunch"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "AI 正渗透 IVF，但效果未知",
+        "summary": "MIT 科技评论指出，AI 已用于转录就诊、分诊和分析扫描，甚至可能帮助人们生育，但其在 IVF 中的实际效果缺乏证据。",
+        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "为什么“暗软件工厂”是未来方向",
+        "summary": "MIT 科技评论借鉴 1990 年代汽车制造业的质量革命，认为软件生产应转向“暗工厂”模式，即高度自动化、无需人工照明的软件构建流程。",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "AI 国家化之困：性、毒品与安全许可",
+        "summary": "TechCrunch 分析指出，美国官员探索 AI 的“软国有化”，但外国国籍、药物使用和非传统生活方式可能让前沿 AI 研究人员难以获得安全许可。",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "黄仁勋在国会再遇糟糕一天",
+        "summary": "美国众议员 Pat Fallon 对记者表示，黄仁勋涉及的问题“不知道是犯罪活动还是严重疏忽”，并称“没什么好事”。",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "英伟达是时候成熟起来了——无论好坏",
+        "summary": "Wired 采访现员工与前员工，描述这家数万亿美元市值的公司内部流程混乱且过时，引发对其管理成熟度的质疑。",
+        "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+        "source": "Wired"
+      }
+    ]
+  }
+}
