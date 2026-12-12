@@ -1,0 +1,208 @@
+{
+  "title": "🌙 晚报 | 2026-12-12",
+  "headline": "美参议院通过拨款法案避免政府停摆，纳指周五反弹但全周收跌；英伟达危机因延迟财报与黄仁勋国会作证持续发酵，油价跌至8月以来最低。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "纳指周五反弹1%，但全周仍录得下跌",
+        "summary": "纳斯达克综合指数周五上涨约1%，科技股领涨，投资者在前一交易日大跌后部分收复失地；但该指数全周仍收跌。标普500周五收涨，全周同样下跌。",
+        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美债收益率进一步下行，航空股走强",
+        "summary": "WSJ报道，股市在大跌后企稳，美国国债收益率进一步走低，航空股表现突出。",
+        "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "油价跌至8月以来最低，美伊和平希望升温",
+        "summary": "基准油价因美国与以色列相关事态令市场对中东敌对行动缓和的预期升温而下跌，触及8月以来最低水平。",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "参议院通过拨款法案，政府停摆得以避免",
+        "summary": "参议院在截止期限前数小时通过政府拨款法案，将按当前水平为政府提供资金至2027年3月。",
+        "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "CNBC调查：特朗普通胀支持率创历史新低",
+        "summary": "CNBC全美经济调查显示，选民对特朗普处理通胀和生活成本问题的认可度降至纪录低点。",
+        "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英国10月经济停滞，弱于预期",
+        "summary": "英国经济10月未能实现增长，表现弱于分析师预期，但整体增长仍被形容为稳健。",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "投资者为何对AI恐慌并逃离股市：五大原因",
+        "summary": "CBS梳理投资者对AI的五大担忧，包括数据中心融资担忧、美联储利率信号等，有分析师形容本周市场动荡如同“五级飓风”。",
+        "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "Netflix豪掷35亿美元拿下世界杯美国转播权，分析师质疑回报",
+        "summary": "据报道Netflix至少支付35亿美元获得未来男足世界杯美国转播权，显示其进军体育的决心，但部分分析师质疑这笔投入的回报。",
+        "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "本周标普500下跌中仍有19只股票涨超5%，含Meta、博通、Coinbase",
+        "summary": "MarketWatch统计显示，在本周标普500走低期间，Meta Platforms、博通和Coinbase等19只股票逆势上涨至少5%。",
+        "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Icahn Enterprises债券持有人分裂，债务对决临近",
+        "summary": "Carl Icahn旗下控股公司的债权人在重大债务到期前分成两派，分别咨询两家不同的律师事务所。",
+        "url": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "英伟达延迟财报引发对特朗普角色与黄仁勋回归的更多审视",
+        "summary": "英伟达延迟提交季度财报，重新引发外界对特朗普在黄仁勋回归CEO过程中所扮演角色的审视。",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄仁勋国会作证激怒议员，尽管承诺改革芯片销售",
+        "summary": "黄仁勋向美国议员作证，数日前他承认公司AI芯片被走私至中国，引发国家安全担忧；尽管承诺改革芯片销售，其证词仍激怒议员。",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "黄仁勋不确定自己是否有安全许可，引发质疑",
+        "summary": "BBC报道，英伟达CEO黄仁勋向美国议员作证时不确定自己是否拥有安全许可，这令外界对其处理国家安全问题的方式产生更多疑问。",
+        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "塞尔维亚炸药工厂发生爆炸，至少7死逾1300伤",
+        "summary": "塞尔维亚首都附近一家炸药工厂发生大规模爆炸，造成至少7人死亡、超过1300人受伤，房屋受损并迫使人员疏散。",
+        "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+        "source": "NPR"
+      },
+      {
+        "title": "密尔沃基伊斯兰中心发生枪击，至少两人死亡",
+        "summary": "威斯康星州密尔沃基伊斯兰中心发生枪击事件，据当地执法部门称至少两人死亡，包括嫌疑人。",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-m",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "Principal Financial 401(k)系统中断九天，客户提起诉讼",
+        "summary": "Principal Financial因网络攻击自12月2日起将客户系统下线，客户已九天无法访问401(k)账户，部分客户称造成财务损失并已提起诉讼。",
+        "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "Ryanair与Jet2数据泄露，影响57.5万乘客",
+        "summary": "Ryanair称约50万乘客数据遭泄露，Jet2称7.5万客户的“有限个人数据”受影响，合计约57.5万人。",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "SpaceX在密西西比数据中心外建64英尺高墙以隔绝噪音",
+        "summary": "在附近居民投诉噪音和振动后，SpaceX计划在密西西比数据中心部分区域周围修建64英尺高的屏障。",
+        "url": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "政府拨款仅延至2027年3月，明年预算战不可避免",
+        "summary": "尽管政府停摆得以避免，但拨款仅按当前水平延长至2027年3月，MarketWatch指出随着民主党接管国会，明年预算争斗仍将上演。",
+        "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "参议院通过拨款法案避免政府停摆，短期消除政治尾部风险",
+      "direction": "看多",
+      "asset_impact": "SPY, TLT",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "英伟达延迟财报叠加黄仁勋国会作证风波，治理与监管不确定性上升",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "美伊和平希望升温令油价跌至8月以来最低",
+      "direction": "看空",
+      "asset_impact": "USO, XLE",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "美债收益率进一步下行，避险与降息预期支撑久期资产",
+      "direction": "看多",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "AI数据中心融资与美联储不救市担忧引发科技股抛售",
+      "direction": "看空",
+      "asset_impact": "QQQ, NVDA, MSFT",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "Netflix 35亿美元拿下世界杯美国转播权，加码体育内容",
+      "direction": "中性",
+      "asset_impact": "NFLX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "博通等19只股票本周逆势涨超5%，资金轮动至部分科技龙头",
+      "direction": "看多",
+      "asset_impact": "AVGO, META",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "Principal Financial网络攻击致401(k)系统中断九天并遭诉讼，金融科技安全风险受关注",
+      "direction": "看空",
+      "asset_impact": "PFG",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "英国10月经济停滞弱于预期，英镑与英国资产承压",
+      "direction": "看空",
+      "asset_impact": "EWU, GBPUSD",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    }
+  ]
+}
