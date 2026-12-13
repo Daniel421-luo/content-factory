@@ -1,0 +1,214 @@
+{
+  "title": "🌙 晚报 | 2026-12-13",
+  "headline": "特朗普拟在G20峰会签署越南贸易协议并会晤习近平，油价因美伊和平希望跌至8月以来最低，AI交易退潮推动价值股创2000年以来最大相对优势。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "特朗普将在G20峰会签署越南贸易协议并会晤习近平",
+        "summary": "特朗普预计周一在佛罗里达G20峰会期间签署美越贸易协议，并计划与中国国家主席习近平会晤，市场关注中美贸易关系是否出现缓和信号。",
+        "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "价值股相对高增长股表现创2000年以来最大优势",
+        "summary": "随着AI交易退潮，投资者涌向旧经济蓝筹股，价值股相对高增长股的跑赢幅度为2000年以来最大，显示市场风格正在剧烈切换。",
+        "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "Janus Henderson警告牛市风险：美联储面临两难",
+        "summary": "Janus Henderson的Michael Contopoulos警告，随着增长恐慌担忧升温，美联储可能陷入政策两难，市场需警惕牛市中的脆弱性。",
+        "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+        "source": "CNBC"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "加拿大与印度达成贸易协议，95%双边贸易关税将取消或降低",
+        "summary": "加拿大总理卡尼宣布完成与印度的贸易谈判，协议将取消或降低95%双边贸易的关税，并包含农业关税让步和投资承诺。",
+        "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "伊朗战争令美国家庭人均成本达2340美元，美联储加息或加剧压力",
+        "summary": "MarketWatch报道，自伊朗战争爆发以来，美国家庭在加油站、杂货店等各处感受到通胀压力，平均每户成本达2340美元，而美联储加息可能使情况更糟。",
+        "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "BP投资者关注伊朗战争意外之财的用途",
+        "summary": "BP在经历收购传闻后，投资者关注其如何部署伊朗战争带来的意外收益，包括进一步削减债务、投资增长或重启股票回购。",
+        "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "德国汽车业低迷为国防部门招聘提供助力",
+        "summary": "德国汽车业下滑帮助国防企业招募技术工人，坦克变速箱制造商RENK的CEO告诉CNBC，国防部门正竞相扩大生产。",
+        "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+        "source": "CNBC"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "阿斯利康接近以100亿美元收购减肥药制造商Rhythm",
+        "summary": "据英国金融时报报道，阿斯利康正接近达成以100亿美元收购减肥药制造商Rhythm的交易，双方讨论的报价高于阿斯利康10月份提出的100亿美元初始要约。",
+        "url": "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "乐高母公司拟收购英国主题公园巨头Merlin剩余股份",
+        "summary": "乐高母公司Kirkbi拟收购Merlin尚未持有的52.5%股份，交易将使Kirkbi全面控股这家英国主题公园运营商。",
+        "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Datadog最大AI客户削减支出，DCF估值指向154美元",
+        "summary": "Seeking Alpha分析文章指出，Datadog最大AI客户正在削减支出，基于现金流折现模型给出的目标价为154美元。",
+        "url": "https://seekingalpha.com/article/4977433-datadog-my-dcf-points-to-154-as-its-largest-ai-customer-cuts-back?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "黄仁勋国会作证持续发酵，安全许可问题引发质疑",
+        "summary": "英伟达CEO黄仁勋在众议院情报委员会闭门作证后，其是否持有安全许可的问题引发更多质疑，议员对其国家安全问题的处理方式表示不满。",
+        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "美光：为何我对2027年前景更加看多",
+        "summary": "Seeking Alpha分析文章认为，美光在进入2027年之际基本面更加有利，作者对其前景更加乐观。",
+        "url": "https://seekingalpha.com/article/4977440-micron-why-im-even-more-bullish-heading-into-2027?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "卖出Sandisk：AI“卖铲子”交易已经结束",
+        "summary": "Seeking Alpha分析文章建议卖出Sandisk，认为AI基础设施“卖铲子”交易已经终结，存储芯片板块面临压力。",
+        "url": "https://seekingalpha.com/article/4977435-sell-sandisk-as-ai-shovel-and-picks-trade-is-over?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "油价跌至8月以来最低，美伊和平希望升温",
+        "summary": "基准油价因美国和以色列的事态发展引发中东敌对行动缓和的希望而下跌，布伦特原油跌至8月以来最低水平。",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "共和党赢得路易斯安那州两场决选，中期选举众议院席位全部落定",
+        "summary": "共和党在路易斯安那州的两场决选中获胜，这是中期选举最后两场众议院席位角逐，因11月无候选人获得多数票而触发。",
+        "url": "https://www.cnbc.com/2026/12/13/republicans-louisiana-runoffs-midterms.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "日本新法禁止爱子公主继承皇位，引发抗议",
+        "summary": "日本通过新法律，禁止天皇德仁与皇后雅子的独生女爱子公主成为天皇，引发其支持者抗议。",
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AI恐慌推动比特币支持者与华尔街结成意外联盟",
+        "summary": "大型基金管理公司正帮助保护比特币免受人工智能威胁，但这些公司的优先事项可能与加密开发者并不总是一致，联盟的稳定性存疑。",
+        "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "Principal Financial 401(k)系统中断九天，客户提起诉讼",
+        "summary": "Principal Financial在网络安全事件后已连续九天无法让客户访问其系统，管理数百万工人退休计划的该公司尚未给出恢复时间表，客户已提起诉讼。",
+        "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "卡尔·伊坎面临巨额债务到期，债券持有人阵营对立",
+        "summary": "伊坎企业面临5月到期的巨额债务偿付， rival债券持有人团体正准备展开对决，华尔街维权投资者伊坎正努力拯救其摇摇欲坠的商业帝国。",
+        "url": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "特朗普G20峰会签署美越贸易协议并会晤习近平",
+        "summary": "特朗普预计周一在佛罗里达G20峰会签署美越贸易协议，并与中国国家主席习近平会晤，市场关注中美贸易信号。",
+        "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "特朗普将在G20签署美越贸易协议并会晤习近平，贸易紧张局势或缓和",
+      "direction": "看多",
+      "asset_impact": "FXI, KWEB",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "美伊和平希望升温，油价跌至8月以来最低",
+      "direction": "看空",
+      "asset_impact": "USO, XLE",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "AI交易退潮，价值股相对高增长股跑赢幅度创2000年以来最大",
+      "direction": "看空",
+      "asset_impact": "QQQ, NVDA",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "黄仁勋国会作证后安全许可问题持续发酵，英伟达面临政治压力",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "阿斯利康接近以100亿美元收购减肥药制造商Rhythm",
+      "direction": "看多",
+      "asset_impact": "AZN",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "加拿大与印度达成贸易协议，95%双边贸易关税将取消或降低",
+      "direction": "看多",
+      "asset_impact": "EWC, INDA",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "伊朗战争令美国家庭人均成本达2340美元，美联储加息或加剧通胀压力",
+      "direction": "看空",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "Principal Financial 401(k)系统中断九天引发诉讼，金融科技风险受关注",
+      "direction": "看空",
+      "asset_impact": "PFG",
+      "confidence": 2,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "AI恐慌推动比特币与华尔街结成意外联盟，加密市场波动性受关注",
+      "direction": "中性",
+      "asset_impact": "BTC-USD, COIN",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
