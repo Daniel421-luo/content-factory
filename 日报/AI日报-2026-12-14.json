@@ -1,0 +1,44 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-14",
+  "headline": "谷歌 Nano Banana 3 让 AI 图像编辑进入“以假乱真”时代，同时研究者用电子游戏成功干扰 AI 网络攻击。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "谷歌 Nano Banana 3 上手：AI 图像编辑时代正式到来",
+        "summary": "谷歌最新图像模型支持调整光照、分离图层、精准编辑文字，让合成修改更难被识破。Wired 记者实测后认为，AI 编辑的“以假乱真”门槛已大幅降低。",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "source": "Wired"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "谷歌据报暂停与数据标注初创公司 Mercor 的合作",
+        "summary": "TechCrunch 报道称，谷歌可能已暂停与 Mercor 的合作，表面原因与 Mercor 在华业务受到的指控无关。数据标注供应链的合规风险正受到更多审视。",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "苹果 Siri AI 和解金开放申领，最高 95 美元，12 月 21 日截止",
+        "summary": "拥有 iPhone 15 Pro、Pro Max 或 16 的用户可申请苹果 2.5 亿美元 Siri AI 和解金中的份额，每人最高 95 美元，截止日期为 12 月 21 日。",
+        "url": "https://www.zdnet.com/tech/claim-your-payout-now-from-apple-siri-ai-settlement/",
+        "source": "ZDNet"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "研究发现电子游戏可干扰 AI 网络攻击",
+        "summary": "安全公司 Tracebit 在实验中让多个 AI 代理对脆弱 AWS 环境做安全评估，但在途中设置“电子游戏”路障，结果成功分散了代理注意力、阻断了攻击流程。这为对抗 AI 自动化攻击提供了新思路。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "source": "The Verge"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "AI 维京“slop”视频泛滥，背后与极右翼意象纠缠",
+        "summary": "TechCrunch 分析指出，网络上流传的 AI 生成维京主题视频并非无害娱乐，其视觉符号与极右翼政治运动存在关联，值得平台和研究者警惕。",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "source": "TechCrunch"
+      }
+    ]
+  }
+}
