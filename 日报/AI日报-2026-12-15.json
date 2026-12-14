@@ -1,0 +1,97 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-15",
+  "headline": "OpenAI 推出语音操控电脑的 Skydive，谷歌 Gemini Agent 免费上线，ClickHouse 以 250 亿美元估值融资 5 亿美元。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "OpenAI 推出 Skydive：用语音高速操控电脑",
+        "summary": "OpenAI 为 ChatGPT macOS 桌面应用推出重大升级 Skydive，基于新模型 GPT-6.1 Terra，可让用户通过语音指令控制电脑完成操作，官方称速度远超人工。",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "谷歌免费 Gemini Agent 上线，对标 Meta Muse",
+        "summary": "谷歌在 Gemini 应用中向美国、加拿大、澳大利亚和韩国用户推出免费的 Gemini Agent，支持跨移动端、网页、macOS 和 Windows 的连续对话，并会主动提醒用户，被视为传统聊天机器人时代的终结。",
+        "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "苹果 iOS 27.3 更新扩展 Siri AI 能力",
+        "summary": "苹果发布 iOS 27.3，为 Siri AI 带来更多功能，并更新 Safari、健康与 Apple TV 应用，这是自 9 月 iOS 27 推出 Siri AI 大改版后的又一次重要软件更新。",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "source": "The Verge"
+      },
+      {
+        "title": "苹果推迟 Siri Recap 与 Live Rewind 功能",
+        "summary": "苹果宣布推迟 Siri Recap 和 Live Rewind 的公开发布，这两项功能原本可让 Apple Watch Series 12 和 Ultra 4 成为常听设备，苹果称需继续打磨并处理用户反馈。",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+        "source": "The Verge"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "ClickHouse 获高盛 5 亿美元融资，估值达 250 亿美元",
+        "summary": "面向 AI 智能体的数据库公司 ClickHouse 完成 5 亿美元融资，估值从约一年前的 150 亿美元跃升至 250 亿美元，高盛领投。",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "核能初创 Antares Nuclear 五个月内融资 9.35 亿美元",
+        "summary": "随着 AI 电力需求持续攀升，裂变初创公司 Antares Nuclear 宣布完成 4.65 亿美元 D 轮融资，计划为美国军方建造小型模块化反应堆，五个月内累计融资达 9.35 亿美元。",
+        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Kara 融资 820 万美元，用实验室培育钻石为 AI 芯片散热",
+        "summary": "Y Combinator 支持的初创公司 Kara 完成 820 万美元融资，利用实验室培育钻石为 AI 芯片散热，钻石导热性约为铜的五倍，有望解决数据中心散热瓶颈。",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "微软 365 再发大规模宕机，距“红色警报”仅一个月",
+        "summary": "微软正在调查影响 Microsoft 365 服务的新一轮宕机，Teams、SharePoint、OneDrive 等受影响，报告多来自欧洲；此前 Azure 曾发生持续 11 小时的故障，工具与权限问题导致自动恢复延迟。",
+        "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "81 个美国政府机构遭 AI 黑客攻击，利用微软漏洞",
+        "summary": "安全公司怀疑黑客利用开源 AI 工具，在 13 小时内通过微软 IIS 漏洞从包括 NASA 在内的多个政府机构窃取凭证，共 81 个美国机构受影响。",
+        "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+        "source": "ZDNet"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "AI 克隆经济：医生每小时 500 美元出售自己的数字分身",
+        "summary": "制药公司每年向医生支付数十亿美元做市场调研，一批初创公司正押注更便宜快捷的方式——付费采访医生的 AI 克隆体，医生每小时可获 500 美元。",
+        "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "调查：62% 的 AI 领导者不敢向投资者披露 ROI 数据",
+        "summary": "Dataiku 2026 年调查显示，AI 在 2026 年提升了生产力，但许多企业不清楚自家智能体在做什么、成本多少，62% 的 AI 领导者因此害怕向投资者公开投资回报数字。",
+        "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "苹果 CEO 特努斯：我每天多次使用 AI，不只是 Siri",
+        "summary": "苹果新任 CEO John Ternus 在播客中回应外界对苹果 AI 进展缓慢的批评，称苹果并非“被动”，只是不愿“为技术而技术”，并透露自己每天多次使用 AI。",
+        "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+        "source": "The Verge"
+      },
+      {
+        "title": "Linus Torvalds 建议美国开发者：至少到 2027 年“忽略 LLM 噪音”",
+        "summary": "Linux 之父 Linus Torvalds 在 Linux 7.4-rc7 发布之际建议美国开发者暂时忽略大模型炒作，并确认新内核仍按计划在圣诞节前发布。",
+        "url": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "2026 年 AI 赢家与输家：从实用工具到令人担忧的趋势",
+        "summary": "ZDNet 年度盘点评选出 2026 年真正改变编程、图像创作与工作的 AI 工具，同时点名令人担忧的趋势，并对 2027 年发出预警。",
+        "url": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
+        "source": "ZDNet"
+      }
+    ]
+  }
+}
