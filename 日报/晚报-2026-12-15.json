@@ -1,0 +1,232 @@
+{
+  "title": "🌙 晚报 | 2026-12-15",
+  "headline": "英伟达股价跌至2025年5月以来最低，抹去黄仁勋回归以来全部涨幅；甲骨文云收入大增80%超预期，但美股整体承压，道指周一跌近500点，市场等待批发通胀数据。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货小幅走高，投资者等待批发通胀报告",
+        "summary": "美股期货在周一大幅下跌后小幅走高，道指周一跌近500点，标普500第四季度累计下跌8%。市场等待批发通胀数据以判断利率路径。",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英伟达股价跌至2025年5月以来最低，抹去黄仁勋回归以来全部涨幅",
+        "summary": "英伟达股价下跌3.1%至123.62美元，创2025年5月以来最低收盘价，抹去了公司宣布黄仁勋回归CEO以来的全部涨幅。",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "科技股领跌，市场抛售逼近关键临界点",
+        "summary": "科技股领跌美股，标普500和纳斯达克综合指数周一跌破关键阈值，分析师认为短期内反弹迹象有限。",
+        "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "甲骨文财报超预期，云收入大增80%",
+        "summary": "甲骨文第二季度财报和指引均超预期，云收入同比增长80%，显示公司正快速建设和上线数据中心。",
+        "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "甲骨文超预期财报或为AI交易带来利好",
+        "summary": "甲骨文第二季度业绩向投资者表明，公司正在快速执行数据中心建设和上线计划，可能为AI交易提供支撑。",
+        "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "美股抛售尚未见底，逆向分析显示情绪仍需恶化",
+        "summary": "对股市择时者情绪的逆向分析显示，市场情绪需要进一步恶化才可能见底，当前调整尚未结束。",
+        "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "热门成长股进入“廉价区”",
+        "summary": "WSJ指出热门成长股已正式进入廉价区间，同时AI繁荣的最薄弱环节值得关注。",
+        "url": "https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "波音 turnaround 遇阻，发动机修复威胁现金流增长",
+        "summary": "波音面临新的生产延迟，此次影响其最著名的大型飞机之一的新机型，发动机修复问题威胁现金流增长。",
+        "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "特朗普媒体股东批准与核聚变公司TAE合并",
+        "summary": "特朗普媒体公司股东批准与核聚变开发商TAE合并，后者尚未开发出商业可行的反应堆。",
+        "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Charter威胁终止湖人队电视转播协议",
+        "summary": "Charter Communications周一通知湖人队，计划最早于12月31日停止支付年度电视转播权费用。",
+        "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "福特因一氧化碳风险面临诉讼增加",
+        "summary": "原告指控福特隐瞒缺陷，对部分Escape和Bronco Sport车型车主构成潜在致命风险。",
+        "url": "https://www.cbsnews.com/news/ford-class-action-lawsuits-carbon-monoxide-recall/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "英伟达丑闻是否会让竞争对手芯片制造商受益？",
+        "summary": "随着英伟达CEO陷入丑闻，BBC分析竞争对手芯片制造商能否从英伟达手中夺取市场份额。",
+        "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "2027年将是芯片抵押债券之年",
+        "summary": "WSJ报道，以芯片为抵押的短期融资可能帮助市场进行调整，2027年将成为芯片抵押债券之年。",
+        "url": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "卖出台积电：股东回报被无休止的资本开支吞噬",
+        "summary": "Seeking Alpha分析文章认为，台积电的股东回报正被持续不断的资本开支所吞噬，给出卖出观点。",
+        "url": "https://seekingalpha.com/article/4977849-sell-tsmc-shareholder-returns-devoured-by-never-ending-capex?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "美国在G20峰会与越南和印度签署贸易协议",
+        "summary": "特朗普表示协议将降低美国出口关税，并提振美国农业、国防和航空航天业。",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "特朗普称5000亿美元印度贸易协议为“史上最大之一”",
+        "summary": "尽管双方高调宣布，但协议细节仍然稀少，CNBC梳理三大要点。",
+        "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "G20会议考验中美关系，贸易休战期临近",
+        "summary": "中美贸易“休战”已延长至1月10日，但该日期快速临近，G20会议考验可能进一步恶化的中美关系。",
+        "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "以色列新政府启动10月7日事件调查，与内塔尼亚胡决裂",
+        "summary": "以色列新总理加迪·艾森科特启动长期拖延的独立调查，审查该国情报失败。",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AJ Bell成为最新一家遭疑似网络攻击的投资公司",
+        "summary": "AJ Bell表示已“发现安全事件”，正在联系受影响客户。",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Principal 401(k)系统中断后恢复访问",
+        "summary": "Principal Financial CEO表示，公司在本月早些时候因“可疑活动”关闭系统后，正在恢复系统。",
+        "url": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "英国政府将下调电动汽车销售目标",
+        "summary": "英国政府将下调电动汽车销售目标，新汽油和柴油车原定2030年逐步淘汰，2035年所有新车必须零排放。",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美国批发通胀数据即将公布",
+        "summary": "投资者等待批发通胀报告，以评估利率路径和市场方向。",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "中美贸易休战期1月10日到期，G20会议成关键窗口",
+        "summary": "中美贸易休战延长至1月10日，G20峰会期间的中美互动将影响后续贸易关系走向。",
+        "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "英伟达股价跌至2025年5月以来最低，抹去黄仁勋回归以来全部涨幅",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "甲骨文云收入同比增长80%，财报和指引均超预期",
+      "direction": "看多",
+      "asset_impact": "ORCL, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "美股抛售逼近关键临界点，分析师认为短期反弹迹象有限",
+      "direction": "看空",
+      "asset_impact": "SPY, QQQ",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "美国与印度、越南签署贸易协议，降低美国出口关税",
+      "direction": "看多",
+      "asset_impact": "FXI, KWEB",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "中美贸易休战期1月10日到期，G20会议考验双边关系",
+      "direction": "中性",
+      "asset_impact": "FXI, KWEB",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "英伟达CEO丑闻可能使竞争对手芯片制造商受益",
+      "direction": "中性",
+      "asset_impact": "AMD, INTC",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "2027年将成为芯片抵押债券之年，短期融资帮助市场调整",
+      "direction": "中性",
+      "asset_impact": "SOXX, NVDA",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "波音发动机修复问题导致生产延迟，威胁现金流增长",
+      "direction": "看空",
+      "asset_impact": "BA",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "英国政府下调电动汽车销售目标，影响电动车转型节奏",
+      "direction": "中性",
+      "asset_impact": "TSLA",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    }
+  ]
+}
