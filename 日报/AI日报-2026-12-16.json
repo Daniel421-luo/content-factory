@@ -1,0 +1,86 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-16",
+  "headline": "英伟达暂停对华 AI 芯片出货，谷歌发布 Lyria 4 音乐生成模型，特斯拉辅助驾驶获欧盟放行。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "谷歌发布 Lyria 4 音乐 AI，支持先规划结构再生成",
+        "summary": "DeepMind 推出新一代音乐生成模型 Lyria 4，可先输出带时间戳的歌曲结构（前奏、主歌、副歌等）及 BPM、配器、风格和歌词，再据此生成音乐，强调更强的创作控制力。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+        "source": "The Verge"
+      },
+      {
+        "title": "前微软高管 Joe Belfiore 推出 AI 聊天聚合应用 Galileo",
+        "summary": "Joe Belfiore 与儿子 Alexander 开发实验性 AI 应用 Galileo，不试图取代 ChatGPT 等助手，而是把散落在各平台的聊天记录连接起来，形成可检索的个人对话数据库。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+        "source": "The Verge"
+      },
+      {
+        "title": "券商 Public 推出 AI 原生交易平台 Public Pro",
+        "summary": "Public 开放 Public Pro 候补名单，用户可通过语音与 AI 助手交互查询股票、获取趋势指标，并创建自定义交易工具。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+        "source": "The Verge"
+      },
+      {
+        "title": "Dia 浏览器转向分屏，CEO 直言“没人真正在乎 AI”",
+        "summary": "The Browser Company 的 AI 浏览器 Dia 将重点转向分屏功能，CEO Josh Miller 坦言用户对 AI 功能兴趣有限甚至反感，反映 AI 浏览器产品定位的调整。",
+        "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+        "source": "The Verge"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "英伟达据报暂停对华 AI 芯片出货",
+        "summary": "尽管现行美国出口管制允许销售部分芯片，英伟达仍暂停向中国出货多款 AI 芯片，显示地缘政治与合规风险仍在影响其中国市场策略。",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "特斯拉辅助驾驶系统获欧盟批准，可在全欧推广",
+        "summary": "欧盟 27 国投票批准特斯拉高级辅助驾驶系统，扫清监管障碍，特斯拉称软件“准备就绪”，这也有助于马斯克达成其薪酬方案中的目标。",
+        "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "英国 CMA 要求 WhatsApp 允许第三方 AI 代理接入",
+        "summary": "在 Meta 封堵 Instinct 后，英国竞争与市场管理局下令 WhatsApp 在调查期间必须允许竞争性 AI 代理接入，可能影响平台对 AI 生态的封闭策略。",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具",
+        "summary": "Y Combinator 支持的 Freebuff 宣布融资 1500 万美元，称已有 100 万用户和 750 万美元年化收入，试图用广告模式为免费 AI 工具买单。",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "维基媒体硬件成本因内存短缺与 AI 爬虫流量翻三倍",
+        "summary": "维基媒体基金会称 RAM 等组件短缺导致硬件成本一年内涨至三倍，年采购额从 400-500 万美元升至 1300 万美元，AI 机器人流量进一步加重负担。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+        "source": "The Verge"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "MIT 研究：机器人会“思考”了，但还不会“动”",
+        "summary": "MIT CSAIL 的 Pulkit Agrawal 指出，当前机器人擅长规划却难以可靠、快速地执行，语义理解、互联网数据和人类视频都无法替代在机器人本体上的反复练习。",
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+        "source": "MIT Tech Review"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "马斯克太空数据中心梦：发射能耗账算不过来",
+        "summary": "Wired 分析指出，虽然太空太阳能看似免费，但把数据中心送入轨道所需的发射能量成本高昂，使这一构想的经济性存疑。",
+        "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+        "source": "Wired"
+      },
+      {
+        "title": "通用汽车 CEO 继任计划被 AI、自动驾驶与机器人重塑",
+        "summary": "自动驾驶先驱 Sterling Anderson 升任总裁并直接向 CEO Mary Barra 汇报，显示通用汽车正将 AI、自动驾驶和机器人置于未来领导层与战略核心。",
+        "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-shaped-by-ai-autonomy-and-robotics/",
+        "source": "TechCrunch"
+      }
+    ]
+  }
+}
