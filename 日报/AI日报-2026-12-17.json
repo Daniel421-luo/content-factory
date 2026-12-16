@@ -1,0 +1,97 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-17",
+  "headline": "Cyera 以 200 亿美元估值融资 10 亿美元押注 AI 代理安全，Ramp 估值半年翻倍至 780 亿美元，Cloudflare 数据显示机器人流量首次超过人类。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Google 推出 Gemini Titanium 网络安全模型，并设更严格访问层级",
+        "summary": "Google 发布面向网络安全的新模型 Gemini Titanium，同时为访问权限设置更严格的分级。DeepMind 研究人员还透露了公司在递归自我改进方面的一些做法。",
+        "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "Meta 在智能眼镜上开始推送 Muse AI 助手",
+        "summary": "Meta 在美国以测试版形式向兼容的 Ray-Ban 智能眼镜推送 Muse，用户可通过唤醒词调用，实现购物提醒、提问等场景。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "source": "The Verge"
+      },
+      {
+        "title": "亚马逊 Echo Show 16 开售，主打 AI 家庭组织助手",
+        "summary": "售价 499.99 美元的智能屏将共享日历、任务管理与对话式 AI、智能家居控制、流媒体娱乐整合在一起，定位家庭信息中枢。",
+        "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Google 与 FTC 和解后允许学校关闭搜索中的 AI 功能",
+        "summary": "此前 Google 称 AI 与搜索深度集成、无法单独关闭，如今在 10 亿美元 FTC 和解后改口，将允许学校管理员禁用 AI 概览等功能。",
+        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "source": "The Verge"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "AI 代理安全公司 Cyera 融资 10 亿美元，估值达 200 亿美元",
+        "summary": "Cyera 出售用于监控和审批 AI 代理行为的软件平台，本轮融资后估值达到 200 亿美元，反映企业对代理安全的需求正在升温。",
+        "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Ramp 融资 30 亿美元，估值半年内接近翻倍至 780 亿美元",
+        "summary": "这是 Ramp 今年第三次融资，资金将用于扩展财务运营平台和不断增长的 AI 工具套件，估值较六个月前接近翻倍。",
+        "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Cognition 收购安全公司 Zellic，两个月内第二笔网络安全并购",
+        "summary": "AI 编程代理 Devin 的开发商 Cognition 再次出手收购，持续补强网络安全能力，显示 AI 编程工具厂商正向安全领域延伸。",
+        "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Fervo Energy 获美国能源部 48 亿美元贷款，为 Google 扩建地热电站",
+        "summary": "地热初创公司 Fervo 将用这笔贷款完成其为 Google 建设的大型电站，最终装机容量可能达到 1 GW，为 AI 数据中心提供清洁电力。",
+        "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Meta 数据中心建设目标遇阻，前亚马逊高管涌入引发内部不安",
+        "summary": "内部文件显示 Meta 可能无法完成 2026 年的一项算力容量目标，同时大量前亚马逊高管加入让部分员工感到紧张，公司称仍在正轨上。",
+        "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+        "source": "Wired"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "Cloudflare 年度报告：机器人流量首次超过人类，增长 94%",
+        "summary": "Cloudflare 年度回顾显示机器人流量同比增长 94%，首次在数量上超过人类；AI 训练爬虫已可与搜索爬虫匹敌，Claude 在 AI 代理请求中超过 ChatGPT。",
+        "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "MIT 科技评论：机器人已学会“思考”，但还不会“动”",
+        "summary": "文章指出当前机器人擅长规划却难以可靠、快速地执行，语义理解、互联网数据和人类视频都无法替代在机器人自身身体上的反复练习。",
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "Mira Murati 谈打造 OpenAI 竞争对手与好莱坞式刻画",
+        "summary": "Thinking Machines 联合创始人回应外界质疑，谈及构建开放权重 AI 强者的目标、公司更谦逊的融资野心，以及电影《Artificial》对她的刻画。",
+        "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+        "source": "Wired"
+      },
+      {
+        "title": "OpenAI 认为 AI 代理需要变得更简单",
+        "summary": "OpenAI 的 Thibault Sottiaux 在采访中表示，代理技术经历了概念、实验、部署等阶段后，下一步的关键是简化，而非继续堆叠复杂度。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "source": "The Verge"
+      },
+      {
+        "title": "俄罗斯利用硅谷 AI 与社交工具招募外国人赴乌参战",
+        "summary": "调查发现俄罗斯招募者使用 Anthropic、OpenAI 和 Meta 的 AI 及社交媒体工具，引诱外国人加入普京的战争。",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "source": "Ars Technica"
+      }
+    ]
+  }
+}
