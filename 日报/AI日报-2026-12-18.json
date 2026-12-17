@@ -1,0 +1,104 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-18",
+  "headline": "欧盟对 TikTok 开出 20 亿美元罚单，AI 安全研究呼吁前沿实验室开放聊天机器人测试，能源金融平台 Crux 融资 1 亿美元支持 AI 电力建设。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Spotify 支持用户上传音频并跨设备流式播放",
+        "summary": "Spotify 推出本地文件更新，允许免费和 Premium 用户将个人音频上传至云端，并在手机、智能音箱、电视等设备上播放，追赶 YouTube Music 和 Apple Music 的同类功能。",
+        "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+        "source": "The Verge"
+      },
+      {
+        "title": "Strava 推出 AI 聊天机器人，可分析健身数据",
+        "summary": "运动社交应用 Strava 上线 AI 聊天机器人，用户可直接与机器人讨论自己的运动数据与训练表现，标志着其从社交工具向智能教练延伸。",
+        "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "Herizon Linux 发布：无需 GPU 即可运行本地 AI",
+        "summary": "基于 Debian 的新发行版 Herizon Linux 主打轻量级本地 AI 运行，不依赖 GPU，并内置聊天机器人解答 Linux 使用问题。",
+        "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "欧盟对 TikTok 开出 20 亿美元罚单，指其“成瘾性设计”违规",
+        "summary": "欧盟委员会认定 TikTok 违反《数字服务法》，未有效处理无限滚动、自动播放等功能对未成年人和脆弱成年人的有害影响，要求其整改。",
+        "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "能源金融平台 Crux 完成 1 亿美元 C 轮融资",
+        "summary": "AI 数据中心建设推动电力需求激增，专注能源项目融资的 Crux 获得 1 亿美元 C 轮融资，用于支持 AI 基础设施的电力供应。",
+        "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "美国商务部长就 Megaspeed 延迟黑名单作证，参议员追问责任",
+        "summary": "商务部长 Lutnick 在参议院银行委员会就英伟达相关丑闻作证，参议员质询为何在四个机构建议行动后仍延迟将 Megaspeed 列入黑名单。",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "中国称特朗普与习近平同意在芯片领域“合作”",
+        "summary": "中方表示美中领导人同意在半导体领域合作，特朗普提出扩大芯片出口，尽管英伟达相关审查仍在进行。",
+        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Marathon Fusion 转向“全栈”聚变，先以癌症治疗打开市场",
+        "summary": "聚变初创公司 Marathon Fusion 计划转型为全栈聚变企业，但需先通过医疗设备业务获得盈利市场，再推进其“产金”电站愿景。",
+        "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+        "source": "TechCrunch"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "微信零点击间谍软件攻击可利用好友请求入侵",
+        "summary": "新研究披露已修复的微信 Android 漏洞，攻击者可通过恶意好友请求实现零点击远程入侵，研究将其与间谍软件公司 Candiru 关联。",
+        "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+        "source": "Wired"
+      },
+      {
+        "title": "Science Corp. 研发“活体”脑植入物，用活细胞治疗帕金森",
+        "summary": "Science Corp. 正在开发结合活体脑细胞与电子元件的植入设备，探索以生物与电子混合方式治疗帕金森病。",
+        "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+        "source": "Ars Technica"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "前沿实验室未向安全研究者开放聊天机器人测试",
+        "summary": "AI 安全研究者表示，若无法获得前沿实验室更多访问权限，就无法判断聊天机器人对用户心理健康是否安全，呼吁开放测试。",
+        "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "网络安全负责人对 AI 驱动攻击感到不安",
+        "summary": "AI 驱动的网络攻击大幅上升，CISO 们对防御网络犯罪和政府攻击者的能力感到担忧，部分人认为最坏情况尚未到来。",
+        "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Signal 总裁 Meredith Whittaker 警告：AI 可能在两年内终结私密通讯",
+        "summary": "Whittaker 在访谈中警告，AI 能力发展可能在未来两年内威胁端到端加密私密通讯，并讨论后量子加密与隐私安全。",
+        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "source": "The Verge"
+      },
+      {
+        "title": "MIT 科技评论：10 张图表回顾 2026 年 AI 之变",
+        "summary": "年度图表梳理 AI 在 2026 年的关键变化：被用于发动大规模网络攻击、解决数学难题、甚至自我改进，同时权力持续向少数国家和公司集中。",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "开放模型今年迎来高光时刻，但运作方式不同于开源软件",
+        "summary": "专家解释开放模型为何不能简单类比开源软件，并梳理今年开放模型领域的关键进展与使用注意事项。",
+        "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+        "source": "Ars Technica"
+      }
+    ]
+  }
+}
