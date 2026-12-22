@@ -1,0 +1,110 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-23",
+  "headline": "Google 承认 AI 搜索导致网站访问量下降，Cognition 将 AI 编程代理 Devin 带到移动端，微软 CEO 批评 AI 实验室制造网络安全危机。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Cognition 将 AI 编程代理 Devin 带到 iPhone 和 iPad",
+        "summary": "开发者现在可以在移动设备上委托编程任务、审查拉取请求并合并代码，无需坐在电脑前。",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Meta 的 Muse 愿景：你的 AI 代理与朋友的代理对话来安排日程",
+        "summary": "Meta 设想未来社交网络中的 AI 代理可以互相连接，帮助用户与亲友协调日程。",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "EFF 推出浏览器扩展，将 Google 和 Bing 搜索结果精简为纯链接",
+        "summary": "该扩展可以移除 AI 生成的搜索摘要，同时保留有用的搜索工具，为用户提供更干净的搜索体验。",
+        "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "更多 ChatGPT 用户可免费试用 Skydive AI 代理",
+        "summary": "ChatGPT Plus 和 Business Standard 用户现在可以免费体验 Skydive 代理，但访问权限有限，且将于一月初结束。",
+        "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "三星 Galaxy 手机或将支持“Hey ChatGPT”唤醒词",
+        "summary": "三星似乎计划为 Galaxy 手机引入新的唤醒词，让用户可以直接通过语音唤醒 ChatGPT。",
+        "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "Google 承认 AI 搜索导致网站访问量“大幅减少”",
+        "summary": "Google 在一篇已删除的云博客文章中承认，AI 搜索功能正在减少来源网站的流量，这引发了出版商的担忧。",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "source": "The Verge"
+      },
+      {
+        "title": "印度非营利组织要求监管机构阻止 WhatsApp 上的 Muse，除非允许竞争对手 AI 助手",
+        "summary": "Meta 的 Muse 在印度面临反垄断挑战，非营利组织要求竞争监管机构介入，确保公平竞争。",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "微软 CEO 批评 AI 实验室制造网络安全危机并从中获利",
+        "summary": "萨提亚·纳德拉在个人博客文章中指责 AI 实验室不仅制造了网络安全危机，还从自己造成的危机中获利。",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "FTC 起诉 Roblox，指控其就儿童安全误导家长",
+        "summary": "美国联邦贸易委员会联合多州在联邦法院起诉 Roblox 及其 CEO，指控其欺骗家长关于儿童安全功能的描述，未能保护儿童和青少年的个人信息。",
+        "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+        "source": "The Verge"
+      },
+      {
+        "title": "调查显示 94% 使用 AI 的中小企业领导者称其节省了“有意义”的时间",
+        "summary": "Salesforce 的新研究显示，使用 AI 代理的中小企业中，83% 预计未来一年将实现增长，而未使用代理的比例为 67%。",
+        "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+        "source": "ZDNet"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "AI 在科学中的应用：五个存在性问题的解答",
+        "summary": "MIT 科技评论探讨了 AI 在科学研究中的角色，从自主实验室到假设生成，回答了关于 AI 如何改变科学发现的五个关键问题。",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "为什么生物学家预感 AI 清算即将到来",
+        "summary": "Anthropic 最近发布了超过 250 个科学猜想，从鲨鱼基因到自身免疫疾病，这引发了生物学家对 AI 在科学中作用的反思。",
+        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+        "source": "MIT Tech Review"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "我们是否正处于下一场加密战争之中？",
+        "summary": "主要 AI 实验室最近对密码分析施加的限制激怒了美国密码学界，许多人认为这是关于谁控制加密的长期斗争的最新一轮。",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "当 AI 能比我们思考得更好时，人类还有什么特别之处？",
+        "summary": "一位天主教哲学家提出了对硅谷道德愿景的替代方案，探讨在 AI 超越人类思考能力的时代，人类的独特价值。",
+        "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "观众不想要 AI，好莱坞应该倾听",
+        "summary": "2026 年票房最高的电影如《奥德赛》《后室》《沙丘：第三部》与社交媒体上充斥的 AI 内容截然不同，电影制作人应该注意到这一点。",
+        "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+        "source": "Wired"
+      },
+      {
+        "title": "2026 年六大最差技术",
+        "summary": "MIT 科技评论年度“最差技术”榜单出炉，盘点了今年最严重的科技错误、威胁和失误。",
+        "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+        "source": "MIT Tech Review"
+      }
+    ]
+  }
+}
