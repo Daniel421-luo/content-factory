@@ -1,0 +1,240 @@
+{
+  "title": "🌙 晚报 | 2026-12-23",
+  "headline": "AI芯片出口管制法案引发科技股抛售与中美博弈，特朗普暂缓对伊朗军事行动，市场聚焦美联储通胀指标。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货小幅走高，等待美联储通胀指标",
+        "summary": "在科技股再度承压后，美股期货小幅上行，投资者等待美联储偏好的通胀数据以判断利率路径。",
+        "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "芯片限制拖累科技股，纳指下跌1%",
+        "summary": "AI芯片出口限制法案通过后科技股走低，英伟达债务评级遭下调，纳斯达克指数下跌1%。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "英国11月政府借款低于预期，经济增长遭下修",
+        "summary": "英国11月政府借款87亿英镑，低于预期，但经济增长数据被下修。",
+        "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "华尔街从亚洲股市热潮中获利创纪录",
+        "summary": "AI驱动的亚洲市场繁荣令银行手续费、交易和办公租赁收入大增，华尔街获利创历史新高。",
+        "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "分析师预期2027年石油供应过剩，但并非定局",
+        "summary": "市场普遍预期2027年将出现石油供应过剩，但WSJ分析指出这一判断存在变数。",
+        "url": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "美国对手正构建绕开美国的经济体系",
+        "summary": "WSJ报道称，美国的对手国家正在建立独立于美国影响之外的经济网络。",
+        "url": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "甲骨文称资金充足，但回款依赖OpenAI",
+        "summary": "甲骨文表示数据中心建设资金已到位，但能否收回投资取决于其最大AI客户OpenAI的履约能力。",
+        "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "英伟达估值大幅折价，分析师视为买入机会",
+        "summary": "CNBC评论指出，尽管面临政治与领导层不确定性，英伟达的估值折价和强劲盈利增长构成有吸引力的买入机会。",
+        "url": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英伟达启动继任计划压力测试",
+        "summary": "黄仁勋在丑闻后的首次播客中表示，英伟达正在“压力测试”继任计划并设立“临时首席运营团队”。",
+        "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "福特因一氧化碳泄漏召回遭遇难学生家属起诉",
+        "summary": "福特本月早些时候因一氧化碳泄漏风险召回超过70万辆汽车后，遇难学生家属提起诉讼。",
+        "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "Roblox因儿童安全“空头承诺”被起诉",
+        "summary": "美国联邦机构指控游戏平台Roblox将营收置于儿童安全之上。",
+        "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "Match Act通过后英伟达等芯片股下滑，中国下一步成焦点",
+        "summary": "Match Act通过后英伟达和ASML等芯片股下跌，分析师认为北京可能先观察美国及盟友的执行力度再决定反制。",
+        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "特朗普对是否签署AI芯片出口管制法案未置可否",
+        "summary": "当被问及是否会签署收紧对华先进AI芯片出口管制的两党法案时，特朗普表示“拭目以待”。",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "中国与欧盟批评美国限制AI芯片出口",
+        "summary": "中国商务部警告若美国推进新法将采取反制措施，欧盟亦对美国的AI芯片出口限制提出批评。",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "美国出口管制办公室规则停滞暴露AI芯片政策 dysfunction",
+        "summary": "NPR报道称，商务部工业与安全局的出口管制流程因负责人微观管理和优柔寡断而陷入混乱。",
+        "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+        "source": "NPR"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "特朗普称对伊朗“无立即军事行动计划”",
+        "summary": "特朗普在与以色列总理艾森科特首次会晤后表示无立即对伊朗采取军事行动的计划，数小时前内塔尼亚胡曾敦促对伊朗发动新打击。",
+        "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "中国警告若美国实施AI出口管制将采取反制措施",
+        "summary": "中国警告若美国落实国会通过的AI出口管制法案将采取反制措施，分析师称中国AI开发商的新模型推出可能面临延迟。",
+        "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasure",
+        "source": "NPR"
+      },
+      {
+        "title": "监督机构与民主党抨击特朗普出售红十字会总部计划",
+        "summary": "民主党人指责特朗普将华盛顿红十字会总部出售给其基金会的交易非法，并誓言在即将掌控国会后予以阻止。",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "华尔街最大担忧：2027年AI驱动的网络攻击",
+        "summary": "近期一系列数据泄露事件引发警告称最坏情况尚未到来，并已对股价构成压力。",
+        "url": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "AI可低成本挖掘个人隐私，研究引发担忧",
+        "summary": "研究人员用AI对89名志愿者建立详细档案，成本约100美元，多数人对AI发现的内容感到震惊。",
+        "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "南苏丹面临饥荒，援助削减加剧危机",
+        "summary": "干旱、冲突和援助削减使世界上最年轻的国家的人民难以获得食物和医疗。",
+        "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+        "source": "NPR"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美联储偏好的通胀指标即将公布",
+        "summary": "投资者等待美联储偏好的通胀数据，以寻找利率路径线索。",
+        "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普是否签署AI芯片出口管制法案",
+        "summary": "特朗普对是否签署收紧对华AI芯片出口管制的两党法案未置可否，签署与否将影响芯片股与中美关系。",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "Match Act通过后英伟达等芯片股下滑，中国反制措施待观察",
+      "direction": "看空",
+      "asset_impact": "NVDA, ASML, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "特朗普对签署AI芯片出口管制法案未置可否，政策不确定性持续",
+      "direction": "中性",
+      "asset_impact": "NVDA, AMD, SOXX",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "中国警告若美国实施AI出口管制将采取反制措施",
+      "direction": "看空",
+      "asset_impact": "FXI, KWEB, SOXX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "特朗普称对伊朗无立即军事行动计划，地缘紧张暂缓",
+      "direction": "中性",
+      "asset_impact": "USO, XLE",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "甲骨文数据中心回款依赖OpenAI，AI债务风险受关注",
+      "direction": "看空",
+      "asset_impact": "ORCL, TLT",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "英伟达估值大幅折价，分析师视为买入机会",
+      "direction": "看多",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "英伟达启动继任计划压力测试，领导层不确定性上升",
+      "direction": "中性",
+      "asset_impact": "NVDA",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "华尔街担忧2027年AI驱动网络攻击，已对股价构成压力",
+      "direction": "看空",
+      "asset_impact": "QQQ, SPY",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "英国11月借款低于预期但经济增长下修",
+      "direction": "中性",
+      "asset_impact": "EWU, GBPUSD",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "分析师预期2027年石油供应过剩但存在变数",
+      "direction": "中性",
+      "asset_impact": "USO, XLE",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    }
+  ]
+}
