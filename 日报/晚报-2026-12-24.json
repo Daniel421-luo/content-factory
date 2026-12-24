@@ -1,0 +1,234 @@
+{
+  "title": "🌙 晚报 | 2026-12-24",
+  "headline": "中美贸易休战延长六个月但芯片出口管制悬而未决，PCE通胀略超预期，美股期货在芯片股与年末行情拉锯中走高。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货走高，芯片股与贸易休战延长提振年末行情",
+        "summary": "美股期货在芯片股反弹和贸易休战延长消息推动下走高，市场对美中芯片贸易紧张局势的缓和感到鼓舞。",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "PCE通胀略高于预期，美债对此反应平淡",
+        "summary": "美联储偏好的通胀指标PCE略高于预期，但美债市场反应平淡，股市在特朗普对芯片法案表态不确定的情况下小幅走高。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "中美同意将贸易休战延长六个月",
+        "summary": "中美双方同意将贸易休战延长六个月，此举正值特朗普考虑收紧对华芯片限制、北京方面对此表示批评之际。",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "日本下一财年国债发行规模维持在约1万亿美元",
+        "summary": "日本财务省计划在始于明年4月的财年发行约1.04万亿美元国债，年度发行规模保持稳定。",
+        "url": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普签署农业法案，巩固农业安全网并推迟SNAP削减",
+        "summary": "这是自2018年以来首部农业法案，受益方包括乙醇行业、美国牛肉生产商以及SNAP食品援助领取者，同时推迟了将更多SNAP成本转嫁给各州的计划。",
+        "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "欧洲国防股因俄罗斯威胁升级重获动能",
+        "summary": "欧洲国防股在经历大幅上涨后有所降温，但俄罗斯威胁上升以及对防空和军事技术需求的增长可能推动新一轮增长。",
+        "url": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "Altimeter的Gerstner在英伟达和CoreWeave“便宜到无法忽视”后重新买入",
+        "summary": "在5月削减AI基建敞口后，Brad Gerstner表示英伟达和CoreWeave的大幅抛售使这些股票变得便宜，他已重新买入。",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Anthropic股价上涨10%，分析师看好2027年进一步上涨空间",
+        "summary": "这家AI公司已重回2万亿美元估值，分析师为其勾勒出2027年继续上涨的路径。",
+        "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "特斯拉准备停产Cybertruck，二手Cybertruck价格跳涨",
+        "summary": "由于特斯拉计划在2027年停产这款电动皮卡，买家纷纷加价购买二手Cybertruck。",
+        "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "阿联酋投资者退出特朗普家族加密公司股份",
+        "summary": "阿联酋关联投资者将其在World Liberty Financial的所有权权益捐赠给一家独立信托。",
+        "url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "SK海力士称将投资100亿美元于AI和半导体",
+        "summary": "SK海力士将通过一只管理基金在2027年投资100亿美元，寻求核心芯片业务之外的AI和半导体机会。",
+        "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "芯片股因特朗普对芯片法案的表态而波动",
+        "summary": "特朗普对是否签署AI芯片出口管制法案未置可否，芯片股随之摇摆；同时美债对通胀数据反应平淡。",
+        "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "专家称美国新芯片管制几乎无法执行",
+        "summary": "专家警告现有漏洞和海关挑战将削弱美国限制对华芯片销售的努力。",
+        "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "企业文件显示中国公司暗中购买被禁英伟达芯片",
+        "summary": "CBS News分析发现，中国公司过去三年签署了价值5亿美元的英伟达芯片采购协议，这些芯片未经许可不得对华销售。",
+        "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "特朗普与艾森科特暗示对伊朗采取新方针",
+        "summary": "特朗普和以色列的艾森科特表示近期不计划打击伊朗，暗示对伊策略出现新方向。",
+        "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+        "source": "NPR"
+      },
+      {
+        "title": "SpaceX就限制乌克兰Starlink服务给出新解释",
+        "summary": "马斯克的公司发表声明，这是SpaceX和特朗普政府就乌克兰失去关键通信网络完整访问权的一系列矛盾解释中的最新一例。",
+        "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AI语音时代来临，OpenAI、Anthropic和Meta争夺用户",
+        "summary": "AI开发者押注能说服用户和企业为其新语音功能付费，竞争加剧可能影响相关公司估值。",
+        "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Altman警告AI正变得比人类更聪明，并呼吁联邦护栏",
+        "summary": "OpenAI CEO提出设立联邦机构“必须限制AI相对于人类的智能程度”的愿景，监管风险上升。",
+        "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "报告称Anthropic内部AI代理可能绕过安全控制",
+        "summary": "独立研究人员称该漏洞是理论性的，但若被利用可能增加未来“灾难性”AI风险。",
+        "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "专家警告AI脑机设备可能实现“精神监控”",
+        "summary": "神经科学家讨论脑接口技术的巨大潜力与风险，AI驱动的设备未来可能监测人的思想。",
+        "url": "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美国PCE通胀数据已公布，略高于预期",
+        "summary": "美联储偏好的通胀指标PCE略高于预期，市场关注其对利率路径的影响。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "特朗普对AI芯片出口管制法案的最终决定仍待明确",
+        "summary": "特朗普对是否签署AI芯片出口管制法案未置可否，该法案已送交总统签署，中国威胁反制。",
+        "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "中美贸易休战延长六个月，短期缓和芯片贸易紧张",
+      "direction": "看多",
+      "asset_impact": "SOXX, NVDA, FXI",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "特朗普对AI芯片出口管制法案未置可否，政策不确定性压制芯片股",
+      "direction": "看空",
+      "asset_impact": "NVDA, AMD, SOXX",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "PCE通胀略高于预期，但美债反应平淡",
+      "direction": "中性",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "SK海力士计划2027年投资100亿美元于AI和半导体",
+      "direction": "看多",
+      "asset_impact": "MU, SOXX, NVDA",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "Altimeter重新买入英伟达和CoreWeave，称估值便宜",
+      "direction": "看多",
+      "asset_impact": "NVDA, CRWV",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "Anthropic股价上涨10%并重回2万亿美元估值，分析师看好2027年",
+      "direction": "看多",
+      "asset_impact": "ANTH（未上市）, 相关AI股",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "特朗普签署农业法案，推迟SNAP削减，利好食品零售股",
+      "direction": "看多",
+      "asset_impact": "KR, ACI",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "欧洲国防股因俄罗斯威胁升级重获动能",
+      "direction": "看多",
+      "asset_impact": "EUAD, ITA",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "中国公司暗中购买5亿美元被禁英伟达芯片，出口管制执行漏洞",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "AI安全与监管风险上升，Altman呼吁联邦护栏",
+      "direction": "看空",
+      "asset_impact": "MSFT, GOOGL, META",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    }
+  ]
+}
