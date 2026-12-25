@@ -1,0 +1,181 @@
+{
+  "title": "🌙 晚报 | 2026-12-25",
+  "headline": "特朗普表态将签署出口管制法案，芯片股震荡；中美贸易休战延长六个月，美股节前收高；俄乌互指违反圣诞停火。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股节前收高，市场期待“圣诞老人行情”",
+        "summary": "美股在缩短的交易时段收高，投资者押注年末季节性上涨行情将延续。",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普称将签署出口管制法案",
+        "summary": "特朗普在马拉戈对记者表示将“仔细阅读”出口管制法案后签署，芯片股此前因政策不确定性震荡。",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "柴油价格自7月以来首次跌破5美元",
+        "summary": "美国柴油均价回落至5美元/加仑下方，此前9月曾创下6.53美元/加仑的纪录高位。",
+        "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "中美同意将贸易休战延长六个月",
+        "summary": "中美同意将贸易休战延长六个月，正值特朗普考虑收紧对华芯片限制之际，北京方面对此提出批评。",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "铜价跌至一年低点，矿业投资缺口达3320亿美元",
+        "summary": "铜价12月中旬触及一年低点，但到2050年仍需3320亿美元新矿投资以填补预计供应缺口。",
+        "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "华尔街银行从亚洲市场剧烈波动中获利",
+        "summary": "华尔街银行从亚洲股市AI驱动的繁荣中赚取费用，交易员签署办公租约，各方争相分一杯羹。",
+        "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "帝国品牌拟以300亿英镑被收购并退出英国股市",
+        "summary": "拥有大卫杜夫香烟和Blu电子烟的帝国品牌将成为最新一家离开富时100指数的大型英国公司。",
+        "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "SpaceX或成AI基建最大贡献者，电力股有望受益",
+        "summary": "杰富瑞分析师认为，SpaceX的大规模支出是再次推动电力股上涨的关键。",
+        "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "荷兰禁止销售Meta智能眼镜",
+        "summary": "Meta表示将上诉，称该决定基于对其产品和隐私保护的“错误评估”。",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "福特因一氧化碳泄漏召回遭遇难学生家属起诉",
+        "summary": "诉讼紧随福特本月早些时候因一氧化碳泄漏风险召回超过70万辆汽车之后。",
+        "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "Megaspeed将在新加坡面临刑事指控",
+        "summary": "新加坡当局计划以违反国内反腐败法为由，对英伟达前客户、云计算公司Megaspeed提起刑事指控。",
+        "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "专家称美国新芯片管制几乎无法执行",
+        "summary": "专家警告现有漏洞和海关挑战将削弱美国限制对华芯片销售的努力。",
+        "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "俄乌互指违反圣诞停火",
+        "summary": "俄乌互相指责对方违反为期两天的圣诞停火，这是计划中的三次48小时假期暂停中的第一次。",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+        "source": "NPR"
+      },
+      {
+        "title": "加拿大发布网络攻击警告后现金需求激增",
+        "summary": "渥太华建议居民持有部分现金以防网络攻击或数字中断影响在线银行后，部分加拿大人报告取现困难。",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "投资者情绪乐观，但2027年风险仍存",
+        "summary": "美股在经历数月波动后进入2027年，但华尔街分析师警告一系列风险可能抑制明年市场情绪。",
+        "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "AI武器化使网络安全成为2027年首选投资主题",
+        "summary": "FirstMark Capital创始人Rick Heitzmann表示，由于AI驱动攻击激增，他正积极投资网络安全标的。",
+        "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "source": "CNBC"
+      }
+    ],
+    "明日关注": []
+  },
+  "signal_matrix": [
+    {
+      "signal": "特朗普表态将签署出口管制法案，芯片政策不确定性有望落地",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX, AMD",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "中美贸易休战延长六个月，短期缓解贸易摩擦风险",
+      "direction": "看多",
+      "asset_impact": "FXI, KWEB, ASHR",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "Megaspeed在新加坡面临刑事指控，芯片走私调查升级",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "铜价跌至一年低点且矿业投资缺口巨大，供应前景承压",
+      "direction": "中性",
+      "asset_impact": "COPX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "柴油价格跌破5美元/加仑，能源成本压力缓解",
+      "direction": "看空",
+      "asset_impact": "USO, XLE",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "SpaceX大规模AI基建支出或推动电力股需求",
+      "direction": "看多",
+      "asset_impact": "XLU, XLE",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "俄乌圣诞停火互指违反，地缘风险持续",
+      "direction": "看空",
+      "asset_impact": "GLD, USO",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "AI武器化推动网络安全投资主题升温",
+      "direction": "看多",
+      "asset_impact": "CIBR, HACK",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
