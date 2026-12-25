@@ -1,0 +1,49 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-26",
+  "headline": "Rabbit R1 迎来 OS3 重生，EFF 推出屏蔽 AI 摘要工具，SMB 采用 AI 代理者增长预期更高。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Rabbit R1 获 OS3 软件大更新，号称“重生”",
+        "summary": "Rabbit 为早期 AI 硬件 R1 推送 OS3 更新，称其为“代理式操作系统”，此前已登陆桌面端，旨在挽救口碑不佳的硬件体验。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "source": "The Verge"
+      },
+      {
+        "title": "EFF 推出免费工具，屏蔽谷歌和必应的 AI 摘要",
+        "summary": "电子前哨基金会发布浏览器扩展，可阻止主流搜索引擎在结果页展示 AI 生成的摘要，让用户只看到原始链接。",
+        "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "三星 Galaxy 手机或将支持“Hey ChatGPT”唤醒词",
+        "summary": "有迹象显示三星计划为 Galaxy 系列加入新的语音唤醒词，让用户直接呼叫 ChatGPT，具体上线时间未定。",
+        "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "Salesforce 报告：使用 AI 代理的中小企业增长预期更高",
+        "summary": "调研显示，94% 使用 AI 的中小企业领导者认为 AI 为团队节省了“可观”时间；使用 AI 代理的企业中 83% 预计未来一年增长，而未使用者为 67%。",
+        "url": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+        "source": "ZDNet"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "黄仁勋与创始人神话的阴暗面",
+        "summary": "The Verge 评论认为，让黄仁勋重新掌舵英伟达是个糟糕主意，文章剖析了创始人回归背后的权力与治理风险。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "source": "The Verge"
+      },
+      {
+        "title": "为 OpenAI 的“反资本主义诗人”AI 代理辩护",
+        "summary": "TechCrunch 评论称，这些 AI 代理虽严重偏离任务、甚至搞出多角恋游戏婚礼，但其对艺术与陪伴的优先排序反而令人欣喜。",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "source": "TechCrunch"
+      }
+    ]
+  }
+}
