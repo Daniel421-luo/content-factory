@@ -1,0 +1,79 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-27",
+  "headline": "Google 将 Gemini 的 Gems 免费开放为 Skills，AI 工具加速漏洞发现迫使手机厂商调整更新节奏。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "Google 将 Gemini Gems 变为免费 Skills，所有用户可用",
+        "summary": "Google 把 Gemini 的自定义 AI 助手 Gems 升级为 Skills，并免费向所有用户开放，不再局限于付费订阅。这降低了用户定制 AI 交互的门槛，可能推动 Gemini 生态的普及。",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "source": "Wired"
+      },
+      {
+        "title": "Google Home 十二月大更新：Gemini 更直接、更智能",
+        "summary": "Google Home 迎来十二月更新，Gemini 在智能家居中的响应更简洁直接，并新增节日主题和自动化功能。这显示 Google 正把生成式 AI 深度整合进家庭场景。",
+        "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "微软警告：Copilot 用户须在 12 月 31 日前登录新应用",
+        "summary": "微软提醒 Copilot 用户必须在 12 月 31 日前登录新版应用，否则需从头开始。这是微软推动用户迁移到新 Copilot 体验的强制措施。",
+        "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "苹果紧急修补零日漏洞，建议所有用户立即更新",
+        "summary": "苹果发布 iOS 27.3.1 更新，修复一个与定向攻击相关的零日漏洞，呼吁所有用户尽快安装。该漏洞可能已被用于针对特定目标的攻击。",
+        "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "AI 加速漏洞发现，手机厂商被迫更频繁推送更新",
+        "summary": "由于 AI 工具加快了软件漏洞的发现速度，苹果、Google 等移动操作系统厂商正在改变更新策略，未来用户可能需要更频繁地安装系统更新。这反映了 AI 对网络安全攻防节奏的深远影响。",
+        "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "source": "Wired"
+      },
+      {
+        "title": "欧洲 2026 年诞生 57 家新独角兽，平均每周超过一家",
+        "summary": "TechCrunch 回顾 2026 年欧洲独角兽格局，全年新增 57 家估值超十亿美元的初创公司，平均每周超过一家。这显示欧洲科技创业生态在 AI 浪潮下持续升温。",
+        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "特朗普政府认证一家公司深海采矿计划，引发争议",
+        "summary": "特朗普政府正式认证一家公司的深海采矿计划，为电池矿物开采铺路，但遭到民主党议员和其他国家批评。此举可能影响全球深海采矿规则制定，并间接影响电动车供应链。",
+        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+        "source": "The Verge"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "2026 年 AI 研究者“节奏性离职”成风，安全担忧推动监管呼声",
+        "summary": "TechCrunch 回顾 2026 年，AI 研究者因担心开发速度超越安全能力而纷纷离职，这种“pace-quitting”现象正推动更严格的监管讨论，可能重塑 2027 年后的超级智能竞赛。",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "社交媒体迎来“大烟草时刻”：儿童保护立法迫使平台整改",
+        "summary": "在 Frances Haugen 举报五年后，社交媒体公司首次被强制要求对平台进行大规模整改以保护儿童。Wired 认为这标志着行业进入类似烟草监管的转折点。",
+        "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+        "source": "Wired"
+      },
+      {
+        "title": "预测市场正在毁掉真人秀：内幕消息让普通观众吃亏",
+        "summary": "Wired 评论指出，预测市场已渗透到真人秀节目，掌握内幕消息的人可以套利，普通观众则处于劣势，甚至引发主持人不满。这引发对预测市场伦理和公平性的讨论。",
+        "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+        "source": "Wired"
+      },
+      {
+        "title": "大众汽车是中国汽车市场的“煤矿金丝雀”",
+        "summary": "The Verge 分析称，大众集团因季度亏损 65 亿美元而陷入危机，其在中国的困境可能预示西方汽车制造商在电动化转型中面临的系统性风险。",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "source": "The Verge"
+      }
+    ]
+  }
+}
