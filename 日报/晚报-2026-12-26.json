@@ -1,0 +1,204 @@
+{
+  "title": "🌙 晚报 | 2026-12-26",
+  "headline": "特朗普确认将签署对华芯片出口管制法案，中国警告全球经济混乱；芬兰称击落俄巡航导弹，地缘风险升温。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股节前收高，市场期待“圣诞老人行情”延续",
+        "summary": "美股周四在缩短交易时段收高，投资者押注年末季节性上涨行情将在年底前延续。",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普确认将签署出口管制法案，对华芯片限制落地在即",
+        "summary": "特朗普表示将“仔细阅读”出口管制法案后签署，并称将运用法案赋予的总统裁量权决定哪些芯片可售。",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "中国警告美国芯片法案将引发全球经济混乱",
+        "summary": "北京方面批评美国芯片立法，特朗普本人也承认该法案“很可能引发大规模贸易战，甚至更糟”。",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "贸易休战延长助力股市延续涨势",
+        "summary": "中美贸易休战延长六个月，叠加Anthropic上涨与收益率维持高位，推动美股延续年末反弹。",
+        "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "历史性IPO大年掩盖上市公司数量萎缩",
+        "summary": "尽管今年IPO市场活跃，但上市公司总数持续减少，大型企业挤压了其余公司的生存空间。",
+        "url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "AI风暴冲击“全天候”对冲基金",
+        "summary": "Balyasny、Hudson Bay和Walleye等多策略基金在2026年市场剧烈波动中措手不及，已向投资者表示正在调整应对。",
+        "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "高端酒店房价成为股市新赢家交易",
+        "summary": "富裕旅客为美国酒店业主带来罕见的定价权，千美元级房费成为市场新的盈利主题。",
+        "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "博通盈利增长惊人，但市场已定价多少？",
+        "summary": "分析指出博通盈利增长表现亮眼，但需评估当前股价已反映了多少增长预期。",
+        "url": "https://seekingalpha.com/article/4980350-broadcoms-earnings-growth-is-spectacular-but-how-much-is-already-priced-in?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "SentinelOne：利润率扩张与代理式AI或推动2027年重估",
+        "summary": "分析认为SentinelOne的利润率扩张和代理式AI布局可能成为2027年估值重估的催化剂。",
+        "url": "https://seekingalpha.com/article/4980348-sentinelone-margin-expansion-and-agentic-ai-could-fuel-a-2027-re-rating?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "美国运通面临高端信用卡大战的成本压力",
+        "summary": "发卡机构争相吸引年费500美元以上的客户，高端信用卡竞争加剧可能给美国运通带来高昂成本。",
+        "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "Stellantis：逆向价值标的，上行空间大但风险不低",
+        "summary": "分析将Stellantis视为逆向价值机会，认为上行空间可观，但不适合风险厌恶型投资者。",
+        "url": "https://seekingalpha.com/article/4980349-stellantis-contrarian-value-large-upside-not-for-the-risk-averse?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "特朗普称将签署限制中国获取先进计算芯片的法案",
+        "summary": "特朗普表示将签署限制中国获取美国先进计算芯片的立法，同时会运用总统裁量权决定具体可售芯片种类。",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+        "source": "NPR"
+      },
+      {
+        "title": "中国警告美国芯片法案将引发全球经济混乱",
+        "summary": "北京批评美国芯片立法，特朗普亦承认该法案“很可能引发大规模贸易战，甚至更糟”。",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "芬兰称本周击落的目标很可能是俄罗斯巡航导弹",
+        "summary": "芬兰周五表示，两天前在其领空击落的目标极有可能是俄罗斯巡航导弹。",
+        "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美国军舰被曝驶向古巴，五角大楼称进行“训练活动”",
+        "summary": "有报道称美国军舰驶向古巴，五角大楼表示美方正在该地区进行“训练活动”。",
+        "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+        "source": "ABC News"
+      },
+      {
+        "title": "教皇利奥十四世圣诞致辞呼吁关注乌克兰、加沙和苏丹儿童苦难",
+        "summary": "教皇在传统圣诞致辞中呼吁唤醒世界良知，哀叹乌克兰、加沙和苏丹儿童遭受的“黑暗与寒冷”。",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AI加速网络攻击，黑客仍沿用熟悉手法",
+        "summary": "人工智能正在改变网络安全格局，但攻击者仍在利用窃取凭证和钓鱼等传统手段入侵。",
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "NSA警告AI自我改进能力可能压垮现有安全防御",
+        "summary": "美国国家安全局警告称，AI自我提升的能力可能超出当前安全防御体系的应对范围。",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "风暴持续扰乱假日出行",
+        "summary": "冬季风暴导致数百架次航班延误或取消，并持续影响长周末的假日出行计划。",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+        "source": "NPR"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "特朗普签署出口管制法案的最终决定",
+        "summary": "特朗普表示将仔细阅读法案后签署，市场关注其运用总统裁量权决定对华芯片销售的具体范围。",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "年末“圣诞老人行情”能否延续",
+        "summary": "美股节前收高，投资者关注年末最后几个交易日的季节性上涨能否持续。",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "特朗普确认将签署对华芯片出口管制法案，中国警告全球经济混乱",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX, AMD, TSM",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "中美贸易休战延长六个月，提振年末风险偏好",
+      "direction": "看多",
+      "asset_impact": "FXI, KWEB, SPY",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "芬兰称击落目标很可能是俄罗斯巡航导弹，俄欧紧张升级",
+      "direction": "看空",
+      "asset_impact": "EURUSD, XLE",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "AI驱动网络攻击激增，网络安全支出预期上升",
+      "direction": "看多",
+      "asset_impact": "S, PANW, CRWD",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "博通盈利增长强劲但估值已反映较多预期",
+      "direction": "中性",
+      "asset_impact": "AVGO",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "高端信用卡竞争加剧，美国运通成本压力上升",
+      "direction": "看空",
+      "asset_impact": "AXP",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "美股节前收高，市场期待圣诞老人行情延续",
+      "direction": "看多",
+      "asset_impact": "SPY, QQQ",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
