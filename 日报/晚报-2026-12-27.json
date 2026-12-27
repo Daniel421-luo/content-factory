@@ -1,0 +1,226 @@
+{
+  "title": "🌙 晚报 | 2026-12-27",
+  "headline": "圣诞停火结束俄军重启空袭、以色列空袭真主党指挥官，地缘风险回升；华尔街押注2027年AI巨头接棒“七巨头”，中国警告美国芯片法案将引发全球经济混乱。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "华尔街为2027年选股：AI巨头取代“七巨头”",
+        "summary": "WSJ报道，分析师2027年看好亚马逊、Alphabet，并点名SpaceX与甲骨文，认为大型科技股重回主导但结构生变。",
+        "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "高盛列出2027年“不容忽视”的股票名单",
+        "summary": "高盛在年末策略报告中点名一批2027年具吸引力的标的，为节后资金布局提供参考。",
+        "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Syz Group给出2027年十大“黑天鹅”情景",
+        "summary": "该行情景包括央行遭网络攻击、瑞银迁往迈阿密、减肥药压制包装食品需求等，提示尾部风险定价不足。",
+        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英国节礼日零售客流同比下滑11%",
+        "summary": "MRI Software数据显示，英国全部零售目的地节礼日客流较去年同期低11%，消费动能偏弱。",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "巴菲特家族仍掌控伯克希尔近三成投票权",
+        "summary": "巴菲特遗产现为伯克希尔股份的正式持有人，对应近30%股东投票权，接班与控制权安排仍是市场焦点。",
+        "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "“全天候”多策略对冲基金在AI风暴中失手",
+        "summary": "WSJ报道，Balyasny、Hudson Bay、Walleye等多元管理人基金2026年被AI行情波动打了个措手不及，正向投资者说明应对措施。",
+        "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "美国运通面临高端信用卡大战的成本压力（更新）",
+        "summary": "WSJ指出，发卡机构争抢年费500美元以上客户，营销与权益投入上升，对美运利润率构成压力。",
+        "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "Marvell遭抛售后被指“超跌”，Lumentum收购成看点",
+        "summary": "Seeking Alpha认为Marvell近期抛售过度，并关注其收购Lumentum的交易进展，但对2倍杠杆ETF持谨慎态度。",
+        "url": "https://seekingalpha.com/article/4980425-marvells-selloff-looks-overdone-buy-into-the-lumentum-acquisition?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Kohl's获上调至“投机性买入”",
+        "summary": "分析师称愿给Kohl's“疑罪从无”的机会，将其评级上调至投机性买入。",
+        "url": "https://seekingalpha.com/article/4980420-give-kohls-the-benefit-of-doubt-upgrading-to-speculative-buy?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Bending Spoons：押注未来并购的“大赌注”",
+        "summary": "Seeking Alpha分析认为Bending Spoons的核心逻辑在于持续并购整合，属高赔率但高不确定性的标的。",
+        "url": "https://seekingalpha.com/article/4980423-bending-spoons-a-big-bet-on-future-acquisitions?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "中国警告美国芯片法案将引发全球经济混乱（更新）",
+        "summary": "BBC报道，中方就特朗普拟签署的芯片出口管制立法发出警告；特朗普本人承认该法案“很可能引发大规模贸易战，甚至更糟”。",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "FDLO：更防御性的AI敞口选择",
+        "summary": "Seeking Alpha认为FDLO提供相对防御的AI配置方式，适合在AI交易波动加大时降低组合贝塔。",
+        "url": "https://seekingalpha.com/article/4980431-fdlo-more-defensive-ai-exposure?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "圣诞停火结束，俄军重启对基辅导弹袭击",
+        "summary": "三轮假日停火中的第一轮于周五结束后不久，基辅即遭导弹袭击；泽连斯基警告下一轮停火前可能出现“大规模”打击。",
+        "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "芬兰称击落目标很可能是俄巡航导弹，并指控新领空侵犯",
+        "summary": "芬兰表示本周击落的目标高度可能是俄罗斯巡航导弹，数日后又指控俄方新的领空侵犯并已启动调查。",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "以色列空袭真主党最高军事指挥官",
+        "summary": "以色列称已锁定真主党最高军事指挥官，为艾森科特出任总理以来对真主党最重大的一次打击。",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "贝鲁特抗议再起，所有航班暂停",
+        "summary": "真主党与政府对立升级，抗议者再度封路，贝鲁特机场航班全部暂停，旅客被迫步行拖行李。",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "以色列反政府抗议演变为暴力冲突",
+        "summary": "特拉维夫数百名示威者冲破路障进入主干道，防暴警察使用震爆弹；艾森科特警告反对煽动。",
+        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "美国军舰现身古巴附近，军事选项被评估",
+        "summary": "邮轮乘客在平安夜目击美海军舰艇，五角大楼称为“训练活动”，但美方官员正评估可能的军事选项。",
+        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美国东北风暴或扰乱节后返程出行",
+        "summary": "NPR报道，一场东北风暴将在节后返程高峰抵达，此前风暴已带来强降雨与暴雪天气。",
+        "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+        "source": "NPR"
+      },
+      {
+        "title": "博科圣地袭击致数十名乍得士兵死亡",
+        "summary": "尼日利亚武装组织跨境袭击乍得，造成数十名士兵死亡，萨赫勒地区安全风险持续。",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+        "source": "NPR"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "2027年开局前的仓位与策略调整",
+        "summary": "年末最后几个交易日，机构围绕2027年AI巨头轮动、芯片管制落地与地缘风险重新配置仓位。",
+        "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "俄乌下一轮停火窗口与泽连斯基预警",
+        "summary": "泽连斯基警告下一轮停火前可能出现“大规模”俄军打击，市场需关注能源与欧洲风险资产反应。",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "中国警告美国芯片法案将引发全球经济混乱，特朗普承认或致大规模贸易战",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX, TSM, FXI",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "华尔街押注2027年AI巨头接棒“七巨头”，点名亚马逊、Alphabet、甲骨文",
+      "direction": "看多",
+      "asset_impact": "AMZN, GOOGL, ORCL",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "圣诞停火结束俄军重启对基辅导弹袭击，泽连斯基预警大规模打击",
+      "direction": "看空",
+      "asset_impact": "XLE, USO, EURUSD",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "以色列空袭真主党最高军事指挥官，黎巴嫩航班暂停、抗议升级",
+      "direction": "看空",
+      "asset_impact": "USO, XLE, GLD",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "美国军舰现身古巴附近，美方评估军事选项",
+      "direction": "中性",
+      "asset_impact": "USO, GLD",
+      "confidence": 2,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "Marvell抛售被指过度，Lumentum收购交易成关注点",
+      "direction": "看多",
+      "asset_impact": "MRVL",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "高端信用卡大战推升权益成本，美运利润率承压",
+      "direction": "看空",
+      "asset_impact": "AXP",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "英国节礼日零售客流同比下滑11%，消费动能偏弱",
+      "direction": "看空",
+      "asset_impact": "EWU",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "多策略对冲基金在AI行情波动中失手，风险平价与多元配置受质疑",
+      "direction": "中性",
+      "asset_impact": "SPY, QQQ",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    }
+  ]
+}
