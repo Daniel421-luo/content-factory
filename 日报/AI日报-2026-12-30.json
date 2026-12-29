@@ -1,0 +1,73 @@
+{
+  "title": "🤖 AI 日报 | 2026-12-30",
+  "headline": "索尼被曝未经明确告知即用 PlayStation 用户数据训练 AI；新加坡就英伟达芯片非法转运案刑事起诉 Megaspeed；2027 年 AI 使用成本或降、建设成本或升。",
+  "sections": {
+    "产品发布与更新": [
+      {
+        "title": "微软警告：Copilot 用户须在 12 月 31 日前登录新应用",
+        "summary": "微软提醒 Copilot 用户尽快登录新版应用，否则可能需从头开始。此举意在推动用户迁移至新版本，但截止日期紧迫。",
+        "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "Google Home 十二月大更新：Gemini 更直接、更智能",
+        "summary": "Google Home 迎来十二月更新，Gemini 助手响应更简洁，并新增节日主题和自动化功能，智能家居体验进一步提升。",
+        "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+        "source": "ZDNet"
+      }
+    ],
+    "行业动态与融资": [
+      {
+        "title": "索尼被曝已用 PlayStation 用户数据训练 AI 数月",
+        "summary": "索尼可能已自动收集 PlayStation 账户个人数据用于训练 AI 系统数月，但直到上周才通知用户。隐私倡导者担忧用户知情权。",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "source": "The Verge"
+      },
+      {
+        "title": "Megaspeed 在新加坡面临刑事指控",
+        "summary": "与英伟达丑闻相关的 Megaspeed 公司因涉嫌非法转运价值约 1.62 亿美元的英伟达芯片服务器，在新加坡被刑事起诉。案件独立于美国出口调查，公司将于二月下旬再次出庭。",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "英伟达自 2023 年以来最大初创投资盘点",
+        "summary": "英伟达利用其雄厚财力投资了超过 100 家 AI 初创公司，从 AI 实验室到机器人领域。TechCrunch 梳理了其最大手笔的投资标的。",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "source": "TechCrunch"
+      }
+    ],
+    "研究论文": [],
+    "观点与深度分析": [
+      {
+        "title": "2027 年 AI 使用更便宜，建设更昂贵",
+        "summary": "AI 投资者和创始人预测，2027 年智能使用成本将下降，基础设施整合加剧，前沿实验室定价权承压，这将重塑 AI 公司竞争格局和投资方向。",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "AI 给 2027 年打工人的礼物：更多安全漏洞要补",
+        "summary": "AI 尚未引发失业潮，但正挤压初级程序员空间，同时创造更多建设性工作，并可能增加网络安全防御需求。",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "猜词游戏能控制 AI 吗？",
+        "summary": "Perplexity 提出一种准确衡量前沿 AI 模型能力的方法，但并非听起来那么简单。OpenAI 认为 Perplexity 可帮助给 AI 设限，研究人员则指出盲点。",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "2027 年网络安全四大预测",
+        "summary": "2026 年末，每天都有宕机、泄露、漏洞或网络攻击的新闻，连大公司和政府机构也未能幸免。MIT 科技评论给出对 2027 年的四项预测。",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "source": "MIT Tech Review"
+      },
+      {
+        "title": "AI 进大脑：脑机接口的新热潮",
+        "summary": "AI 拥趸多年来谈论融合人类智能与人工智能，如今他们想通过脑机接口实现这一目标。Wired 探讨了这一趋势的可行性与风险。",
+        "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+        "source": "Wired"
+      }
+    ]
+  }
+}
