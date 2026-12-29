@@ -1,0 +1,252 @@
+{
+  "title": "🌙 晚报 | 2026-12-29",
+  "headline": "美国对古巴发动军事打击并称霍尔木兹海峡“完全受控”，特朗普拒签AI芯片出口管制法案但允许其自动成法，纳指承压；新加坡就英伟达芯片走私案起诉Megaspeed。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货持平，三大指数以跌势开启2026年最后交易周",
+        "summary": "周一三大指数收跌，标普500期货在周二盘前基本持平；市场继续消化古巴军事打击与芯片出口管制立法的影响。",
+        "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "古巴遭美军事打击后美股下挫，芯片股领跌",
+        "summary": "特朗普决定不否决芯片出口管制立法，半导体板块承压，纳指走低；分析人士称市场反应较伊朗战争初期温和，因“缺乏能源供应风险”。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "天然气价格因天气转暖预期大跌，古巴航运风险引发供应过剩担忧",
+        "summary": "几乎所有墨西哥湾沿岸能源出口都需经过古巴附近海域，任何中断都可能造成供应过剩，天然气价格因此承压。",
+        "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "特朗普称美联储是美国“最大最危险敌人”，呼吁降息",
+        "summary": "特朗普再次抨击美联储并呼吁降低利率；市场对此反应冷淡，民主党人誓言阻止其影响美联储的任何举动。",
+        "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美国楼市仍陷困境但房价持续上涨",
+        "summary": "房屋销售下滑、按揭需求走弱且按揭利率上升，通常应指向房价下跌，但房价仍在上涨。",
+        "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "2026年黄金常像股票一样交易，而非避险资产",
+        "summary": "自9月以来，黄金通常与标普500指数一同下跌，避险属性弱化。",
+        "url": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "AI数据中心热潮推高美国贸易逆差",
+        "summary": "AI数据中心相关进口激增，导致贸易逆差扩大。",
+        "url": "https://seekingalpha.com/article/4980720-ai-data-center-mania-blows-out-trade-deficit?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "万豪与爱彼迎获分析师视为2027年买入机会",
+        "summary": "Josh Brown与Sean Russo比较两家旅游股的盈利、图表动能及2027年关注价位。",
+        "url": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "百时美施贵宝Milvexian SSP受挫，但基本面与现金流稳健",
+        "summary": "分析认为Milvexian项目遭遇挫折，但公司基本面与现金流依然稳固。",
+        "url": "https://seekingalpha.com/article/4980711-bristol-myers-squibb-stock-milvexian-ssp-setback-but-fundamentals-and-cash-flow-are-solid?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Sasol股价已计入75美元油价假设",
+        "summary": "分析指出Sasol当前股价已反映每桶75美元的油价预期。",
+        "url": "https://seekingalpha.com/article/4980714-sasol-the-shares-already-assume-75-oil?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "更严格的美国芯片管制令中美贸易休战面临考验",
+        "summary": "出口管制立法出台之际，中美贸易休战刚获六个月延长。",
+        "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普称不会签署限制AI芯片出口的法案，但允许其自动成法",
+        "summary": "特朗普称该法案将损害美中关系，但仍允许其在不经其签署的情况下推进。",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "新加坡成为首个就英伟达芯片丑闻起诉Megaspeed的国家",
+        "summary": "该公司因涉嫌芯片走私及一名前高管与黄仁勋的私情而受到审查。",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "模拟芯片股提供AI回报而风险较低",
+        "summary": "老式模拟芯片在汽车、医疗设备和智能手机中的应用快速增长。",
+        "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "ChipMOS：存储超级周期或已见顶，暂不买入",
+        "summary": "分析认为存储超级周期可能已过峰值，对ChipMOS持观望态度。",
+        "url": "https://seekingalpha.com/article/4980713-chipmos-technologies-stock-not-buying-with-memory-supercycle-likely-past-peak?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "特朗普称古巴构成“对我们国土的直接威胁”，称打击“完全成功”",
+        "summary": "特朗普表示对古巴的打击“完全成功”，但暗示进一步军事行动仍在考虑之中。",
+        "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普称美国“完全控制”霍尔木兹海峡，伊朗质疑华盛顿谈判诚意",
+        "summary": "自12月14日以来，霍尔木兹海峡及周边已有数十艘船只遭袭；伊朗称直接谈判取决于华盛顿是否满足其要求。",
+        "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "古巴誓言抵抗美国军事打击",
+        "summary": "美军打击古巴一处海军船厂，特朗普称其为摧毁古巴进攻能力的“精确打击”；古巴否认拥有任何进攻性军事能力或意图。",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+        "source": "NPR"
+      },
+      {
+        "title": "世界领导人谴责美国袭击古巴",
+        "summary": "从美国盟友法国到地区大国墨西哥和巴西，国际社会迅速谴责美国对古巴发动的“精确打击”。",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+        "source": "NPR"
+      },
+      {
+        "title": "美国航空与达美航空取消古巴航班",
+        "summary": "美国联邦航空管理局因军事行动风险，禁止美国航空公司进入古巴领空至周二上午。",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "美国国会对古巴打击要求作出解释",
+        "summary": "国会就特朗普政府未经授权对古巴发动军事打击提出质疑，要求作出说明。",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+        "source": "NPR"
+      },
+      {
+        "title": "伊朗战争考验加密货币，迪拜与比特币表现如何",
+        "summary": "伊朗战争扰乱了迪拜的加密行业，但交易所资金流在数周内恢复；油价和美国制裁可能影响2027年走势。",
+        "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美国国家安全局警告AI自我改进能力可能压垮现有安全防御",
+        "summary": "NSA警告称，AI自我提升的能力可能超出当前安全防御体系的应对范围。",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "古巴领空禁令至周二上午，航班恢复情况待观察",
+        "summary": "美国联邦航空管理局对古巴领空的禁令持续至周二上午，美国航空公司航班能否恢复值得关注。",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "中美芯片管制立法后续与贸易休战走向",
+        "summary": "特朗普允许芯片出口管制法案自动成法，中美贸易休战面临考验，后续双方表态值得关注。",
+        "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "美国对古巴发动军事打击，特朗普称行动“完全成功”并暗示进一步行动",
+      "direction": "看空",
+      "asset_impact": "USO, XLE, GLD",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "特朗普称美国“完全控制”霍尔木兹海峡，伊朗质疑谈判诚意，数十艘船只遭袭",
+      "direction": "看多",
+      "asset_impact": "USO, XLE",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "更严格的美国芯片出口管制立法令中美贸易休战面临考验",
+      "direction": "看空",
+      "asset_impact": "NVDA, SOXX, FXI",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "新加坡就英伟达芯片走私案起诉Megaspeed，监管审查升级",
+      "direction": "看空",
+      "asset_impact": "NVDA",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "特朗普称美联储是美国“最大最危险敌人”并呼吁降息，市场反应冷淡",
+      "direction": "中性",
+      "asset_impact": "TLT, US10Y, DXY",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "天然气价格因天气转暖预期大跌，古巴航运风险引发供应过剩担忧",
+      "direction": "看空",
+      "asset_impact": "USO, XLE",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "2026年黄金常与标普500同跌，避险属性弱化",
+      "direction": "中性",
+      "asset_impact": "GLD",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "AI数据中心热潮推高美国贸易逆差",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "存储超级周期或已见顶，ChipMOS被建议暂不买入",
+      "direction": "看空",
+      "asset_impact": "MU, SOXX",
+      "confidence": 2,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "美国联邦航空管理局禁止美国航空公司进入古巴领空至周二上午，美航与达美取消航班",
+      "direction": "看空",
+      "asset_impact": "AAL, DAL",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    }
+  ]
+}
