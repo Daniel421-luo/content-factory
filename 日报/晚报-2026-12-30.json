@@ -1,0 +1,218 @@
+{
+  "title": "🌙 晚报 | 2026-12-30",
+  "headline": "美股期货持平等待美联储纪要，谷歌Gemini模型代码遭窃引发AI安全担忧，中国股市料创2022年以来最差年度表现。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货持平，圣诞行情摇摆，交易员等待美联储纪要",
+        "summary": "纳斯达克综合指数周二回吐早盘涨幅，道指与标普500仍保持上涨；市场关注即将公布的美联储会议纪要。",
+        "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "道指与标普500出现自2025年4月以来首次“死亡交叉”",
+        "summary": "分析师指出死亡交叉多为滞后指标，但仍值得关注。",
+        "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "美债收益率上升，股市走低",
+        "summary": "高借贷成本与AI交易前景的不确定性令投资者承压。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "中国股市料创2022年以来最差年度表现",
+        "summary": "尽管中国在AI领域崛起并提振了科技股为主的亚洲指数，中国股市仍将录得2022年以来最差年度表现。",
+        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美国经济年末或现零增长，但勿被表象迷惑",
+        "summary": "在经历三年来最快增长后，美国经济在2026年末可能陷入零增长。",
+        "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "华尔街资本盛宴即将加剧，新一轮发行潮考验市场承受力",
+        "summary": "AI热潮下市场已吸收数万亿美元股票、公司债和美债，新一轮发行洪流将考验市场极限。",
+        "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "经济学家质疑美联储2027年加息能否抑制通胀",
+        "summary": "部分经济学家质疑更高利率能否真正遏制通胀，另一些则警告可能损害就业市场。",
+        "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "强生推进55亿美元滑石粉和解协议",
+        "summary": "强生表示将于明年初支付30亿美元首付款，此前已就滑石粉产品致癌指控达成和解。",
+        "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "现代与起亚就发动机起火问题支付8000万美元和解金",
+        "summary": "州检察官指控受影响车辆可能在停放或行驶时起火，危及驾乘人员及道路安全。",
+        "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "日产因倒车摄像头问题召回19.7万辆汽车",
+        "summary": "部分2026款Kicks和Sentra车型的软件故障可能增加碰撞风险。",
+        "url": "https://www.cbsnews.com/news/nissan-recall-kicks-sentra-rearview-camera-glitch/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "英国折扣零售商Poundstretcher濒临破产管理",
+        "summary": "该公司获得债权人10个工作日的喘息期，同时继续寻找新买家。",
+        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "谷歌称攻击者窃取Gemini AI模型代码",
+        "summary": "谷歌在文件中披露，攻击者利用员工凭证从测试环境中窃取了两款热门AI模型的代码。",
+        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "亚洲银行网络攻击导致约2000万美元未授权转账",
+        "summary": "四起针对亚洲银行的攻击造成约2000万美元未授权转账，2027年客户可能面临更严格限额和更长等待时间。",
+        "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI安全规则或利好大型科技公司",
+        "summary": "专家认为即将举行的听证会可能是“政治作秀”，但新的AI安全法规可能通过提高竞争对手成本而利好大型科技公司。",
+        "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "特朗普称对古巴独裁政权的耐心并非无限，联合国秘书长谴责美国打击",
+        "summary": "特朗普表示希望看到自由的古巴并认为这将会发生；联合国秘书长谴责美国对古巴的军事打击。",
+        "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "联合国谴责美国打击古巴，迈阿密欢呼",
+        "summary": "国际社会对美国打击古巴的批评日益增多，哈瓦那与迈阿密的反应形成鲜明对比。",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+        "source": "NPR"
+      },
+      {
+        "title": "美国航空与达美航空取消古巴航班",
+        "summary": "美国联邦航空管理局因军事行动风险禁止美国航空公司进入古巴领空至周二上午。",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "Claude Desktop隐私争议考验Anthropic安全承诺",
+        "summary": "Anthropic未披露的Claude Desktop测试收集了设备数据，引发用户质疑该应用还能访问哪些信息。",
+        "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "众议院民主党人要求马斯克、阿莫代伊、奥尔特曼、扎克伯格2月作证",
+        "summary": "即将上任的众议院能源与商业委员会主席弗兰克·帕隆宣布，领先的前沿AI公司CEO将于2月在其委员会作证。",
+        "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "特朗普将在民主党接管国会前任命波多黎各财政监督委员会成员",
+        "summary": "波多黎各公用事业公司破产程序仍在持续，特朗普预计将任命该地区财政监督委员会成员。",
+        "url": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美联储会议纪要即将公布",
+        "summary": "交易员等待美联储会议纪要，以寻找利率路径线索。",
+        "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "古巴领空禁令至周二上午，航班恢复情况待观察",
+        "summary": "美国联邦航空管理局对古巴领空的禁令持续至周二上午，航班恢复情况有待观察。",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+        "source": "CBS MoneyWatch"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "谷歌Gemini AI模型代码遭窃，AI安全担忧升温",
+      "direction": "看空",
+      "asset_impact": "GOOGL, MSFT, NVDA",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "中国股市料创2022年以来最差年度表现",
+      "direction": "看空",
+      "asset_impact": "FXI, ASHR, KWEB",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "美国经济年末或现零增长",
+      "direction": "中性",
+      "asset_impact": "SPY, TLT, US10Y",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "美债收益率上升，高借贷成本压制股市",
+      "direction": "看空",
+      "asset_impact": "TLT, SPY, QQQ",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "道指与标普500出现死亡交叉，技术面转弱",
+      "direction": "看空",
+      "asset_impact": "DIA, SPY",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "美国对古巴军事打击后地缘紧张持续，联合国谴责",
+      "direction": "看空",
+      "asset_impact": "USO, XLE, GLD",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "AI安全监管听证会临近，或提高行业合规成本",
+      "direction": "中性",
+      "asset_impact": "NVDA, MSFT, GOOGL",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "华尔街新一轮发行潮考验市场承受力",
+      "direction": "看空",
+      "asset_impact": "SPY, LQD, TLT",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    }
+  ]
+}
