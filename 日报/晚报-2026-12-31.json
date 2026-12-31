@@ -1,0 +1,220 @@
+{
+  "title": "🌙 晚报 | 2026-12-31",
+  "headline": "美股年末收跌、比特币腰斩、AI芯片出口管制周五生效，特朗普签署法案禁止中国汽车进入美国市场。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股期货持平，三大指数以跌势结束2026年",
+        "summary": "标普500与纳指周三均下跌0.8%，道指跌近1%；周四为2026年最后一个交易日，市场情绪谨慎。",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "比特币年内腰斩，加密黑客损失创纪录",
+        "summary": "比特币今年已损失约一半市值，进入危机模式；2026年加密黑客损失增至创纪录的91亿美元，币安占大部分。",
+        "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "美联储纪要显示市场已为2027年进一步加息做准备",
+        "summary": "投资者消化美联储会议纪要，市场此前已预期2027年将有更多加息，股市延续跌势。",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "2026年餐饮业破产申请创纪录",
+        "summary": "据BankruptcyData数据，2026年餐饮业破产申请至少达790起，创历史新高。",
+        "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "AI交易波动未动摇华尔街2027年乐观预期",
+        "summary": "尽管市场经历艰难季度且盈利增长预期降温，投资者和分析师仍押注2027年股市将录得两位数涨幅。",
+        "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "民主党准备在接管国会后瞄准华尔街",
+        "summary": "民主党正就信用卡、私募股权和住房领域准备行动，随着其掌控国会，金融监管风险上升。",
+        "url": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "2026年股市估值反而更高",
+        "summary": "尽管股市录得可观涨幅，但2026年市场估值实际上变得更加昂贵，而非更便宜。",
+        "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "Snap达成最高5亿美元和解，将改革Snapchat",
+        "summary": "Snap与38个州达成和解，需模糊青少年用户裸体内容、实施每日时长限制并作出其他调整。",
+        "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "开云集团CEO不当言论致股价下跌",
+        "summary": "泄露视频显示开云集团CEO Luca de Meo贬低Gucci顶级客户，公司股价随后下跌，CEO已道歉。",
+        "url": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "谷歌称Gemini代码被盗构成重大事件",
+        "summary": "Alphabet就Gemini模型相关黑客事件向SEC披露为重大事件，但未说明具体原因。",
+        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "Woolworths称网络攻击造成6.47亿美元损失",
+        "summary": "澳大利亚超市巨头Woolworths表示，本月黑客入侵系统后关闭网站，网络攻击造成6.47亿美元损失。",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "禁止对华出售先进AI芯片法案周五生效",
+        "summary": "《出口管制现代化法案》将于周五成为法律，旨在阻止顶级芯片流入中国及其他美国对手。",
+        "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "投资者诉讼指控英伟达员工在走私案中收受贿赂",
+        "summary": "超微电脑被诉误导投资者并违反证券法，诉讼称英伟达员工在芯片走私计划中收受贿赂。",
+        "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "NSA敦促部分企业加速升级加密以应对AI攻击",
+        "summary": "联邦政府周三敦促管理敏感国家安全系统的企业加速采用升级加密方法，以应对AI相关攻击。",
+        "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "特朗普签署法案禁止中国汽车进入美国市场至2042年",
+        "summary": "该法案是华盛顿数十年来最大的汽车行业行动之一，出于国家安全和就业担忧，禁止中国汽车进入美国市场至少至2042年。",
+        "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "联邦法官驳回谷歌、Meta、TikTok阻止加州青少年社媒法",
+        "summary": "联邦法官驳回三家科技公司阻止加州限制16岁以下青少年社交媒体成瘾风险法律的请求。",
+        "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+        "source": "CNBC"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "网络安全股2027年或再飙升，AI相关入侵或为冰山一角",
+        "summary": "Palo Alto和CrowdStrike在2026年录得三位数涨幅，Okta股价接近三倍，网络威胁加速超出预期。",
+        "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "英国能源安全与停电风险引发关注",
+        "summary": "英国能源系统成本上升，外界对其能源安全和停电风险提出质疑。",
+        "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "加州遭遇强冬季风暴，新年期间暴雨降雪",
+        "summary": "大规模冬季风暴以强风和巨浪袭击加州，预报未来数日仍有更多恶劣天气。",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+        "source": "NPR"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美股元旦休市，周四为2026年最后交易日",
+        "summary": "由于元旦落在周五，华尔街迎来又一个三天假期周末，周四为2026年最后一个交易日。",
+        "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "AI芯片出口管制法案周五正式生效",
+        "summary": "《出口管制现代化法案》定于周五成为法律，市场关注其对半导体供应链的影响。",
+        "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+        "source": "CBS MoneyWatch"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "禁止对华出售先进AI芯片法案周五生效，出口管制进一步收紧",
+      "direction": "看空",
+      "asset_impact": "NVDA, AMD, SOXX",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "特朗普签署法案禁止中国汽车进入美国市场至2042年",
+      "direction": "中性",
+      "asset_impact": "TSLA, FXI",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "比特币年内腰斩，加密黑客损失创纪录91亿美元",
+      "direction": "看空",
+      "asset_impact": "COIN, MSTR",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "美联储纪要显示市场已为2027年进一步加息做准备",
+      "direction": "看空",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "AI相关网络攻击加速，网络安全股2027年或再飙升",
+      "direction": "看多",
+      "asset_impact": "PANW, CRWD, OKTA",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "民主党接管国会后准备在信用卡、私募股权和住房领域采取行动",
+      "direction": "看空",
+      "asset_impact": "XLF, KRE",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "Snap达成最高5亿美元和解并改革Snapchat青少年功能",
+      "direction": "中性",
+      "asset_impact": "SNAP",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "开云集团CEO不当言论致股价下跌，奢侈品行业客户关系受质疑",
+      "direction": "看空",
+      "asset_impact": "KER.PA",
+      "confidence": 3,
+      "timeframe": "今日",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "2026年餐饮业破产申请创纪录790起",
+      "direction": "看空",
+      "asset_impact": "XLY",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    }
+  ]
+}
