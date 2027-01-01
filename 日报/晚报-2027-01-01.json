@@ -1,0 +1,234 @@
+{
+  "title": "🌙 晚报 | 2027-01-01",
+  "headline": "特朗普将加拿大汽车关税上调至35%，五角大楼称中国演练阻美介入台海，油价创五年最大年度涨幅，美股以死亡交叉和不确定性开启2027年。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美股元旦休市，下周开局面临“无圣诞行情+死亡交叉”",
+        "summary": "美股周四为2026年最后交易日，三大指数收跌，标普500与道指出现自2025年4月以来首次“死亡交叉”。投资者在获得政策与利率清晰度前对新一年开局保持谨慎。",
+        "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "油价创五年最大年度涨幅，特朗普考虑对伊朗新一轮打击",
+        "summary": "布伦特与WTI原油期货在《纽约时报》报道特朗普考虑对伊朗发动重大新打击后上涨，全球基准油价全年上涨48%。",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "债市发出5%警告，经济学家称“迟早会断裂”",
+        "summary": "债市在2027年前发出5%的警告信号，一位经济学家表示“某个时点会有东西断裂”，届时债市将迎来反弹。",
+        "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "市场以新一轮不确定性结束动荡一年",
+        "summary": "全球基准油价全年上涨48%，纳斯达克指数较10月高点收盘下跌超过11%，市场以新的不确定性为动荡的一年收尾。",
+        "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "AI交易波动未动摇华尔街2027年乐观预期",
+        "summary": "尽管市场经历了一个艰难的季度且盈利增长预期降温，投资者和分析师仍押注2027年股市将实现两位数涨幅。",
+        "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "加拿大建议储备应急现金后出现创纪录提现潮",
+        "summary": "渥太华建议民众保留现金以应对AI辅助的网络攻击后，流通中的美元大幅激增，出现创纪录的银行提现潮。",
+        "url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "三井住友银行将控股印度Yes Bank",
+        "summary": "三井住友银行计划通过将其印度分支机构与Yes Bank合并并注资最高57亿美元，取得该印度银行的控制权。",
+        "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "房贷利率卡在7%以上，2027年购房者或仍难松口气",
+        "summary": "2026年本应是住房市场的重置之年，但房贷利率仍高于7%，购房者面临又一个艰难年份，2027年可能也不会好太多。",
+        "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "英伟达录得2022年以来最差年度表现，分析师押注2027年大反弹",
+        "summary": "英伟达股价受竞争担忧和国家安全丑闻拖累，录得2022年以来最差年度表现，但近期举措可能足以扭转局面，分析师押注2027年强势回归。",
+        "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Meta AI负责人为泄露音频中的不当言论道歉",
+        "summary": "Meta AI负责人Alexandr Wang为泄露音频中使用侮辱性词汇并称人类“愚蠢”道歉，称其言论被“断章取义”。",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Bet365老板获2.76亿英镑分红，但利润下滑约50%",
+        "summary": "Bet365创始人Denise Coates获得2.76亿英镑分红，同期公司利润下降约50%。",
+        "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "半导体观察": [
+      {
+        "title": "台积电：AI热潮远未结束，但增长溢价已消失",
+        "summary": "分析指出台积电的AI繁荣远未结束，但增长溢价已经消失，估值逻辑面临重估。",
+        "url": "https://seekingalpha.com/article/4981404-tsmc-the-ai-boom-is-far-from-over-but-the-growth-premium-is-gone?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "出口管制现代化法案周五生效，特朗普称不会签署",
+        "summary": "旨在阻止高端芯片流入中国等美国对手的《出口管制现代化法案》将于周五成为法律，特朗普表示不会签署该法案。",
+        "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "地缘政治": [
+      {
+        "title": "特朗普将加拿大汽车及零部件关税上调至35%",
+        "summary": "白宫称此举是对加拿大削弱美国国家安全行为的回应，专家警告可能扰乱全球第二大汽车产业北美汽车业。",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "五角大楼：中国演练阻止美军介入台海冲突",
+        "summary": "五角大楼报告称，中国演练了阻止美军介入台海冲突的方式，并扩大了打击、封锁或夺取该岛的选择。",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "胡塞武装在红海南部石油咽喉要道部署水雷",
+        "summary": "沙特领导的联军发言人称，迄今已发现并清除26枚海军水雷，胡塞武装在红海南部石油咽喉要道部署了水雷。",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "美国航空恢复飞越古巴大部分领空，往返航班仍暂停至1月2日",
+        "summary": "在美国对哈瓦那军事打击后，美国航空恢复飞越古巴大部分领空，但往返该岛的航班仍暂停至2027年1月2日。",
+        "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+        "source": "CBS MoneyWatch"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AI驱动的网络攻击令安全专家不堪重负",
+        "summary": "网络安全专业人士被日益增多的网络攻击压垮，AI使黑客能够以机器速度行动。",
+        "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "数百万部iPhone或易受黑客攻击",
+        "summary": "安全专家称已记录到黑客迅速改变策略，利用部分iPhone的安全漏洞。",
+        "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "英国能源安全与停电风险引发关注",
+        "summary": "英国能源安全及系统成本上升引发质疑，外界担忧停电风险。",
+        "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "2027年全球展望：美国在拉美军事干预后世界走向何方",
+        "summary": "2026年以美国在委内瑞拉的军事行动开始，以针对古巴的另一次军事干预结束，新的一年世界将面临何种局面值得关注。",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+        "source": "NPR"
+      },
+      {
+        "title": "加州最高法院驳回州长减刑请求",
+        "summary": "加州最高法院驳回州长纽森对数百名死囚减刑的请求，这对考虑竞选总统的纽森构成打击。",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+        "source": "NPR"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "特朗普将加拿大汽车及零部件关税上调至35%，北美汽车供应链承压",
+      "direction": "看空",
+      "asset_impact": "F, GM, STLA",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "五角大楼称中国演练阻止美军介入台海，地缘紧张升级",
+      "direction": "看空",
+      "asset_impact": "FXI, KWEB, TSM",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "胡塞武装在红海石油咽喉要道部署水雷，叠加特朗普考虑打击伊朗，油价获支撑",
+      "direction": "看多",
+      "asset_impact": "XLE, USO",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "债市发出5%警告信号，经济学家称“迟早会断裂”",
+      "direction": "看空",
+      "asset_impact": "TLT, US10Y",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "英伟达录得2022年以来最差年度表现，分析师押注2027年反弹",
+      "direction": "中性",
+      "asset_impact": "NVDA, SOXX",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "出口管制现代化法案周五生效，限制高端芯片对华出口",
+      "direction": "看空",
+      "asset_impact": "NVDA, AMD, SOXX",
+      "confidence": 4,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "AI驱动网络攻击激增，安全专家不堪重负，网络安全需求上升",
+      "direction": "看多",
+      "asset_impact": "CIBR, HACK",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "加拿大建议储备现金应对AI网络攻击后出现创纪录提现潮",
+      "direction": "中性",
+      "asset_impact": "DXY, GLD",
+      "confidence": 2,
+      "timeframe": "本周",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "三井住友银行注资最高57亿美元控股印度Yes Bank",
+      "direction": "看多",
+      "asset_impact": "INDA",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    },
+    {
+      "signal": "美股出现死亡交叉且无圣诞行情，2027年开局承压",
+      "direction": "看空",
+      "asset_impact": "SPY, QQQ",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "技术面"
+    }
+  ]
+}
