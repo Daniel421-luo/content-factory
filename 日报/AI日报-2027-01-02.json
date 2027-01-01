@@ -1,0 +1,61 @@
+{
+  "title": "🤖 AI 日报 | 2027-01-02",
+  "headline": "纽约州 AI 安全法正式生效，Anthropic 承认误将用户聊天与位置数据发送给第三方。",
+  "sections": {
+    "产品发布与更新": [],
+    "行业动态与融资": [
+      {
+        "title": "SPAC 热潮回归，机器人公司排队借壳上市",
+        "summary": "2026 年 SPAC 合并成为热门上市路径，如今机器人制造商正纷纷排队采用这一方式登陆公开市场。",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "美国政府赶在 2027 年前再入股一家 AI 初创公司",
+        "summary": "美国联邦航空管理局（FAA）已付费使用这家 AI 初创公司的服务来梳理空中交通，如今政府还有机会持有其最多 10% 的股份。",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "纽约州 AI 安全法生效，屡次违规最高罚款 300 万美元",
+        "summary": "RAISE 法案于 1 月 1 日正式生效，与加州 SB 53 类似但缩短了事件报告时限并大幅提高罚款上限，同时设立 AI 测试中心。",
+        "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+        "source": "ZDNet"
+      },
+      {
+        "title": "2027 年新科技法规盘点：AI 与社交媒体面临新约束",
+        "summary": "多个州的新规今日生效，涉及限制算法推荐对青少年的影响、要求前沿 AI 模型公司提高透明度、规范深度伪造披露以及控制能源成本等。",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "source": "The Verge"
+      }
+    ],
+    "研究论文": [
+      {
+        "title": "AI 正在推导出连专家都觉得奇怪的数学",
+        "summary": "AI 似乎开始产生自己的数学想法，包括一种奇怪的新数学形式，引发学界关注。",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "source": "TechCrunch"
+      }
+    ],
+    "观点与深度分析": [
+      {
+        "title": "Anthropic 承认“无意中”将聊天与位置数据发送给第三方",
+        "summary": "Anthropic 表示，Claude 的聊天标题和位置数据被“无意中”发送给欺诈预防平台 Sift，持续超过两年，并承认“Sift 不需要所有这些数据，我们也不应该发送”。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "source": "The Verge"
+      },
+      {
+        "title": "物理 AI 迎来大年，但已出现可能放缓的警告信号",
+        "summary": "物理 AI 正在重塑工作、战争和机器人供应链，但 2026 年的爆发式增长背后也闪现出“机器人最大化”可能降温的警示。",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "AI 墓地：那些没能活下来的项目和初创公司清单",
+        "summary": "从苹果一再推迟的 Siri AI 到 OpenAI 混乱的“超级应用”发布，TechCrunch 持续更新那些关停或未达预期的 AI 项目名单。",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "source": "TechCrunch"
+      }
+    ]
+  }
+}
