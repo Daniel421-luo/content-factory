@@ -1,0 +1,213 @@
+{
+  "title": "🌙 晚报 | 2027-01-02",
+  "headline": "美以对伊朗发动新一轮军事打击，油价离岸跳涨、比特币走低；特朗普将加拿大汽车关税上调至35%，中国誓言反制。",
+  "sections": {
+    "盘前信号": [
+      {
+        "title": "美以空袭伊朗，离岸油价跳涨、比特币走低",
+        "summary": "美国与以色列对伊朗发动新一轮军事打击，伊朗方面回应袭击。美股元旦休市期间，离岸原油平台价格跳涨，比特币下跌。",
+        "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "特朗普称美国已对伊朗发动空袭，警告若报复将摧毁其基础设施",
+        "summary": "特朗普表示美国已对伊朗发动空袭，并警告德黑兰若针对地区能源资产报复，美国将摧毁其基础设施。",
+        "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "伊朗国家媒体报道德黑兰等多城发生爆炸",
+        "summary": "随着美伊紧张局势升级，伊朗国家媒体周六凌晨报道全国多地发生爆炸。",
+        "url": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
+        "source": "CNBC"
+      }
+    ],
+    "市场与宏观经济": [
+      {
+        "title": "纽约RAISE法案生效，六大AI实验室面临更严格安全事件报告要求",
+        "summary": "纽约州AI安全法RAISE Act于1月1日生效，OpenAI、Anthropic、谷歌、Meta等六家主要AI实验室须遵守更严格的安全事件报告规定。",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "数十年来最强厄尔尼诺或推高2027年航运与食品价格",
+        "summary": "CNBC报道称，自1950年以来最强的厄尔尼诺现象可能在2027年推高航运成本和食品价格，因天气扰动作物生产并影响货运路线。",
+        "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "黄金2026年表现糟糕，华尔街对2027年预期如何",
+        "summary": "CNBC指出，若当前部分压力缓解，金价可能在2027年下半年回升。",
+        "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "英国能源价格上限上调26%，数百万家庭账单上涨",
+        "summary": "随着天气转冷，英国天然气和电力成本上涨，价格上限跳升26%，但2000万户家庭将获得100英镑补贴。",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business"
+      }
+    ],
+    "财报与重点个股": [
+      {
+        "title": "因税务亏损抛售而超跌的6只股票或现买入机会",
+        "summary": "MarketWatch指出，1月可能是投资者以健康折价买入优质股票的良机，因税务亏损抛售压低了部分股价。",
+        "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+        "source": "MarketWatch"
+      },
+      {
+        "title": "Ingersoll Rand获上调评级：数据中心相关订单增长或成关键",
+        "summary": "Seeking Alpha将Ingersoll Rand评级上调，认为数据中心相关订单增长可能推动公司业绩。",
+        "url": "https://seekingalpha.com/article/4981467-ingersoll-rand-data-centre-related-order-growth-could-move-the-needle-here?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Meta Platforms遭下调评级：Muse机会消退，估值仍高",
+        "summary": "Seeking Alpha将Meta Platforms评级下调，理由是Muse相关机会正在消退而估值并未同步回落。",
+        "url": "https://seekingalpha.com/article/4981462-meta-platforms-muse-opportunity-is-exiting-valuation-less-so?source=feed_all_articles",
+        "source": "Seeking Alpha"
+      }
+    ],
+    "半导体观察": [],
+    "地缘政治": [
+      {
+        "title": "美以对伊朗发动新打击，伊朗回应袭击",
+        "summary": "美国与以色列周五对伊朗发动新一轮军事打击，引发伊朗方面一波回应性攻击。",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+        "source": "NPR"
+      },
+      {
+        "title": "美方在伊朗打击中使用“炸弹之母”与B-1轰炸机",
+        "summary": "据知情人士透露，美国在周五对伊朗的打击中使用了绰号“炸弹之母”的大型空爆弹（MOAB）以及B-1轰炸机。",
+        "url": "https://abcnews.com/Politics/iran-strikes-including-us-mother-bombs-1-bombers/story?id=139305779",
+        "source": "ABC News"
+      },
+      {
+        "title": "特朗普将加拿大汽车及零部件关税上调至35%",
+        "summary": "白宫称此举是对加拿大损害美国国家安全行为的回应，专家警告可能扰乱北美汽车产业。",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "source": "CNBC"
+      },
+      {
+        "title": "中国誓言反制美国禁止中国汽车至2042年的法案",
+        "summary": "中国抨击美国本周通过的法案禁止在美销售中国车辆，称将采取反制措施，两国紧张关系加剧。",
+        "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "美国情报称古巴、尼加拉瓜依赖中国无人机系统",
+        "summary": "美国情报评估称古巴若受威胁可迅速扩展无人机能力，但承认对该项目了解有限；此前特朗普下令对古巴所谓“进攻性无人机与导弹项目”发动打击。",
+        "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+        "source": "NPR"
+      }
+    ],
+    "风险雷达": [
+      {
+        "title": "AI驱动的网络攻击激增，专家警告“网络寒冬”来临",
+        "summary": "网络安全专家称AI降低了发动攻击的成本与门槛，已使黑客攻击“民主化”，全球正为此付出代价。",
+        "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "数百万部iPhone或易受黑客攻击",
+        "summary": "安全专家称已记录到黑客迅速调整策略，利用部分iPhone的安全漏洞。",
+        "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+        "source": "CBS MoneyWatch"
+      },
+      {
+        "title": "加州新年风暴引发洪水、泥石流与山区暴雪，玫瑰碗比赛推迟",
+        "summary": "强冬季风暴袭击南加州，街道被淹、发生泥石流，山区降雪以英尺计；玫瑰碗比赛在开赛前数小时被推迟至周六。",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+        "source": "NPR"
+      }
+    ],
+    "明日关注": [
+      {
+        "title": "美股元旦休市后下周开局，市场面临不确定性",
+        "summary": "美股元旦休市，投资者关注下周一开盘对伊朗局势、关税升级与油价跳涨的反应。",
+        "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+        "source": "WSJ Markets"
+      },
+      {
+        "title": "2027年逾1500项新州法律生效，涉及最低工资与社媒规则",
+        "summary": "随着2027年开始，美国超过1500项新州法律生效，涵盖最低工资上调、社交媒体规则等。",
+        "url": "https://www.cbsnews.com/news/new-laws-2027-what-to-know/",
+        "source": "CBS MoneyWatch"
+      }
+    ]
+  },
+  "signal_matrix": [
+    {
+      "signal": "美以对伊朗发动新一轮军事打击，伊朗回应袭击，特朗普警告将摧毁其能源基础设施",
+      "direction": "看多",
+      "asset_impact": "USO, XLE, GLD",
+      "confidence": 5,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "中东冲突升级引发避险情绪，离岸交易中比特币走低",
+      "direction": "看空",
+      "asset_impact": "BTC-USD, IBIT",
+      "confidence": 4,
+      "timeframe": "今日",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "特朗普将加拿大汽车及零部件关税上调至35%，北美汽车供应链承压",
+      "direction": "看空",
+      "asset_impact": "F, GM, STLA",
+      "confidence": 4,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "中国誓言反制美国禁止中国汽车至2042年的法案，中美贸易紧张加剧",
+      "direction": "看空",
+      "asset_impact": "FXI, KWEB, ASHR",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "地缘"
+    },
+    {
+      "signal": "纽约RAISE法案生效，六大AI实验室面临更严格安全事件报告要求",
+      "direction": "中性",
+      "asset_impact": "MSFT, GOOGL, META",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "AI驱动网络攻击激增，网络安全需求上升",
+      "direction": "看多",
+      "asset_impact": "CIBR, HACK, PANW, CRWD",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "技术面"
+    },
+    {
+      "signal": "数十年来最强厄尔尼诺或推高2027年航运成本与食品价格",
+      "direction": "看多",
+      "asset_impact": "DBA, XLP",
+      "confidence": 3,
+      "timeframe": "持续",
+      "catalyst_type": "宏观"
+    },
+    {
+      "signal": "英国能源价格上限上调26%，家庭账单上涨",
+      "direction": "中性",
+      "asset_impact": "EWU, XLE",
+      "confidence": 3,
+      "timeframe": "本周",
+      "catalyst_type": "政策"
+    },
+    {
+      "signal": "Meta Platforms遭下调评级，Muse机会消退而估值仍高",
+      "direction": "看空",
+      "asset_impact": "META",
+      "confidence": 2,
+      "timeframe": "本周",
+      "catalyst_type": "财报"
+    }
+  ]
+}
